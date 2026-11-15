@@ -1,0 +1,629 @@
+{
+  "schema_version": 1,
+  "scope": "Ten lots from Bangka Lungshan Temple's Guanyin 100-lot system; do not merge with the 60 Jiazi system.",
+  "topic_catalog": {
+    "wealth": "求財",
+    "relationship": "婚姻／關係",
+    "career": "功名／工作",
+    "study": "學習",
+    "health": "健康（僅文化與反思；不提供醫療判斷）"
+  },
+  "records": [
+    {
+      "id": "lungshan-guanyin-100-001",
+      "temple_id": "bangka-lungshan-taipei",
+      "system_id": "lungshan-guanyin-100",
+      "number": 1,
+      "title_zh": "宋太祖黃袍加身",
+      "fortune_level": "上上",
+      "fortune_level_note": "照錄籤紙等級；屬傳統分類，不代表未來機率。",
+      "original_zh": [
+        "天開地闢結良緣",
+        "日吉時良萬事全",
+        "若得此籤非小可",
+        "人行中正帝王宣"
+      ],
+      "translation_en": [
+        "Heaven and earth open, joining a promising bond.",
+        "An auspicious day and hour bring affairs together.",
+        "Receiving this lot is no small matter.",
+        "Walk uprightly, as proclaimed by the sovereign."
+      ],
+      "translation_status": "AI-authored draft; not temple-approved; bilingual human review pending",
+      "figures": [
+        "趙匡胤"
+      ],
+      "related_allusions": [],
+      "allusion_summary_zh": "文章以陳橋兵變與黃袍加身的故事解說籤題，並強調時機與人的準備。",
+      "temple_commentary_summary_zh": "新局面需要準備與正直行事；文章把等待條件成熟列為重點。",
+      "cultural_note_en": "The title recalls Zhao Kuangyin's rise at Chenqiao. The journal emphasizes preparation and upright conduct rather than effortless success.",
+      "topic_tags": [
+        "career",
+        "study"
+      ],
+      "topic_tag_status": "Editorial retrieval tags, not temple predictions",
+      "source_topic_labels": [
+        "求財",
+        "婚姻",
+        "疾病"
+      ],
+      "source": {
+        "publisher": "財團法人台北市艋舺龍山寺",
+        "publication": "艋舺龍山寺季刊",
+        "issue": 23,
+        "article_title": "宋太祖黃袍加身",
+        "printed_pages": "06–07",
+        "pdf_pages": [
+          8,
+          9
+        ],
+        "url": "https://www.lungshan.org.tw/lungshan/eBooks/023.pdf#page=9"
+      },
+      "verification": {
+        "date": "2026-11-16",
+        "original": "visually_checked_against_official_lot_facsimile",
+        "title_and_grade": "checked_against_official_lot_facsimile",
+        "commentary": "short_paraphrase_of_official_journal_article",
+        "temple_endorsement": false
+      },
+      "text_notes": null,
+      "rights_note": "Traditional verse transcribed as historical text; modern article summarized briefly with source link. No journal artwork or full modern article reproduced."
+    },
+    {
+      "id": "lungshan-guanyin-100-002",
+      "temple_id": "bangka-lungshan-taipei",
+      "system_id": "lungshan-guanyin-100",
+      "number": 2,
+      "title_zh": "姜太公渭水垂釣",
+      "fortune_level": "中",
+      "fortune_level_note": "照錄籤紙等級；屬傳統分類，不代表未來機率。",
+      "original_zh": [
+        "鯨魚未化守江湖",
+        "未許升騰離碧波",
+        "異日崢嶸身變態",
+        "從教一躍禹門過"
+      ],
+      "translation_en": [
+        "The great fish stays in rivers and lakes, not yet transformed.",
+        "It cannot yet rise away from the blue waves.",
+        "On another day it may change into a striking form.",
+        "Then it may leap through the Dragon Gate."
+      ],
+      "translation_status": "AI-authored draft; not temple-approved; bilingual human review pending",
+      "figures": [
+        "姜尚",
+        "周文王"
+      ],
+      "related_allusions": [],
+      "allusion_summary_zh": "文章採《封神榜》的文王訪姜子牙故事；垂釣與魚躍禹門呈現等待時機。",
+      "temple_commentary_summary_zh": "眼前停滯未必是終局；可把等待當作培養能力的時期。",
+      "cultural_note_en": "The journal uses a literary story of King Wen meeting Jiang Ziya. The fish and Dragon Gate imagery expresses readiness and change.",
+      "topic_tags": [
+        "career",
+        "study"
+      ],
+      "topic_tag_status": "Editorial retrieval tags, not temple predictions",
+      "source_topic_labels": [
+        "求財",
+        "婚姻",
+        "疾病"
+      ],
+      "source": {
+        "publisher": "財團法人台北市艋舺龍山寺",
+        "publication": "艋舺龍山寺季刊",
+        "issue": 24,
+        "article_title": "姜太公渭水垂釣",
+        "printed_pages": "06–07",
+        "pdf_pages": [
+          8,
+          9
+        ],
+        "url": "https://www.lungshan.org.tw/lungshan/eBooks/024.pdf#page=9"
+      },
+      "verification": {
+        "date": "2026-11-16",
+        "original": "visually_checked_against_official_lot_facsimile",
+        "title_and_grade": "checked_against_official_lot_facsimile",
+        "commentary": "short_paraphrase_of_official_journal_article",
+        "temple_endorsement": false
+      },
+      "text_notes": null,
+      "rights_note": "Traditional verse transcribed as historical text; modern article summarized briefly with source link. No journal artwork or full modern article reproduced."
+    },
+    {
+      "id": "lungshan-guanyin-100-003",
+      "temple_id": "bangka-lungshan-taipei",
+      "system_id": "lungshan-guanyin-100",
+      "number": 3,
+      "title_zh": "燕將獨守聊城",
+      "fortune_level": null,
+      "fortune_level_note": "官方籤紙圖版此欄未印等級；保留空值。",
+      "original_zh": [
+        "衝風冒雨去還歸",
+        "役役勞身似燕兒",
+        "啣得泥來成疊後",
+        "到頭疊壞復成泥"
+      ],
+      "translation_en": [
+        "Through wind and rain, one goes out and returns.",
+        "The body labors restlessly, like a swallow.",
+        "It carries mud until the layered nest is built.",
+        "In the end the structure falls back into mud."
+      ],
+      "translation_status": "AI-authored draft; not temple-approved; bilingual human review pending",
+      "figures": [
+        "燕將（未具名）",
+        "魯仲連",
+        "田單"
+      ],
+      "related_allusions": [],
+      "allusion_summary_zh": "文章引《資治通鑑》說燕將困守聊城、猶豫不決，並以燕子築巢比喻徒勞。",
+      "temple_commentary_summary_zh": "留意反覆付出卻無進展的處境，重新檢視選擇與可改變的條件。",
+      "cultural_note_en": "An unnamed Yan commander is trapped at Liaocheng. The journal links his indecision to the poem's image of repeated labor and collapse.",
+      "topic_tags": [
+        "career",
+        "wealth"
+      ],
+      "topic_tag_status": "Editorial retrieval tags, not temple predictions",
+      "source_topic_labels": [
+        "求財",
+        "婚姻",
+        "疾病"
+      ],
+      "source": {
+        "publisher": "財團法人台北市艋舺龍山寺",
+        "publication": "艋舺龍山寺季刊",
+        "issue": 25,
+        "article_title": "燕將獨守聊城",
+        "printed_pages": "06–07",
+        "pdf_pages": [
+          8,
+          9
+        ],
+        "url": "https://www.lungshan.org.tw/lungshan/eBooks/025.pdf#page=9"
+      },
+      "verification": {
+        "date": "2026-11-16",
+        "original": "visually_checked_against_official_lot_facsimile",
+        "title_and_grade": "checked_against_official_lot_facsimile",
+        "commentary": "short_paraphrase_of_official_journal_article",
+        "temple_endorsement": false
+      },
+      "text_notes": "保留籤紙用字「啣」「疊」。",
+      "rights_note": "Traditional verse transcribed as historical text; modern article summarized briefly with source link. No journal artwork or full modern article reproduced."
+    },
+    {
+      "id": "lungshan-guanyin-100-004",
+      "temple_id": "bangka-lungshan-taipei",
+      "system_id": "lungshan-guanyin-100",
+      "number": 4,
+      "title_zh": "長樂老歷相五代",
+      "fortune_level": "中中",
+      "fortune_level_note": "照錄籤紙等級；屬傳統分類，不代表未來機率。",
+      "original_zh": [
+        "菱花鏡破復重圓",
+        "女再求夫男再婚",
+        "自此門閭重改換",
+        "更添福祿與兒孫"
+      ],
+      "translation_en": [
+        "The patterned mirror, once broken, becomes whole again.",
+        "Woman seeks a husband again; man marries anew.",
+        "From now on the household is renewed.",
+        "Blessings, livelihood, and descendants are added."
+      ],
+      "translation_status": "AI-authored draft; not temple-approved; bilingual human review pending",
+      "figures": [
+        "馮道"
+      ],
+      "related_allusions": [
+        "《荊釵記》：王十朋、錢玉蓮"
+      ],
+      "allusion_summary_zh": "籤題指馮道；文章明說詩意另借《荊釵記》中王十朋、錢玉蓮重聚的故事。",
+      "temple_commentary_summary_zh": "破鏡重圓表達修復與更新；籤題與詩意典故不同，不能混為一談。",
+      "cultural_note_en": "The title concerns Feng Dao, while the journal explains the verse through the reunion in The Thorn Hairpin. These are distinct allusions.",
+      "topic_tags": [
+        "relationship"
+      ],
+      "topic_tag_status": "Editorial retrieval tags, not temple predictions",
+      "source_topic_labels": [
+        "求財",
+        "婚姻",
+        "疾病"
+      ],
+      "source": {
+        "publisher": "財團法人台北市艋舺龍山寺",
+        "publication": "艋舺龍山寺季刊",
+        "issue": 26,
+        "article_title": "長樂老歷相五代",
+        "printed_pages": "06–07",
+        "pdf_pages": [
+          8,
+          9
+        ],
+        "url": "https://www.lungshan.org.tw/lungshan/eBooks/026.pdf#page=9"
+      },
+      "verification": {
+        "date": "2026-11-16",
+        "original": "visually_checked_against_official_lot_facsimile",
+        "title_and_grade": "checked_against_official_lot_facsimile",
+        "commentary": "short_paraphrase_of_official_journal_article",
+        "temple_endorsement": false
+      },
+      "text_notes": null,
+      "rights_note": "Traditional verse transcribed as historical text; modern article summarized briefly with source link. No journal artwork or full modern article reproduced."
+    },
+    {
+      "id": "lungshan-guanyin-100-005",
+      "temple_id": "bangka-lungshan-taipei",
+      "system_id": "lungshan-guanyin-100",
+      "number": 5,
+      "title_zh": "燕昭王為郭隗築黃金臺",
+      "fortune_level": "中平",
+      "fortune_level_note": "照錄籤紙等級；屬傳統分類，不代表未來機率。",
+      "original_zh": [
+        "一鋤掘地要求泉",
+        "努力求之得最先",
+        "無意俄然遇知己",
+        "相逢攜手上青天"
+      ],
+      "translation_en": [
+        "With a hoe one digs the ground in search of a spring.",
+        "Persistent effort leads the search forward.",
+        "Unexpectedly, a person who understands you appears.",
+        "Meeting, the two join hands and rise toward the sky."
+      ],
+      "translation_status": "AI-authored draft; not temple-approved; bilingual human review pending",
+      "figures": [
+        "燕昭王",
+        "郭隗"
+      ],
+      "related_allusions": [],
+      "allusion_summary_zh": "郭隗以千金求馬的故事勸燕昭王先禮遇賢士，吸引人才來投。",
+      "temple_commentary_summary_zh": "主動努力、累積準備與尊重他人，是文章解釋獲得助力的線索。",
+      "cultural_note_en": "Guo Wei urges King Zhao of Yan to honor talent. The journal connects sustained effort with support and recognition from others.",
+      "topic_tags": [
+        "career",
+        "study"
+      ],
+      "topic_tag_status": "Editorial retrieval tags, not temple predictions",
+      "source_topic_labels": [
+        "求財",
+        "婚姻",
+        "疾病"
+      ],
+      "source": {
+        "publisher": "財團法人台北市艋舺龍山寺",
+        "publication": "艋舺龍山寺季刊",
+        "issue": 27,
+        "article_title": "燕昭王為郭隗築黃金臺",
+        "printed_pages": "06–07",
+        "pdf_pages": [
+          8,
+          9
+        ],
+        "url": "https://www.lungshan.org.tw/lungshan/eBooks/027.pdf#page=9"
+      },
+      "verification": {
+        "date": "2026-11-16",
+        "original": "visually_checked_against_official_lot_facsimile",
+        "title_and_grade": "checked_against_official_lot_facsimile",
+        "commentary": "short_paraphrase_of_official_journal_article",
+        "temple_endorsement": false
+      },
+      "text_notes": null,
+      "rights_note": "Traditional verse transcribed as historical text; modern article summarized briefly with source link. No journal artwork or full modern article reproduced."
+    },
+    {
+      "id": "lungshan-guanyin-100-006",
+      "temple_id": "bangka-lungshan-taipei",
+      "system_id": "lungshan-guanyin-100",
+      "number": 6,
+      "title_zh": "藺相如完璧歸趙",
+      "fortune_level": "中平",
+      "fortune_level_note": "照錄籤紙等級；屬傳統分類，不代表未來機率。",
+      "original_zh": [
+        "投身巖下飼於菟",
+        "須是還他大丈夫",
+        "捨己也應難再得",
+        "通行天下此人無"
+      ],
+      "translation_en": [
+        "To cast oneself below the cliff to feed a tiger",
+        "Requires a person of extraordinary courage.",
+        "Such self-giving is difficult to find again.",
+        "Across the world, such a person has no equal."
+      ],
+      "translation_status": "AI-authored draft; not temple-approved; bilingual human review pending",
+      "figures": [
+        "藺相如",
+        "秦昭王",
+        "趙惠文王"
+      ],
+      "related_allusions": [
+        "《薛仁貴征東》：薛仁貴救唐太宗"
+      ],
+      "allusion_summary_zh": "文章並述薛仁貴救駕與藺相如保璧，將勇氣、能力和危局中的智慧並讀。",
+      "temple_commentary_summary_zh": "可反思勇氣與判斷的關係；投身飼虎是文學意象，不是行動指令。",
+      "cultural_note_en": "The journal juxtaposes Xue Rengui's rescue and Lin Xiangru's diplomacy. Feeding the tiger is literary imagery, never an instruction to risk one's life.",
+      "topic_tags": [
+        "career"
+      ],
+      "topic_tag_status": "Editorial retrieval tags, not temple predictions",
+      "source_topic_labels": [
+        "求財",
+        "婚姻",
+        "疾病"
+      ],
+      "source": {
+        "publisher": "財團法人台北市艋舺龍山寺",
+        "publication": "艋舺龍山寺季刊",
+        "issue": 28,
+        "article_title": "藺相如完璧歸趙",
+        "printed_pages": "06–07",
+        "pdf_pages": [
+          7
+        ],
+        "url": "https://www.lungshan.org.tw/lungshan/eBooks/028.pdf#page=7"
+      },
+      "verification": {
+        "date": "2026-11-16",
+        "original": "visually_checked_against_official_lot_facsimile",
+        "title_and_grade": "checked_against_official_lot_facsimile",
+        "commentary": "short_paraphrase_of_official_journal_article",
+        "temple_endorsement": false
+      },
+      "text_notes": null,
+      "rights_note": "Traditional verse transcribed as historical text; modern article summarized briefly with source link. No journal artwork or full modern article reproduced."
+    },
+    {
+      "id": "lungshan-guanyin-100-007",
+      "temple_id": "bangka-lungshan-taipei",
+      "system_id": "lungshan-guanyin-100",
+      "number": 7,
+      "title_zh": "廉將軍思用趙人",
+      "fortune_level": null,
+      "fortune_level_note": "官方籤紙圖版此欄未印等級；保留空值。",
+      "original_zh": [
+        "奔波役役重重險",
+        "帶水拖泥又渡山",
+        "更慮他方求別用",
+        "千山萬水未能還"
+      ],
+      "translation_en": [
+        "Restless travel brings danger after danger.",
+        "Dragging through water and mud, one crosses mountains.",
+        "One considers seeking a different appointment elsewhere.",
+        "Across countless mountains and rivers, return remains out of reach."
+      ],
+      "translation_status": "AI-authored draft; not temple-approved; bilingual human review pending",
+      "figures": [
+        "廉頗"
+      ],
+      "related_allusions": [
+        "杜牧〈杜秋娘詩〉：杜秋娘"
+      ],
+      "allusion_summary_zh": "文章並讀杜秋娘失勢與廉頗盼再受趙國任用，呈現去留之間的困境。",
+      "temple_commentary_summary_zh": "遠行或另尋機會未必解決原有困難；先辨識阻礙與牽掛。",
+      "cultural_note_en": "Lian Po longs to serve Zhao again. The journal also discusses Du Qiuniang, highlighting displacement and uncertainty about departure and return.",
+      "topic_tags": [
+        "career"
+      ],
+      "topic_tag_status": "Editorial retrieval tags, not temple predictions",
+      "source_topic_labels": [
+        "求財",
+        "婚姻",
+        "疾病"
+      ],
+      "source": {
+        "publisher": "財團法人台北市艋舺龍山寺",
+        "publication": "艋舺龍山寺季刊",
+        "issue": 29,
+        "article_title": "廉將軍思用趙人",
+        "printed_pages": "06–07",
+        "pdf_pages": [
+          8,
+          9
+        ],
+        "url": "https://www.lungshan.org.tw/lungshan/eBooks/029.pdf#page=9"
+      },
+      "verification": {
+        "date": "2026-11-16",
+        "original": "visually_checked_against_official_lot_facsimile",
+        "title_and_grade": "checked_against_official_lot_facsimile",
+        "commentary": "short_paraphrase_of_official_journal_article",
+        "temple_endorsement": false
+      },
+      "text_notes": null,
+      "rights_note": "Traditional verse transcribed as historical text; modern article summarized briefly with source link. No journal artwork or full modern article reproduced."
+    },
+    {
+      "id": "lungshan-guanyin-100-008",
+      "temple_id": "bangka-lungshan-taipei",
+      "system_id": "lungshan-guanyin-100",
+      "number": 8,
+      "title_zh": "范文公斷齏畫粥",
+      "fortune_level": "上上",
+      "fortune_level_note": "照錄籤紙等級；屬傳統分類，不代表未來機率。",
+      "original_zh": [
+        "歲寒松柏古栽培",
+        "雨雪風霜總不摧",
+        "異日必當成大用",
+        "功名作個棟樑材"
+      ],
+      "translation_en": [
+        "Pine and cypress have long been nurtured through winter.",
+        "Rain, snow, wind, and frost do not break them.",
+        "In time they may serve a great purpose.",
+        "They become timber fit for the pillars and beams."
+      ],
+      "translation_status": "AI-authored draft; not temple-approved; bilingual human review pending",
+      "figures": [
+        "范仲淹"
+      ],
+      "related_allusions": [
+        "《山神廟裴度還帶》：裴度"
+      ],
+      "allusion_summary_zh": "文章並述裴度還帶與范仲淹苦讀，強調困頓中的正直、學習及利他。",
+      "temple_commentary_summary_zh": "松柏象徵在困難中培養能力與品格；不等同保證功名。",
+      "cultural_note_en": "The journal pairs Fan Zhongyan's austere studies with Pei Du returning a lost belt. Winter trees symbolize resilience, integrity, and service.",
+      "topic_tags": [
+        "career",
+        "study"
+      ],
+      "topic_tag_status": "Editorial retrieval tags, not temple predictions",
+      "source_topic_labels": [
+        "求財",
+        "婚姻",
+        "疾病"
+      ],
+      "source": {
+        "publisher": "財團法人台北市艋舺龍山寺",
+        "publication": "艋舺龍山寺季刊",
+        "issue": 30,
+        "article_title": "范文公斷齏畫粥",
+        "printed_pages": "06–07",
+        "pdf_pages": [
+          8,
+          9
+        ],
+        "url": "https://www.lungshan.org.tw/lungshan/eBooks/030.pdf#page=9"
+      },
+      "verification": {
+        "date": "2026-11-16",
+        "original": "visually_checked_against_official_lot_facsimile",
+        "title_and_grade": "checked_against_official_lot_facsimile",
+        "commentary": "short_paraphrase_of_official_journal_article",
+        "temple_endorsement": false
+      },
+      "text_notes": "籤題齏字以通行字形錄入；原圖可供覆核。",
+      "rights_note": "Traditional verse transcribed as historical text; modern article summarized briefly with source link. No journal artwork or full modern article reproduced."
+    },
+    {
+      "id": "lungshan-guanyin-100-009",
+      "temple_id": "bangka-lungshan-taipei",
+      "system_id": "lungshan-guanyin-100",
+      "number": 9,
+      "title_zh": "趙韓王半部論語定天下",
+      "fortune_level": "上上",
+      "fortune_level_note": "照錄籤紙等級；屬傳統分類，不代表未來機率。",
+      "original_zh": [
+        "勞君問我心中事",
+        "此意偏宜說向公",
+        "一片靈臺明似鏡",
+        "恰如明月正當空"
+      ],
+      "translation_en": [
+        "You have taken the trouble to ask what is in my heart.",
+        "This meaning is especially fitting to share with you.",
+        "The mind is clear like a mirror.",
+        "It is like the bright moon at the center of the sky."
+      ],
+      "translation_status": "AI-authored draft; not temple-approved; bilingual human review pending",
+      "figures": [
+        "趙普"
+      ],
+      "related_allusions": [
+        "《三國演義》：諸葛亮初用兵"
+      ],
+      "allusion_summary_zh": "籤題講趙普運用《論語》治事；文章另談諸葛亮用兵，重點在學以致用。",
+      "temple_commentary_summary_zh": "清明如鏡的意象可用來反思判斷；理解與實踐應相互配合。",
+      "cultural_note_en": "The title refers to Zhao Pu applying the Analects. A separate Zhuge Liang episode illustrates using knowledge with clear judgment.",
+      "topic_tags": [
+        "career",
+        "study"
+      ],
+      "topic_tag_status": "Editorial retrieval tags, not temple predictions",
+      "source_topic_labels": [
+        "求財",
+        "婚姻",
+        "疾病"
+      ],
+      "source": {
+        "publisher": "財團法人台北市艋舺龍山寺",
+        "publication": "艋舺龍山寺季刊",
+        "issue": 31,
+        "article_title": "趙韓王半部論語定天下",
+        "printed_pages": "02–03",
+        "pdf_pages": [
+          4,
+          5
+        ],
+        "url": "https://www.lungshan.org.tw/lungshan/eBooks/031.pdf#page=5"
+      },
+      "verification": {
+        "date": "2026-11-16",
+        "original": "visually_checked_against_official_lot_facsimile",
+        "title_and_grade": "checked_against_official_lot_facsimile",
+        "commentary": "short_paraphrase_of_official_journal_article",
+        "temple_endorsement": false
+      },
+      "text_notes": null,
+      "rights_note": "Traditional verse transcribed as historical text; modern article summarized briefly with source link. No journal artwork or full modern article reproduced."
+    },
+    {
+      "id": "lungshan-guanyin-100-010",
+      "temple_id": "bangka-lungshan-taipei",
+      "system_id": "lungshan-guanyin-100",
+      "number": 10,
+      "title_zh": "秦昭王連城求趙璧",
+      "fortune_level": null,
+      "fortune_level_note": "官方籤紙圖版此欄未印等級；保留空值。",
+      "original_zh": [
+        "櫝藏無價寶和珍",
+        "只管他鄉外處尋",
+        "好似將燈來覓火",
+        "不如安靜莫勞心"
+      ],
+      "translation_en": [
+        "A priceless treasure lies stored in its casket.",
+        "Yet one keeps searching in distant places.",
+        "It is like carrying a lamp to look for fire.",
+        "Better to become still than exhaust the mind."
+      ],
+      "translation_status": "AI-authored draft; not temple-approved; bilingual human review pending",
+      "figures": [
+        "秦昭王",
+        "藺相如",
+        "趙惠文王"
+      ],
+      "related_allusions": [
+        "孫臏、龐涓：馬陵之戰"
+      ],
+      "allusion_summary_zh": "文章並述龐涓敗於馬陵與秦昭王求和氏璧，提醒留意自負和向外求取。",
+      "temple_commentary_summary_zh": "先認識已具備的資源與限制，再思考外求是否必要。",
+      "cultural_note_en": "The journal connects two distinct stories: Pang Juan at Maling and Qin's attempt to obtain Zhao's jade. The image invites attention to existing resources.",
+      "topic_tags": [
+        "wealth",
+        "career"
+      ],
+      "topic_tag_status": "Editorial retrieval tags, not temple predictions",
+      "source_topic_labels": [
+        "求財",
+        "婚姻",
+        "疾病"
+      ],
+      "source": {
+        "publisher": "財團法人台北市艋舺龍山寺",
+        "publication": "艋舺龍山寺季刊",
+        "issue": 32,
+        "article_title": "秦昭王連城求趙璧",
+        "printed_pages": "02–03",
+        "pdf_pages": [
+          4,
+          5
+        ],
+        "url": "https://www.lungshan.org.tw/lungshan/eBooks/032.pdf#page=5"
+      },
+      "verification": {
+        "date": "2026-11-16",
+        "original": "visually_checked_against_official_lot_facsimile",
+        "title_and_grade": "checked_against_official_lot_facsimile",
+        "commentary": "short_paraphrase_of_official_journal_article",
+        "temple_endorsement": false
+      },
+      "text_notes": null,
+      "rights_note": "Traditional verse transcribed as historical text; modern article summarized briefly with source link. No journal artwork or full modern article reproduced."
+    }
+  ]
+}
