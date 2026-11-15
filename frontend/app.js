@@ -10,6 +10,63 @@ let mode = 'local';
 let revision = 0;
 let cardBlob = null;
 let previewUrl = null;
+const normalizeSearch = value => value.normalize('NFKC').toLowerCase().replace(/[\s，。、；：！？]/g, '');
+
+function renderLots() {
+  const query = normalizeSearch(el('lot-search').value);
+  const start = Number(el('lot-range').value || 1);
+  const matches = catalog.filter(record => query
+    ? /^\d+$/.test(query) ? record.number === Number(query) : normalizeSearch(record.title_zh + (record.title_aliases || []).join('') + record.original_zh.join('') + record.translation_en.join(' ')).includes(query)
+    : record.number >= start && record.number < start + 10);
+  el('lots').replaceChildren(...matches.map(record => {
+    const button = document.createElement('button');
+    button.className = 'lot';
+    button.type = 'button';
+    button.dataset.lot = record.number;
+    button.textContent = numberLabel(record.number);
+    button.title = record.title_zh;
+    button.setAttribute('aria-label', bilingual('第 ' + record.number + ' 首：', 'Lot ' + record.number + ': ') + record.title_zh);
+    button.setAttribute('aria-pressed', String(current?.number === record.number));
+    button.onclick = () => choosePoem(record.number, true, false);
+    return button;
+  }));
+  setText('lot-count', query
+    ? bilingual('找到 ' + matches.length + ' 首', matches.length + ' matching poems')
+    : bilingual('第 ' + start + '–' + Math.min(start + 9, catalog.length) + ' 首 · 共 ' + catalog.length + ' 首', 'Lots ' + start + '–' + Math.min(start + 9, catalog.length) + ' of ' + catalog.length));
+}
+
+el('lot-search').oninput = renderLots;
+el('lot-range').onchange = () => { el('lot-search').value = ''; renderLots(); };
+
+function showGuide() {
+  const en = document.documentElement.lang === 'en';
+  setText('plain-meaning', en ? current.plain_meaning_en : current.plain_meaning_zh);
+  setText('guide-allusion', en ? current.cultural_note_en : current.allusion_summary_zh);
+  setText('traditional-explanation', current.traditional_explanation);
+  setText('official-commentary', current.temple_commentary_summary_zh
+    ? bilingual('官方季刊摘要：' + current.temple_commentary_summary_zh, 'Official journal: see the source link for the original Chinese commentary.') : '');
+  el('guide-reflections').replaceChildren(...(en ? current.reflections_en : current.reflections_zh).map(text => {
+    const li = document.createElement('li'); li.textContent = text; return li;
+  }));
+  el('line-meanings').replaceChildren(...current.original_zh.map((line, index) => {
+    const row = document.createElement('div');
+    const dt = document.createElement('dt'); dt.textContent = line;
+    const dd = document.createElement('dd'); dd.textContent = en ? current.translation_en[index] : current.line_meanings_zh[index];
+    row.append(dt, dd); return row;
+  }));
+  const official = current.verification.evidence_tier === 'official_journal';
+  setText('evidence-label', official
+    ? bilingual('籤文：已核對官方季刊', 'Verse: checked against official journal')
+    : bilingual('籤文：民間轉錄比對 · 待廟方原件覆核', 'Verse: compared transcriptions · temple-original review pending'));
+  setText('source-citation', bilingual(current.source.citation_zh, current.source.citation_en));
+  el('source-links').replaceChildren(...current.sources.map(source => {
+    const li = document.createElement('li'); const link = document.createElement('a');
+    link.href = source.url; link.target = '_blank'; link.rel = 'noopener noreferrer';
+    link.textContent = bilingual(source.title_zh, source.title_en) + ' ↗'; li.append(link); return li;
+  }));
+  setText('text-notes', bilingual(current.text_notes || '', current.text_notes_en || ''));
+  el('poem-guide').hidden = false;
+}
 
 function resetCard() {
   if (previewUrl) URL.revokeObjectURL(previewUrl);
@@ -38,14 +95,10 @@ function showPoem(animate = false) {
   setText('lot-label', numberLabel(current.number));
   setText('poem-title', current.title_zh);
   setText('grade', bilingual('傳統等級：', 'Traditional grade: ') +
-    (current.fortune_level || bilingual('原圖未標示', 'Not printed')));
+    (current.fortune_level || bilingual('來源未列等級', 'No grade listed in source')));
   setText('poem-text', current.original_zh.join('\n'));
   setText('translation', current.translation_en.join('\n'));
-  el('poem-source').href = current.source.url;
-  setText('source-citation', bilingual(
-    '《艋舺龍山寺季刊》第 ' + current.source.issue + ' 期〈' + current.source.article_title + '〉，印刷頁 ' + current.source.printed_pages + '（PDF 第 ' + current.source.pdf_pages.join('、') + ' 頁）。',
-    'Bangka Lungshan Temple Journal · Issue ' + current.source.issue + ' · “' + current.source.article_title + '” · Printed pages ' + current.source.printed_pages + ' (PDF pages ' + current.source.pdf_pages.join(', ') + ').'
-  ));
+  showGuide();
   if (animate) {
     const label = el('lot-label');
     if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
@@ -54,11 +107,16 @@ function showPoem(animate = false) {
   }
 }
 
-function choosePoem(number, animate = false) {
+function choosePoem(number, animate = false, reveal = true) {
   const chosen = catalog.find(record => record.number === number);
   if (!chosen) return;
   if (chosen !== current) resetReading();
   current = chosen;
+  if (reveal) {
+    el('lot-search').value = '';
+    el('lot-range').value = String(Math.floor((number - 1) / 10) * 10 + 1);
+  }
+  renderLots();
   showPoem(animate);
 }
 
@@ -68,6 +126,7 @@ function setLanguage(language) {
   el('zhBtn').setAttribute('aria-pressed', String(language !== 'en'));
   el('enBtn').setAttribute('aria-pressed', String(language === 'en'));
   resetReading();
+  renderLots();
   showPoem();
 }
 
@@ -100,15 +159,10 @@ async function loadCatalog() {
     const response = await fetch('/api/catalog');
     if (!response.ok) throw new Error();
     catalog = (await response.json()).records;
-    for (const record of catalog) {
-      const button = document.createElement('button');
-      button.className = 'lot';
-      button.type = 'button';
-      button.dataset.lot = record.number;
-      button.textContent = numberLabel(record.number);
-      button.title = record.title_zh;
-      button.onclick = () => choosePoem(record.number, true);
-      el('lots').append(button);
+    for (let start = 1; start <= catalog.length; start += 10) {
+      const option = document.createElement('option'); option.value = start;
+      option.textContent = start + '–' + Math.min(start + 9, catalog.length);
+      el('lot-range').append(option);
     }
     choosePoem(catalog[0].number);
     el('draw').disabled = false;
@@ -133,7 +187,7 @@ function displayReading(data) {
     const link = document.createElement('a');
     link.href = '#poem-reference';
     link.onclick = () => { el('poem-reference').open = true; };
-    link.textContent = bilingual(source.title, 'Lungshan Temple journal · Issue ' + data.record.source.issue) + bilingual(' · 查看來源', ' · View source');
+    link.textContent = bilingual(source.title, source.title_en || source.title) + bilingual(' · 查看來源', ' · View source');
     return link;
   });
   el('sources').replaceChildren(...sources);
@@ -210,7 +264,7 @@ async function composeCard(imageBlob, record) {
     record.translation_en.forEach((line, index) => context.fillText(line, 480, 965 + index * 44, 850));
     context.fillStyle = '#695c4b';
     context.font = '21px "DM Sans", sans-serif';
-    context.fillText('English draft · AI illustration · Temple journal, issue ' + record.source.issue, 480, 1191, 850);
+    context.fillText('English draft · AI illustration · ' + (record.source.issue ? 'Temple journal, issue ' + record.source.issue : 'Independent transcription; see source'), 480, 1191, 850);
     context.font = '18px "DM Sans", sans-serif';
     context.fillText(record.source.url, 480, 1230, 850);
     return await new Promise((resolve, reject) => canvas.toBlob(blob => {

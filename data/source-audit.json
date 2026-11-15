@@ -1,0 +1,2553 @@
+{
+  "source": "http://www.chance.org.tw/籤詩集/觀音一百籤.zip",
+  "archive_record_dates": "2007-09-15",
+  "scope": "Independent older witness; mixes variants in separate columns, not a temple-certified edition. Only compare 詩曰一 and heading occurrence, not grades/解.",
+  "checked_on": "2026-11-16",
+  "limitations": "Comparison sources may share textual ancestry. Matching transcriptions do not establish independent primary verification. Archive file dates are internal metadata, not proven publication dates.",
+  "records": [
+    {
+      "number": 1,
+      "pdways_title": "宋太祖黃袍加身",
+      "chance_story_titles": [
+        "1.鍾離成道 ",
+        "2.宋太祖黃袍加身 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "天開地闢結良緣",
+        "日吉時良萬事全",
+        "若得此籤非小可",
+        "人行中正帝王宣"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "天開地闢結良緣",
+        "日吉時良萬事全",
+        "若得此籤非小可",
+        "人行中正帝王宣"
+      ]
+    },
+    {
+      "number": 2,
+      "pdways_title": "姜太公渭水垂釣",
+      "chance_story_titles": [
+        "1.蘇秦不第 ",
+        "2.姜太公渭水垂釣 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "鯨魚未化守江湖",
+        "未許升騰離碧波",
+        "異日崢嶸身變態",
+        "從教一躍禹門過"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "鯨魚未化守江湖",
+        "未許升騰離碧波",
+        "異日崢嶸身變態",
+        "從教一躍禹門過"
+      ]
+    },
+    {
+      "number": 3,
+      "pdways_title": "燕將獨守聊城",
+      "chance_story_titles": [
+        "1.董永遇仙 （故事與籤詩不合",
+        "2.董永賣身 （故事與籤詩不合） "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "衝風冒雨去還歸",
+        "役役勞身似燕兒",
+        "啣得泥來呈疊後",
+        "到頭疊壞復成泥"
+      ],
+      "verse_differences": [
+        {
+          "line": 3,
+          "pdways": "啣得泥來成疊後",
+          "chance": "啣得泥來呈疊後"
+        }
+      ],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "衝風冒雨去還歸",
+        "役役勞身似燕兒",
+        "啣得泥來成疊後",
+        "到頭疊壞復成泥"
+      ]
+    },
+    {
+      "number": 4,
+      "pdways_title": "長樂老歷相五代",
+      "chance_story_titles": [
+        "1.玉蓮會十朋 ",
+        "2.長樂老歷相五代 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "菱花鏡破復重圓",
+        "女再求夫男再婚",
+        "自此門閭重改換",
+        "更添福祿與兒孫"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "菱花鏡破復重圓",
+        "女再求夫男再婚",
+        "自此門閭重改換",
+        "更添福祿與兒孫"
+      ]
+    },
+    {
+      "number": 5,
+      "pdways_title": "燕昭王為郭隗築黃金臺",
+      "chance_story_titles": [
+        "1.劉晨遇仙 ",
+        "2.燕昭王為郭隗築黃金臺 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "一鋤掘地要求泉",
+        "努力求之得最先",
+        "無意俄然遇知己",
+        "相逢攜手上青天"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "一鋤掘地要求泉",
+        "努力求之得最先",
+        "無意俄然遇知己",
+        "相逢攜手上青天"
+      ]
+    },
+    {
+      "number": 6,
+      "pdways_title": "藺相如完璧歸趙",
+      "chance_story_titles": [
+        "1.仁貴遇主 ",
+        "2.藺相如完璧歸趙 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "投身巖下飼於菟",
+        "須是還他大丈夫",
+        "捨己也應難再得",
+        "通行天下此人無"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "投身巖下飼於菟",
+        "須是還他大丈夫",
+        "捨己也應難再得",
+        "通行天下此人無"
+      ]
+    },
+    {
+      "number": 7,
+      "pdways_title": "廉將軍思用趙人",
+      "chance_story_titles": [
+        "1.蘇娘走難 ",
+        "2.廉將軍思用趙人 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "奔波役役重重險",
+        "帶水拖泥又渡山",
+        "更慮他方求別用",
+        "千山萬水未能還"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "奔波役役重重險",
+        "帶水拖泥又渡山",
+        "更慮他方求別用",
+        "千山萬水未能還"
+      ]
+    },
+    {
+      "number": 8,
+      "pdways_title": "范文公斷齏畫粥",
+      "chance_story_titles": [
+        "1.范文正公斷虀畫粥 ",
+        "2. 裴度還帶 "
+      ],
+      "title_exact_attested": false,
+      "chance_original_zh": [
+        "歲寒松柏古栽培",
+        "雨雪風霜總不摧",
+        "異日必當成大用",
+        "功名作個棟樑材"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "歲寒松柏古栽培",
+        "雨雪風霜總不摧",
+        "異日必當成大用",
+        "功名作個棟樑材"
+      ]
+    },
+    {
+      "number": 9,
+      "pdways_title": "趙韓王半部論語定天下",
+      "chance_story_titles": [
+        "1.孔明點將 ",
+        "2.三顧草廬 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "勞苦問我心中事",
+        "此意偏宜說向公",
+        "一片靈臺明似鏡",
+        "恰如明月正當空"
+      ],
+      "verse_differences": [
+        {
+          "line": 1,
+          "pdways": "勞君問我心中事",
+          "chance": "勞苦問我心中事"
+        }
+      ],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "勞君問我心中事",
+        "此意偏宜說向公",
+        "一片靈臺明似鏡",
+        "恰如明月正當空"
+      ]
+    },
+    {
+      "number": 10,
+      "pdways_title": "秦昭王連城求趙璧",
+      "chance_story_titles": [
+        "1.龐涓觀陣 ",
+        "2.秦昭王連城求趙璧 （故事同第六籤，但主人翁不同，意涵也大不相同） "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "櫝藏無價寶和珍",
+        "只管他鄉外處尋",
+        "好似將燈來覔火",
+        "不如安靜莫勞心"
+      ],
+      "verse_differences": [
+        {
+          "line": 3,
+          "pdways": "好似將燈來覓火",
+          "chance": "好似將燈來覔火"
+        }
+      ],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "櫝藏無價寶和珍",
+        "只管他鄉外處尋",
+        "好似將燈來覔火",
+        "不如安靜莫勞心"
+      ]
+    },
+    {
+      "number": 11,
+      "pdways_title": "劉先生入贅東吳",
+      "chance_story_titles": [
+        "1.書薦姜維 (書獻姜維) ",
+        "2.劉先生入贅東吳 （即三國孔明『錦囊妙計』、『孫權嫁妹』故事） "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "欲求好事喜非常",
+        "爭相姻親只暫忙",
+        "畢竟到頭成好事",
+        "貴人接引貴人鄉"
+      ],
+      "verse_differences": [
+        {
+          "line": 2,
+          "pdways": "爭奈姻親只暫忙",
+          "chance": "爭相姻親只暫忙"
+        }
+      ],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "欲求好事喜非常",
+        "爭相姻親只暫忙",
+        "畢竟到頭成好事",
+        "貴人接引貴人鄉"
+      ]
+    },
+    {
+      "number": 12,
+      "pdways_title": "包胥九頓泣秦庭",
+      "chance_story_titles": [
+        "1.武吉遇師 ",
+        "2.包胥九頓泣秦庭 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "時臨否極泰富來",
+        "抖擻從君出暗埃",
+        "若欲卯寅佳信至",
+        "管教立志事和諧"
+      ],
+      "verse_differences": [
+        {
+          "line": 1,
+          "pdways": "時臨否極泰當來",
+          "chance": "時臨否極泰富來"
+        },
+        {
+          "line": 3,
+          "pdways": "若遇卯寅佳信至",
+          "chance": "若欲卯寅佳信至"
+        }
+      ],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "時臨否極泰當來",
+        "抖擻從君出暗埃",
+        "若遇卯寅佳信至",
+        "管教立志事和諧"
+      ]
+    },
+    {
+      "number": 13,
+      "pdways_title": "信陵君存趙辭封",
+      "chance_story_titles": [
+        "1.羅通拜帥 ",
+        "2.信陵君存趙辭封 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "自小生身富貴家",
+        "眼前萬事總奢華",
+        "要君賜受金魚袋",
+        "四海傳名足可誇"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "自小生身富貴家",
+        "眼前萬事總奢華",
+        "要君賜受金魚袋",
+        "四海傳名足可誇"
+      ]
+    },
+    {
+      "number": 14,
+      "pdways_title": "管仲三熏三沐見齊桓",
+      "chance_story_titles": [
+        "1.子牙棄官 ",
+        "2.管仲三薰三沐見齊桓 "
+      ],
+      "title_exact_attested": false,
+      "chance_original_zh": [
+        "宛如仙鶴出樊籠",
+        "脫却羈縻處處通",
+        "南北東西無障碍",
+        "任君直上九霄中"
+      ],
+      "verse_differences": [
+        {
+          "line": 2,
+          "pdways": "脫卻羈縻處處通",
+          "chance": "脫却羈縻處處通"
+        },
+        {
+          "line": 3,
+          "pdways": "南北東西無障礙",
+          "chance": "南北東西無障碍"
+        }
+      ],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "宛如仙鶴出樊籠",
+        "脫却羈縻處處通",
+        "南北東西無障碍",
+        "任君直上九霄中"
+      ]
+    },
+    {
+      "number": 15,
+      "pdways_title": "商君不聽趙良言",
+      "chance_story_titles": [
+        "1.蘇秦得志 ",
+        "2.商君不聽趙良言 （商君即商鞅） "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "觸人口氣最難吞",
+        "忽有災危禍到門",
+        "卵破朝空無宿處",
+        "深為穩便把心存"
+      ],
+      "verse_differences": [
+        {
+          "line": 3,
+          "pdways": "卵破巢空無宿處",
+          "chance": "卵破朝空無宿處"
+        }
+      ],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "觸人口氣最難吞",
+        "忽有災危禍到門",
+        "卵破巢空無宿處",
+        "深為穩便把心存"
+      ]
+    },
+    {
+      "number": 16,
+      "pdways_title": "明神宗要活海瑞",
+      "chance_story_titles": [
+        "1.葉夢熊朝帝 ",
+        "2.明神宗要還活海瑞 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "攢眉思慮暫時開",
+        "咫尺雲開見日來",
+        "宛如汙泥中片玉",
+        "良工一舉出塵埃"
+      ],
+      "verse_differences": [
+        {
+          "line": 3,
+          "pdways": "宛似污泥中片玉",
+          "chance": "宛如汙泥中片玉"
+        }
+      ],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "攢眉思慮暫時開",
+        "咫尺雲開見日來",
+        "宛似汙泥中片玉",
+        "良工一舉出塵埃"
+      ]
+    },
+    {
+      "number": 17,
+      "pdways_title": "李斯遺藥殺韓非",
+      "chance_story_titles": [
+        "1.曹操話梅止渴 ",
+        "2.李斯遺藥殺韓非 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "莫聽閑言與是非",
+        "晨昏只好念阿彌",
+        "若將妄語為真實",
+        "畫餅如何療得飢"
+      ],
+      "verse_differences": [
+        {
+          "line": 1,
+          "pdways": "莫聽閒言與是非",
+          "chance": "莫聽閑言與是非"
+        }
+      ],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "莫聽閑言與是非",
+        "晨昏只好念阿彌",
+        "若將妄語為真實",
+        "畫餅如何療得飢"
+      ]
+    },
+    {
+      "number": 18,
+      "pdways_title": "鬼谷子演課",
+      "chance_story_titles": [
+        "1.曹國舅為仙 ",
+        "2.鬼谷子演課 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "金烏西墜兔東臨",
+        "日夜循環亘古今",
+        "僧道得之無不利",
+        "工商農士各開心"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "金烏西墜兔東臨",
+        "日夜循環亘古今",
+        "僧道得之無不利",
+        "工商農士各開心"
+      ]
+    },
+    {
+      "number": 19,
+      "pdways_title": "楊雄仕新為莽大夫",
+      "chance_story_titles": [
+        "1.子儀封王 （籤詩與故事不合） ",
+        "2.揚雄仕新為莽大夫 "
+      ],
+      "title_exact_attested": false,
+      "chance_original_zh": [
+        "急水灘頭放艇時",
+        "狂風作浪欲何為",
+        "待他浪靜風停後",
+        "穩載船歸過不危"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "急水灘頭放艇時",
+        "狂風作浪欲何為",
+        "待他浪靜風停後",
+        "穩載船歸過不危"
+      ]
+    },
+    {
+      "number": 20,
+      "pdways_title": "蘇武授官典屬國",
+      "chance_story_titles": [
+        "1.姜太公遇文王 ",
+        "2.蘇武援官典屬國 "
+      ],
+      "title_exact_attested": false,
+      "chance_original_zh": [
+        "當春久雨喜初晴",
+        "玉兔金烏漸漸明",
+        "舊事已成新事遂",
+        "看看一跳入蓬瀛"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "當春久雨喜初晴",
+        "玉兔金烏漸漸明",
+        "舊事已成新事遂",
+        "看看一跳入蓬瀛"
+      ]
+    },
+    {
+      "number": 21,
+      "pdways_title": "邵康節定陰陽",
+      "chance_story_titles": [
+        "1.李旦龍鳳配合 ",
+        "2.邵康節定陰陽 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "陰陽道合總由天",
+        "女嫁男婚豈偶然",
+        "但看龍蛇堪運動",
+        "熊羆叶夢喜團圓"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "陰陽道合總由天",
+        "女嫁男婚豈偶然",
+        "但看龍蛇堪運動",
+        "熊羆叶夢喜團圓"
+      ]
+    },
+    {
+      "number": 22,
+      "pdways_title": "王孝先為民祈禱",
+      "chance_story_titles": [
+        "1.六郎逢救 ",
+        "2.王孝先為民祈禱 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "四郊田畝皆枯竭",
+        "久旱俄然三日霖",
+        "花果草芽俱潤澤",
+        "始知一兩值千金"
+      ],
+      "verse_differences": [
+        {
+          "line": 3,
+          "pdways": "花菓草芽俱潤澤",
+          "chance": "花果草芽俱潤澤"
+        },
+        {
+          "line": 4,
+          "pdways": "始知一雨值千金",
+          "chance": "始知一兩值千金"
+        }
+      ],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "四郊田畝皆枯竭",
+        "久旱俄然三日霖",
+        "花果草芽俱潤澤",
+        "始知一雨值千金"
+      ]
+    },
+    {
+      "number": 23,
+      "pdways_title": "孫策以璽借袁兵",
+      "chance_story_titles": [
+        "1.懷德招親 ",
+        "2.孫策以璽借袁兵 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "欲攀仙桂蟾宮去",
+        "豈慮天門不放開",
+        "謀望一般音信好",
+        "高人自送嶺頭來"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "欲攀仙桂蟾宮去",
+        "豈慮天門不放開",
+        "謀望一般音信好",
+        "高人自送嶺頭來"
+      ]
+    },
+    {
+      "number": 24,
+      "pdways_title": "文種不聽范少伯",
+      "chance_story_titles": [
+        "1.殷郊遇師 ",
+        "2.文種不聽范少伯 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "不成鄰里不成家",
+        "水泡痴人似落花",
+        "若問君恩難得力",
+        "到頭畢竟事如蔴"
+      ],
+      "verse_differences": [
+        {
+          "line": 4,
+          "pdways": "到頭畢竟事如麻",
+          "chance": "到頭畢竟事如蔴"
+        }
+      ],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "不成鄰里不成家",
+        "水泡痴人似落花",
+        "若問君恩難得力",
+        "到頭畢竟事如蔴"
+      ]
+    },
+    {
+      "number": 25,
+      "pdways_title": "伍子胥過昭關",
+      "chance_story_titles": [
+        "1. 姚能受職 （本籤多不採用此故事",
+        "2.伍子胥過昭關 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "過了憂危第幾重",
+        "從今再歷永無凶",
+        "寬心自有寬心計",
+        "得遇高人護聖功"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "過了憂危第幾重",
+        "從今再歷永無凶",
+        "寬心自有寬心計",
+        "得遇高人護聖功"
+      ]
+    },
+    {
+      "number": 26,
+      "pdways_title": "桓溫得殷浩書",
+      "chance_story_titles": [
+        "1.鍾馗得道 ",
+        "2.桓溫得殷浩書 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "上下傳來事總虛",
+        "天邊接得一封書",
+        "書中許我功名事",
+        "直待終時亦是無"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "上下傳來事總虛",
+        "天邊接得一封書",
+        "書中許我功名事",
+        "直待終時亦是無"
+      ]
+    },
+    {
+      "number": 27,
+      "pdways_title": "李鄴侯白衣宰相",
+      "chance_story_titles": [
+        "1.劉基諫主 ",
+        "2.李鄴侯白衣宰相 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "一謀一用一番機",
+        "慮後疑前不敢為",
+        "時至自然逢貴助",
+        "銀牆鐵壁好安居"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "一謀一用一番機",
+        "慮後疑前不敢為",
+        "時至自然逢貴助",
+        "銀牆鐵壁好安居"
+      ]
+    },
+    {
+      "number": 28,
+      "pdways_title": "孟嘗君雞鳴度關",
+      "chance_story_titles": [
+        "1.包公尋李后 ",
+        "2.孟嘗君雞鳴度關 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "東方月上正蟬娟",
+        "頃刻雲遮月半邊",
+        "莫道圓時還又缺",
+        "須教缺處復重圓"
+      ],
+      "verse_differences": [
+        {
+          "line": 1,
+          "pdways": "東方月上正嬋娟",
+          "chance": "東方月上正蟬娟"
+        }
+      ],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "東方月上正蟬娟",
+        "頃刻雲遮月半邊",
+        "莫道圓時還又缺",
+        "須教缺處復重圓"
+      ]
+    },
+    {
+      "number": 29,
+      "pdways_title": "百里奚食牛入相",
+      "chance_story_titles": [
+        "1.趙子龍救阿斗 ",
+        "2.百里奚飼牛入相 "
+      ],
+      "title_exact_attested": false,
+      "chance_original_zh": [
+        "寶劍光芒出匣時",
+        "匣中應不被塵欺",
+        "貴人親手提攜起",
+        "儘可防身更無疑"
+      ],
+      "verse_differences": [
+        {
+          "line": 4,
+          "pdways": "儘可防身更勿疑",
+          "chance": "儘可防身更無疑"
+        }
+      ],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "寶劍光芒出匣時",
+        "匣中應不被塵欺",
+        "貴人親手提攜起",
+        "儘可防身更勿疑"
+      ]
+    },
+    {
+      "number": 30,
+      "pdways_title": "楚懷王入秦武關",
+      "chance_story_titles": [
+        "1.棋盤大會 　",
+        "2.楚懷王入秦武關 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "勸君切莫向他求",
+        "似鶴飛來暗箭投",
+        "若去採薪蛇伏草",
+        "恐遭毒手也堪憂"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "勸君切莫向他求",
+        "似鶴飛來暗箭投",
+        "若去採薪蛇伏草",
+        "恐遭毒手也堪憂"
+      ]
+    },
+    {
+      "number": 31,
+      "pdways_title": "達摩面壁",
+      "chance_story_titles": [
+        "1.佛印會東坡 ",
+        "2.佛印會東坡 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "清閑無事靜處坐",
+        "飢時吃飯困時臥",
+        "放下身心不用忙",
+        "必定不遭殃與禍"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "清閑無事靜處坐",
+        "飢時吃飯困時臥",
+        "放下身心不用忙",
+        "必定不遭殃與禍"
+      ]
+    },
+    {
+      "number": 32,
+      "pdways_title": "常何薦馬周",
+      "chance_story_titles": [
+        "1.劉備求賢 ",
+        "2.三顧草廬 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "渺渺前途事可疑",
+        "石中藏玉有誰知",
+        "一朝良臣分明剖",
+        "始覺其中碧玉奇"
+      ],
+      "verse_differences": [
+        {
+          "line": 3,
+          "pdways": "一朝良匠分明剖",
+          "chance": "一朝良臣分明剖"
+        }
+      ],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "渺渺前途事可疑",
+        "石中藏玉有誰知",
+        "一朝良臣分明剖",
+        "始覺其中碧玉奇"
+      ]
+    },
+    {
+      "number": 33,
+      "pdways_title": "鮑叔進管仲",
+      "chance_story_titles": [
+        "1.咬金聘仁貴 ",
+        "2.鮑叔進管仲 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "石藏美玉在中心",
+        "得指何須向外尋",
+        "直待高人來剖析",
+        "恰如靈雨滌煩襟"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "石藏美玉在中心",
+        "得指何須向外尋",
+        "直待高人來剖析",
+        "恰如靈雨滌煩襟"
+      ]
+    },
+    {
+      "number": 34,
+      "pdways_title": "文中子上太平策",
+      "chance_story_titles": [
+        "1.桃園結義 ",
+        "2.文中子上太平策 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "出入行藏禮義恭",
+        "言必忠良聽必聰",
+        "心下了然俱洞徹",
+        "光明如日正當空"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "出入行藏禮義恭",
+        "言必忠良聽必聰",
+        "心下了然俱洞徹",
+        "光明如日正當空"
+      ]
+    },
+    {
+      "number": 35,
+      "pdways_title": "劉關張古城相會",
+      "chance_story_titles": [
+        "1.唐僧取經 ",
+        "2.劉關張古城相會 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "衣冠重整就宿風",
+        "道是無功卻有功",
+        "掃卻當途荊棘碍",
+        "三人共議事相同"
+      ],
+      "verse_differences": [
+        {
+          "line": 1,
+          "pdways": "衣冠重整舊宿風",
+          "chance": "衣冠重整就宿風"
+        },
+        {
+          "line": 3,
+          "pdways": "掃卻當途荊棘礙",
+          "chance": "掃卻當途荊棘碍"
+        }
+      ],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "衣冠重整舊宿風",
+        "道是無功卻有功",
+        "掃卻當途荊棘碍",
+        "三人共議事相同"
+      ]
+    },
+    {
+      "number": 36,
+      "pdways_title": "劉先主進葭萌關",
+      "chance_story_titles": [
+        "1.湘子遇寶 (賓) ",
+        "2.劉先主進葭萌關 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "目前病訟不須憂",
+        "實地資財儘可求",
+        "恰好繫猿金脫鎖",
+        "得歸仙洞去來遊"
+      ],
+      "verse_differences": [
+        {
+          "line": 3,
+          "pdways": "恰好繫猿今脫鎖",
+          "chance": "恰好繫猿金脫鎖"
+        }
+      ],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "目前病訟不須憂",
+        "實地資財儘可求",
+        "恰好繫猿金脫鎖",
+        "得歸仙洞去來遊"
+      ]
+    },
+    {
+      "number": 37,
+      "pdways_title": "管公明避隱遼東",
+      "chance_story_titles": [
+        "1.李靖歸山 ",
+        "2.管公明避隱遼東 （另稱『管幼安避隱遼東"
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "欲問身安運泰時",
+        "風中燈燭不相宜",
+        "爭如收拾深堂坐",
+        "庶免光搖近處期"
+      ],
+      "verse_differences": [
+        {
+          "line": 4,
+          "pdways": "庶免光搖靜處期",
+          "chance": "庶免光搖近處期"
+        }
+      ],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "欲問身安運泰時",
+        "風中燈燭不相宜",
+        "爭如收拾深堂坐",
+        "庶免光搖靜處期"
+      ]
+    },
+    {
+      "number": 38,
+      "pdways_title": "淮陰侯背楚歸漢",
+      "chance_story_titles": [
+        "1.何文秀遇難 ",
+        "2.淮陰侯背楚歸漢 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "鏡月當空出匣時",
+        "剎那雲霧暗迷離",
+        "寬心守待浮雲散",
+        "更改相宜可望為"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "鏡月當空出匣時",
+        "剎那雲霧暗迷離",
+        "寬心守待浮雲散",
+        "更改相宜可望為"
+      ]
+    },
+    {
+      "number": 39,
+      "pdways_title": "曹操遺禰衡投黃祖",
+      "chance_story_titles": [
+        "1.姜女尋夫 ",
+        "2.曹操遣禰衡投黃祖 "
+      ],
+      "title_exact_attested": false,
+      "chance_original_zh": [
+        "天邊消息應難問",
+        "切莫私心強望求",
+        "若把石頭磨作鏡",
+        "精神枉費一時休"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "天邊消息應難問",
+        "切莫私心強望求",
+        "若把石頭磨作鏡",
+        "精神枉費一時休"
+      ]
+    },
+    {
+      "number": 40,
+      "pdways_title": "馬援女為皇后",
+      "chance_story_titles": [
+        "1.武則天登位 ",
+        "2.馬援女為皇后 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "紅輪西墜兔東升",
+        "陰長陽消是兩形",
+        "若是女人占此卦",
+        "增添福祿稱心情"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "紅輪西墜兔東升",
+        "陰長陽消是兩形",
+        "若是女人占此卦",
+        "增添福祿稱心情"
+      ]
+    },
+    {
+      "number": 41,
+      "pdways_title": "董卓郿塢藏金",
+      "chance_story_titles": [
+        "1.董卓收呂布 ",
+        "2.董卓郿塢藏金 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "無限好事君須記",
+        "恰如認賊作為子",
+        "莫貪眼下有些甜",
+        "可慮他時還受苦"
+      ],
+      "verse_differences": [
+        {
+          "line": 2,
+          "pdways": "恰如認賊將作子",
+          "chance": "恰如認賊作為子"
+        }
+      ],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "無限好事君須記",
+        "恰如認賊作為子",
+        "莫貪眼下有些甜",
+        "可慮他時還受苦"
+      ]
+    },
+    {
+      "number": 42,
+      "pdways_title": "溫公入相除新法",
+      "chance_story_titles": [
+        "1.有蓮見母 ",
+        "2.溫公入相除新法 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "君垂恩澤潤無邊",
+        "覆禱祈禳沒黨偏",
+        "一切有情皆受用",
+        "均沾樂利得週全"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "君垂恩澤潤無邊",
+        "覆禱祈禳沒黨偏",
+        "一切有情皆受用",
+        "均沾樂利得週全"
+      ]
+    },
+    {
+      "number": 43,
+      "pdways_title": "泗水亭長作天子",
+      "chance_story_titles": [
+        "1.行者得道 ",
+        "2.泗水亭長作天子 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "天地交泰萬物新",
+        "自形自色自怡神",
+        "森羅萬象皆精彩",
+        "事事和諧得稱人"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "天地交泰萬物新",
+        "自形自色自怡神",
+        "森羅萬象皆精彩",
+        "事事和諧得稱人"
+      ]
+    },
+    {
+      "number": 44,
+      "pdways_title": "周郎赤壁敗曹兵",
+      "chance_story_titles": [
+        "1.姜維鄧艾鬥陣 ",
+        "2.周郎赤壁敗曹軍 "
+      ],
+      "title_exact_attested": false,
+      "chance_original_zh": [
+        "棋逢對手要藏機",
+        "黑白盤中未決時",
+        "到底欲知誰勝負",
+        "須教先著相機宜"
+      ],
+      "verse_differences": [
+        {
+          "line": 1,
+          "pdways": "棋逢敵手要藏機",
+          "chance": "棋逢對手要藏機"
+        }
+      ],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "棋逢對手要藏機",
+        "黑白盤中未決時",
+        "到底欲知誰勝負",
+        "須教先著相機宜"
+      ]
+    },
+    {
+      "number": 45,
+      "pdways_title": "張良受書圮上老人",
+      "chance_story_titles": [
+        "1.仁宗認母 ",
+        "2.張良受書圯上老人 "
+      ],
+      "title_exact_attested": false,
+      "chance_original_zh": [
+        "溫柔自是勝強剛",
+        "積善于門太吉昌",
+        "若是有人占此卦",
+        "宛如止渴遇瓊漿"
+      ],
+      "verse_differences": [
+        {
+          "line": 2,
+          "pdways": "積善于門大吉昌",
+          "chance": "積善于門太吉昌"
+        }
+      ],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "溫柔自是勝強剛",
+        "積善于門太吉昌",
+        "若是有人占此卦",
+        "宛如止渴遇瓊漿"
+      ]
+    },
+    {
+      "number": 46,
+      "pdways_title": "趙韓王為村學究",
+      "chance_story_titles": [
+        "1.渭水釣魚 ",
+        "2.趙韓王為村學究 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "勸君耐守舊生涯",
+        "把定身心莫聽邪",
+        "直待有人輕著力",
+        "滿園枯木再開花"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "勸君耐守舊生涯",
+        "把定身心莫聽邪",
+        "直待有人輕著力",
+        "滿園枯木再開花"
+      ]
+    },
+    {
+      "number": 47,
+      "pdways_title": "高遠夫五十得名",
+      "chance_story_titles": [
+        "1.梁灝登科 ",
+        "2.高達夫五十得名 "
+      ],
+      "title_exact_attested": false,
+      "chance_original_zh": [
+        "錦上添花色更鮮",
+        "運來祿馬喜雙全",
+        "時人莫訝功名晚",
+        "一舉登科四海傳"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "錦上添花色更鮮",
+        "運來祿馬喜雙全",
+        "時人莫訝功名晚",
+        "一舉登科四海傳"
+      ]
+    },
+    {
+      "number": 48,
+      "pdways_title": "班超萬里封侯",
+      "chance_story_titles": [
+        "1.韓信掛帥 ",
+        "2.班定遠投筆從軍 "
+      ],
+      "title_exact_attested": false,
+      "chance_original_zh": [
+        "鵾鳥秋光化作鵬",
+        "遨翔得意盡飛騰",
+        "直沖萬里雲霄外",
+        "任是諸禽總不能"
+      ],
+      "verse_differences": [
+        {
+          "line": 2,
+          "pdways": "翱翔得意盡飛騰",
+          "chance": "遨翔得意盡飛騰"
+        }
+      ],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "鵾鳥秋光化作鵬",
+        "遨翔得意盡飛騰",
+        "直沖萬里雲霄外",
+        "任是諸禽總不能"
+      ]
+    },
+    {
+      "number": 49,
+      "pdways_title": "太子丹尊事荊軻",
+      "chance_story_titles": [
+        "1.王祥求鯉 ",
+        "2.太子丹尊事荊軻 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "營圖萬事若冰澌",
+        "何必慳貪苦所為",
+        "只好靜心閑處坐",
+        "待他興變復奚疑"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "營圖萬事若冰澌",
+        "何必慳貪苦所為",
+        "只好靜心閑處坐",
+        "待他興變復奚疑"
+      ]
+    },
+    {
+      "number": 50,
+      "pdways_title": "三寶太監下西洋",
+      "chance_story_titles": [
+        "1.陶朱歸五湖 (范蠡歸湖) ",
+        "2.三寶太監下西洋 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "五湖四海盡行船",
+        "高掛風帆把舵堅",
+        "幸得順風隨所至",
+        "滿船寶貝稱心田"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "五湖四海盡行船",
+        "高掛風帆把舵堅",
+        "幸得順風隨所至",
+        "滿船寶貝稱心田"
+      ]
+    },
+    {
+      "number": 51,
+      "pdways_title": "諸葛公隆中高臥",
+      "chance_story_titles": [
+        "1.孔明入川 ",
+        "2.諸葛公隆中高臥 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "夏日初臨日正常",
+        "人皆愁惱熱非常",
+        "天公也解諸人意",
+        "故遣薰風特送涼"
+      ],
+      "verse_differences": [
+        {
+          "line": 1,
+          "pdways": "夏日初臨日正長",
+          "chance": "夏日初臨日正常"
+        }
+      ],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "夏日初臨日正常",
+        "人皆愁惱熱非常",
+        "天公也解諸人意",
+        "故遣薰風特送涼"
+      ]
+    },
+    {
+      "number": 52,
+      "pdways_title": "李太白醉中捉月",
+      "chance_story_titles": [
+        "太白醉撈明月",
+        "李太白醉中捉月"
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "水中捉月費工夫",
+        "費盡功夫卻又無",
+        "莫信閑言併浪論",
+        "枉拋心力也難圖"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "水中捉月費工夫",
+        "費盡功夫卻又無",
+        "莫信閑言併浪論",
+        "枉拋心力也難圖"
+      ]
+    },
+    {
+      "number": 53,
+      "pdways_title": "王景略捫虱談兵",
+      "chance_story_titles": [
+        "1.劉備招親 ",
+        "2.王景略捫虱談兵 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "失意翻成得意時",
+        "龍吟虎嘯兩相宜",
+        "青雲有路終須到",
+        "許我功名必可期"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "失意翻成得意時",
+        "龍吟虎嘯兩相宜",
+        "青雲有路終須到",
+        "許我功名必可期"
+      ]
+    },
+    {
+      "number": 54,
+      "pdways_title": "呂仙枕黃梁未熟",
+      "chance_story_titles": [
+        "1.馬超追曹 ",
+        "2.呂仙枕黃粱未熟 "
+      ],
+      "title_exact_attested": false,
+      "chance_original_zh": [
+        "夢中得寶醒來無",
+        "應說巫山只是虛",
+        "若問婚姻幷病訟",
+        "別尋生路相得宜"
+      ],
+      "verse_differences": [
+        {
+          "line": 3,
+          "pdways": "苦問婚姻并病訟",
+          "chance": "若問婚姻幷病訟"
+        },
+        {
+          "line": 4,
+          "pdways": "別尋生路得相宜",
+          "chance": "別尋生路相得宜"
+        }
+      ],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "夢中得寶醒來無",
+        "應說巫山只是虛",
+        "若問婚姻幷病訟",
+        "別尋生路得相宜"
+      ]
+    },
+    {
+      "number": 55,
+      "pdways_title": "郭曖尚公主",
+      "chance_story_titles": [
+        "1.周武王登位 ",
+        "2.郭曖尚公主 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "相傳罔替子孫贊",
+        "衣祿豐盈富在天",
+        "金馬玉堂人快樂",
+        "飢時吃飯困時眠"
+      ],
+      "verse_differences": [
+        {
+          "line": 1,
+          "pdways": "相傳罔替子孫賢",
+          "chance": "相傳罔替子孫贊"
+        }
+      ],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "相傳罔替子孫贊",
+        "衣祿豐盈富在天",
+        "金馬玉堂人快樂",
+        "飢時吃飯困時眠"
+      ]
+    },
+    {
+      "number": 56,
+      "pdways_title": "范少伯泛舟五湖",
+      "chance_story_titles": [
+        "1. 祿山謀反 ",
+        "2.范少伯泛舟五湖 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "澗小石粗流水響",
+        "力勞撐駕恐損傷",
+        "路須指出前江去",
+        "風靜潮平儘不妨"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "澗小石粗流水響",
+        "力勞撐駕恐損傷",
+        "路須指出前江去",
+        "風靜潮平儘不妨"
+      ]
+    },
+    {
+      "number": 57,
+      "pdways_title": "甯戚飯牛叩角",
+      "chance_story_titles": [
+        "1. 董仲尋親 ",
+        "2.董仲尋親 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "聞是聞非風過耳",
+        "好衣好祿日當空",
+        "君須記取他年事",
+        "汝意還同我意同"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "聞是聞非風過耳",
+        "好衣好祿日當空",
+        "君須記取他年事",
+        "汝意還同我意同"
+      ]
+    },
+    {
+      "number": 58,
+      "pdways_title": "羅隱歸咎越王",
+      "chance_story_titles": [
+        "文王問卜",
+        "羅隱歸吳越王"
+      ],
+      "title_exact_attested": false,
+      "chance_original_zh": [
+        "忠言善語君須記",
+        "莫向他方求別藝",
+        "勸君安守舊生涯",
+        "除卻有餘都不是"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "忠言善語君須記",
+        "莫向他方求別藝",
+        "勸君安守舊生涯",
+        "除卻有餘都不是"
+      ]
+    },
+    {
+      "number": 59,
+      "pdways_title": "李德裕貶崖州",
+      "chance_story_titles": [
+        "1.張良隱山 ",
+        "2.李德裕貶崖州 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "直上高樓去避身",
+        "四邊繞處是荊榛",
+        "誰知造物安排定",
+        "得意番成失意人"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "直上高樓去避身",
+        "四邊繞處是荊榛",
+        "誰知造物安排定",
+        "得意番成失意人"
+      ]
+    },
+    {
+      "number": 60,
+      "pdways_title": "先主連營",
+      "chance_story_titles": [
+        "1.赤壁鏖兵 ",
+        "2.先主連營 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "抱薪救火火增烟",
+        "燒卻三千及大千",
+        "若問營謀併出入",
+        "不如收拾莫憂燃"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "抱薪救火火增烟",
+        "燒卻三千及大千",
+        "若問營謀併出入",
+        "不如收拾莫憂燃"
+      ]
+    },
+    {
+      "number": 61,
+      "pdways_title": "廝養卒走燕取歸趙王",
+      "chance_story_titles": [
+        "1.蘇小妹難夫 ",
+        "2.廝養卒走燕取歸趙王 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "日上吟詩月下歌",
+        "逢場作戲笑呵呵",
+        "相逢會處難藏隱",
+        "喝啋齊聲嗹哩囉"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "日上吟詩月下歌",
+        "逢場作戲笑呵呵",
+        "相逢會處難藏隱",
+        "喝啋齊聲嗹哩囉"
+      ]
+    },
+    {
+      "number": 62,
+      "pdways_title": "呂蒙正破窯守困",
+      "chance_story_titles": [
+        "1.唐僧得道 ",
+        "2. 唐僧得道 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "晨昏全賴佛扶持",
+        "雖是逢危不見危",
+        "若得貴人來接引",
+        "此時福祿自相隨"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "晨昏全賴佛扶持",
+        "雖是逢危不見危",
+        "若得貴人來接引",
+        "此時福祿自相隨"
+      ]
+    },
+    {
+      "number": 63,
+      "pdways_title": "黃孝子萬里尋親",
+      "chance_story_titles": [
+        "1.黃孝子萬里尋親 ",
+        "2.女媧氏煉石 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "昔日行船失了針",
+        "今朝依舊海中尋",
+        "若還尋得原針在",
+        "也費工夫也費心"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "昔日行船失了針",
+        "今朝依舊海中尋",
+        "若還尋得原針在",
+        "也費工夫也費心"
+      ]
+    },
+    {
+      "number": 64,
+      "pdways_title": "石崇被害",
+      "chance_story_titles": [
+        "1. 馬前覆水 (覆水難收) ",
+        "2. 買臣五十富貴 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "譬若金鱗放碧漪",
+        "暗遭羅網四邊圍",
+        "思量無計翻身出",
+        "命到泉關苦獨悲"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "譬若金鱗放碧漪",
+        "暗遭羅網四邊圍",
+        "思量無計翻身出",
+        "命到泉關苦獨悲"
+      ]
+    },
+    {
+      "number": 65,
+      "pdways_title": "越王勾踐棲會稽山",
+      "chance_story_titles": [
+        "1.孫臏困龐涓 ",
+        "2.越王句踐棲會稽山 "
+      ],
+      "title_exact_attested": false,
+      "chance_original_zh": [
+        "眼前歡喜未為歡",
+        "危不危兮安不安",
+        "割肉成瘡因甚事",
+        "不如守舊得安全"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "眼前歡喜未為歡",
+        "危不危兮安不安",
+        "割肉成瘡因甚事",
+        "不如守舊得安全"
+      ]
+    },
+    {
+      "number": 66,
+      "pdways_title": "楚霸王陰陵失道",
+      "chance_story_titles": [
+        "1.霸王被困 。(項羽被困) ",
+        "2.楚霸王陰陵失道 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "路險馬行人去遠",
+        "失群羊困虎相當",
+        "危灘船過風翻浪",
+        "春暮花殘天降霜"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "路險馬行人去遠",
+        "失群羊困虎相當",
+        "危灘船過風翻浪",
+        "春暮花殘天降霜"
+      ]
+    },
+    {
+      "number": 67,
+      "pdways_title": "管仲相齊",
+      "chance_story_titles": [
+        "1.金星試竇兒 ",
+        "2.管仲相齊 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "一條金秤等君情",
+        "無增無減無重輕",
+        "為是平生心正直",
+        "文章不識義皆明"
+      ],
+      "verse_differences": [
+        {
+          "line": 2,
+          "pdways": "無減無增無重輕",
+          "chance": "無增無減無重輕"
+        }
+      ],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "一條金秤等君情",
+        "無減無增無重輕",
+        "為是平生心正直",
+        "文章不識義皆明"
+      ]
+    },
+    {
+      "number": 68,
+      "pdways_title": "李吉甫三代為相",
+      "chance_story_titles": [
+        "1.郭汾陽祝壽 ",
+        "2.李吉甫三代為相 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "門庭清吉夢禎祥",
+        "積善于門大吉昌",
+        "訟理婚成蠶又熟",
+        "病逢良藥得安康"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "門庭清吉夢禎祥",
+        "積善于門大吉昌",
+        "訟理婚成蠶又熟",
+        "病逢良藥得安康"
+      ]
+    },
+    {
+      "number": 69,
+      "pdways_title": "程嬰匿孤存趙",
+      "chance_story_titles": [
+        "1.梅開二度 ",
+        "2.程嬰匿孤存趙 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "冬來嶺上一枝梅",
+        "葉落枯枝總不摧",
+        "探得陽春消息近",
+        "依然還我做花魁"
+      ],
+      "verse_differences": [
+        {
+          "line": 4,
+          "pdways": "依然還我作花魁",
+          "chance": "依然還我做花魁"
+        }
+      ],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "冬來嶺上一枝梅",
+        "葉落枯枝總不摧",
+        "探得陽春消息近",
+        "依然還我做花魁"
+      ]
+    },
+    {
+      "number": 70,
+      "pdways_title": "諸葛與關公說親",
+      "chance_story_titles": [
+        "1.李密反唐 ",
+        "2.諸葛瑾與關公說親 "
+      ],
+      "title_exact_attested": false,
+      "chance_original_zh": [
+        "朝朝役役恰如蜂",
+        "飛來飛去西復東",
+        "春暮花殘無覔處",
+        "此身不戀舊叢中"
+      ],
+      "verse_differences": [
+        {
+          "line": 3,
+          "pdways": "春暮花殘無覓處",
+          "chance": "春暮花殘無覔處"
+        }
+      ],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "朝朝役役恰如蜂",
+        "飛來飛去西復東",
+        "春暮花殘無覔處",
+        "此身不戀舊叢中"
+      ]
+    },
+    {
+      "number": 71,
+      "pdways_title": "貂蟬從王司徒計",
+      "chance_story_titles": [
+        "1.文君訪相如 ",
+        "2.貂蟬從王司徒計 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "誰知愛寵遇強徒",
+        "女子當年嫁二夫",
+        "自是一弓施兩箭",
+        "騎龍跨馬上安居"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "誰知愛寵遇強徒",
+        "女子當年嫁二夫",
+        "自是一弓施兩箭",
+        "騎龍跨馬上安居"
+      ]
+    },
+    {
+      "number": 72,
+      "pdways_title": "劉智遠打磨房",
+      "chance_story_titles": [
+        "1.王莽求賢 ",
+        "2.呂不韋見秦王手書 "
+      ],
+      "title_exact_attested": false,
+      "chance_original_zh": [
+        "弄蜂須要求他蜜",
+        "只怕遭他尾上針",
+        "雖是眼前有異路"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": false,
+      "temples_original_zh": [
+        "弄蜂須要求他蜜",
+        "只怕遭他尾上針",
+        "雖是眼前有異路",
+        "暗裏深藏荊棘林"
+      ]
+    },
+    {
+      "number": 73,
+      "pdways_title": "蕭何月下追韓信",
+      "chance_story_titles": [
+        "1.陳橋兵變 ",
+        "2.蕭何月下追韓信 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "春雷震起蟄中蟲",
+        "脫卻塵凡出舊墉",
+        "忽遇風雲交際處",
+        "自然變化得成龍"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "春雷震起蟄中蟲",
+        "脫卻塵凡出舊墉",
+        "忽遇風雲交際處",
+        "自然變化得成龍"
+      ]
+    },
+    {
+      "number": 74,
+      "pdways_title": "韓非入秦被害",
+      "chance_story_titles": [
+        "1.秦敗擒三帥 ",
+        "2.韓非入秦被害 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "慵飛野鶴自投籠",
+        "欲舉鵬霄落陷中",
+        "南北東西混障碍",
+        "此身憔悴恨無窮"
+      ],
+      "verse_differences": [
+        {
+          "line": 3,
+          "pdways": "南北東西渾障礙",
+          "chance": "南北東西混障碍"
+        }
+      ],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "慵飛野鶴自投籠",
+        "欲舉鵬霄落陷中",
+        "南北東西混障碍",
+        "此身憔悴恨無窮"
+      ]
+    },
+    {
+      "number": 75,
+      "pdways_title": "伍子胥中流得蘭槳",
+      "chance_story_titles": [
+        "1.伍員夜出昭關 ",
+        "2.伍子胥中流得蘭槳 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "宛如抱虎過山前",
+        "戰戰兢兢膽碎寒",
+        "幸得山前逢妙手",
+        "方能保得一身安"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "宛如抱虎過山前",
+        "戰戰兢兢膽碎寒",
+        "幸得山前逢妙手",
+        "方能保得一身安"
+      ]
+    },
+    {
+      "number": 76,
+      "pdways_title": "孫叔敖隱處海濱",
+      "chance_story_titles": [
+        "1.洪武看牛 ",
+        "2.孫叔敖隱處海濱 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "魚龍混雜意和同",
+        "耐守寒潭未濟中",
+        "不覺一朝頭角聳",
+        "禹門一跳到天宮"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "魚龍混雜意和同",
+        "耐守寒潭未濟中",
+        "不覺一朝頭角聳",
+        "禹門一跳到天宮"
+      ]
+    },
+    {
+      "number": 77,
+      "pdways_title": "范雎相秦",
+      "chance_story_titles": [
+        "1.捧璧歸趙 (完璧歸趙) ",
+        "2.范雎相秦 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "夢中說夢獲多財",
+        "身外浮名總莫猜",
+        "永遠山遙難信定",
+        "貴人一指笑顏開"
+      ],
+      "verse_differences": [
+        {
+          "line": 3,
+          "pdways": "水遠山遙難信定",
+          "chance": "永遠山遙難信定"
+        }
+      ],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "夢中說夢獲多財",
+        "身外浮名總莫猜",
+        "水遠山遙難信定",
+        "貴人一指笑顏開"
+      ]
+    },
+    {
+      "number": 78,
+      "pdways_title": "秦宓屈張溫",
+      "chance_story_titles": [
+        "1.臨潼救駕 ",
+        "2.秦宓屈張溫 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "冷水來澆白雪洋",
+        "不寒不熱自溫涼",
+        "要行天下無他事",
+        "惟有中藏一藝強"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "冷水來澆白雪洋",
+        "不寒不熱自溫涼",
+        "要行天下無他事",
+        "惟有中藏一藝強"
+      ]
+    },
+    {
+      "number": 79,
+      "pdways_title": "魏顆得老人結草",
+      "chance_story_titles": [
+        "1.暗扶倒銅旗 ",
+        "2.魏顆得老人結草 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "虛空結愿結人緣",
+        "保得人安愿未還",
+        "得兔忘蹄真絕跡",
+        "敢將初誓謾輕瞞"
+      ],
+      "verse_differences": [
+        {
+          "line": 3,
+          "pdways": "得免忘蹄眞絕跡",
+          "chance": "得兔忘蹄真絕跡"
+        }
+      ],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "虛空結愿結人緣",
+        "保得人安愿未還",
+        "得兔忘蹄真絕跡",
+        "敢將初誓謾輕瞞"
+      ]
+    },
+    {
+      "number": 80,
+      "pdways_title": "郭令公免冑見吐蕃",
+      "chance_story_titles": [
+        "1.劉智遠投軍 ",
+        "2.郭令公免冑見吐蕃 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "直上高山去學仙",
+        "豈知一旦帝王宣",
+        "青天白日常明照",
+        "志在聲名四海傳"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "直上高山去學仙",
+        "豈知一旦帝王宣",
+        "青天白日常明照",
+        "志在聲名四海傳"
+      ]
+    },
+    {
+      "number": 81,
+      "pdways_title": "風送藤王閣",
+      "chance_story_titles": [
+        "風送滕王閣"
+      ],
+      "title_exact_attested": false,
+      "chance_original_zh": [
+        "庭前葉落暮秋時",
+        "行客奔程勢若飛",
+        "謝得天公輕着力",
+        "順風相送寶船歸"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "庭前葉落暮秋時",
+        "行客奔程勢若飛",
+        "謝得天公輕着力",
+        "順風相送寶船歸"
+      ]
+    },
+    {
+      "number": 82,
+      "pdways_title": "呂純陽重生梓樹",
+      "chance_story_titles": [
+        "1.火燒葫蘆谷 ",
+        "2.呂純陽重生梓樹 （呂純陽即呂洞賓） "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "炎炎烈火焰燒天",
+        "焰裡還生一朵蓮",
+        "到底永成根不壞",
+        "依然枝葉色新鮮"
+      ],
+      "verse_differences": [
+        {
+          "line": 2,
+          "pdways": "焰裏還生一朶蓮",
+          "chance": "焰裡還生一朵蓮"
+        }
+      ],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "炎炎烈火焰燒天",
+        "焰裡還生一朵蓮",
+        "到底永成根不壞",
+        "依然枝葉色新鮮"
+      ]
+    },
+    {
+      "number": 83,
+      "pdways_title": "馬周入都投旅店",
+      "chance_story_titles": [
+        "1.李淵登位 ",
+        "2.馬周入都投旅店 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "譬若初三四五蟾",
+        "半無半有未完全",
+        "須教十五良宵夜",
+        "到處清光到處圓"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "譬若初三四五蟾",
+        "半無半有未完全",
+        "須教十五良宵夜",
+        "到處清光到處圓"
+      ]
+    },
+    {
+      "number": 84,
+      "pdways_title": "李廣灞陵夜獵",
+      "chance_story_titles": [
+        "1. 莊子試妻 ",
+        "2.李廣灞陵夜獵 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "因名喪德不和同",
+        "切忌忙中變作凶",
+        "醉後不知何處去",
+        "青松影裡睡矇矓"
+      ],
+      "verse_differences": [
+        {
+          "line": 4,
+          "pdways": "青松影裡睡朦朧",
+          "chance": "青松影裡睡矇矓"
+        }
+      ],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "因名喪德不和同",
+        "切忌忙中變作凶",
+        "醉後不知何處去",
+        "青松影裡睡矇矓"
+      ]
+    },
+    {
+      "number": 85,
+      "pdways_title": "蘇秦抵掌華屋",
+      "chance_story_titles": [
+        "1.韓文公遇雪 ",
+        "2.蘇秦抵掌華屋 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "重開山後藏前事",
+        "萬寶園中可再團",
+        "醉詠新詩添逸興",
+        "貴人引接上雲衢"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "重開山後藏前事",
+        "萬寶園中可再團",
+        "醉詠新詩添逸興",
+        "貴人引接上雲衢"
+      ]
+    },
+    {
+      "number": 86,
+      "pdways_title": "西王母獻益地圖",
+      "chance_story_titles": [
+        "1.商輅中三元 ",
+        "2.西王母獻益地圖 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "春來花發映陽臺",
+        "萬里舟行進寶來",
+        "躍過禹門三級浪",
+        "恰如平地一聲雷"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "春來花發映陽臺",
+        "萬里舟行進寶來",
+        "躍過禹門三級浪",
+        "恰如平地一聲雷"
+      ]
+    },
+    {
+      "number": 87,
+      "pdways_title": "魏武帝羊腸失路",
+      "chance_story_titles": [
+        "1.咬金探地穴 ",
+        "2.魏武帝羊腸失路 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "人行半嶺日啣山",
+        "峻險巉巖未可攀",
+        "仰望上天垂護佑",
+        "此身猶在太虛間"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "人行半嶺日啣山",
+        "峻險巉巖未可攀",
+        "仰望上天垂護佑",
+        "此身猶在太虛間"
+      ]
+    },
+    {
+      "number": 88,
+      "pdways_title": "張子房悞中副車",
+      "chance_story_titles": [
+        "1.龐洪畏包公 ",
+        "2.張子房誤中副車 "
+      ],
+      "title_exact_attested": false,
+      "chance_original_zh": [
+        "木雕一虎在山林",
+        "遠望威容意不禁",
+        "縱說不妨終可謂",
+        "此身如入大江心"
+      ],
+      "verse_differences": [
+        {
+          "line": 3,
+          "pdways": "縱說不妨終可畏",
+          "chance": "縱說不妨終可謂"
+        }
+      ],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "木雕一虎在山林",
+        "遠望威容意不禁",
+        "縱說不妨終可畏",
+        "此身如入大江心"
+      ]
+    },
+    {
+      "number": 89,
+      "pdways_title": "姜太公渭水遇文王",
+      "chance_story_titles": [
+        "1.大看瑤花 (瓊花/曇花) ",
+        "2.姜太公渭水遇文王 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "出入營謀大吉昌",
+        "無瑕玉在石中藏",
+        "如今幸得高人指",
+        "獲寶從心喜不常"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "出入營謀大吉昌",
+        "無瑕玉在石中藏",
+        "如今幸得高人指",
+        "獲寶從心喜不常"
+      ]
+    },
+    {
+      "number": 90,
+      "pdways_title": "劉先主如魚得水",
+      "chance_story_titles": [
+        "1.葦佩遇仙 (韋佩遇仙) ",
+        "2.劉先主如魚得水 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "忽朝一信天下墀",
+        "寶貝船裝滿載歸",
+        "若問前程成底事",
+        "始終應得貴人提"
+      ],
+      "verse_differences": [
+        {
+          "line": 1,
+          "pdways": "忽朝一信下天墀",
+          "chance": "忽朝一信天下墀"
+        }
+      ],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "忽朝一信天下墀",
+        "寶貝船裝滿載歸",
+        "若問前程成底事",
+        "始終應得貴人提"
+      ]
+    },
+    {
+      "number": 91,
+      "pdways_title": "宗愨長風破浪",
+      "chance_story_titles": [
+        "1.三戰呂布 ",
+        "2.宗愨長風破浪 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "好把愁眉須展開",
+        "大才大用薦將來",
+        "一條大路平如掌",
+        "凡有施為總稱懷"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "好把愁眉須展開",
+        "大才大用薦將來",
+        "一條大路平如掌",
+        "凡有施為總稱懷"
+      ]
+    },
+    {
+      "number": 92,
+      "pdways_title": "李固言柳汁染衣",
+      "chance_story_titles": [
+        "1.蔡卿報恩 (蔡邕) ",
+        "2.李固言柳枝染衣 "
+      ],
+      "title_exact_attested": false,
+      "chance_original_zh": [
+        "經商得利稱心懷",
+        "福祿榮華倍獲財",
+        "若問進身謀望事",
+        "秀才一舉狀元回"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "經商得利稱心懷",
+        "福祿榮華倍獲財",
+        "若問進身謀望事",
+        "秀才一舉狀元回"
+      ]
+    },
+    {
+      "number": 93,
+      "pdways_title": "衛懿公賜鶴乘軒",
+      "chance_story_titles": [
+        "1.高君保招親 (高俊保) ",
+        "2.衛懿公賜鶴乘軒 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "鸞鳳翎毛雨壓垂",
+        "此時應被雀輕欺",
+        "忽朝一日雲霄霽",
+        "依舊還教振羽衣"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "鸞鳳翎毛雨壓垂",
+        "此時應被雀輕欺",
+        "忽朝一日雲霄霽",
+        "依舊還教振羽衣"
+      ]
+    },
+    {
+      "number": 94,
+      "pdways_title": "王君公避世牆東",
+      "chance_story_titles": [
+        "1.伯牙訪友 (伯牙碎琴) ",
+        "2.王君公避世牆東 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "小人君子別賢愚",
+        "事有差訛合是非",
+        "琴遇知音當鼓操",
+        "爭如定靜得便宜"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "小人君子別賢愚",
+        "事有差訛合是非",
+        "琴遇知音當鼓操",
+        "爭如定靜得便宜"
+      ]
+    },
+    {
+      "number": 95,
+      "pdways_title": "劉太尉聞雞起舞",
+      "chance_story_titles": [
+        "1.曹丕稱帝 ",
+        "2.劉太尉聞雞起舞 （劉太尉即劉琨） "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "事業功勳暮與朝",
+        "榮華物態不勝饒",
+        "報君記取金雞鬪",
+        "福祿聲名價自超"
+      ],
+      "verse_differences": [
+        {
+          "line": 1,
+          "pdways": "事業功勤暮與朝",
+          "chance": "事業功勳暮與朝"
+        },
+        {
+          "line": 3,
+          "pdways": "報君記取金雞鬬",
+          "chance": "報君記取金雞鬪"
+        }
+      ],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "事業功勳暮與朝",
+        "榮華物態不勝饒",
+        "報君記取金雞鬪",
+        "福祿聲名價自超"
+      ]
+    },
+    {
+      "number": 96,
+      "pdways_title": "汾陽王七夕天孫",
+      "chance_story_titles": [
+        "1.汾陽王七夕天孫 （引用唐史演義第63回，『天孫』在此指織女） ",
+        "2.竇燕山積善 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "巍巍寶塔不尋常",
+        "八面玲瓏盡放光",
+        "勸汝志心勤頂禮",
+        "天龍擁護降千祥"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "巍巍寶塔不尋常",
+        "八面玲瓏盡放光",
+        "勸汝志心勤頂禮",
+        "天龍擁護降千祥"
+      ]
+    },
+    {
+      "number": 97,
+      "pdways_title": "鄧通銅鑄錢",
+      "chance_story_titles": [
+        "1.六出祁山 ",
+        "2.鄧通銅山鑄錢 （經考據應為『鄧通銅山鑄錢』，而非『鄧通銅鑄錢』） "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "園林月色搖疎影",
+        "恍若鋪成滿地瓊",
+        "幾度兒童來收拾",
+        "豈知收拾總無成"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "園林月色搖疎影",
+        "恍若鋪成滿地瓊",
+        "幾度兒童來收拾",
+        "豈知收拾總無成"
+      ]
+    },
+    {
+      "number": 98,
+      "pdways_title": "陶淵明三徑關門",
+      "chance_story_titles": [
+        "1.吉平遇難 ",
+        "2.陶淵明三徑關門 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "經商出入事遲疑",
+        "恐惹閒愁與是非",
+        "如鳥飛投羅網陷",
+        "相看能有幾人知"
+      ],
+      "verse_differences": [
+        {
+          "line": 2,
+          "pdways": "恐惹閑愁與是非",
+          "chance": "恐惹閒愁與是非"
+        }
+      ],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "經商出入事遲疑",
+        "恐惹閒愁與是非",
+        "如鳥飛投羅網陷",
+        "相看能有幾人知"
+      ]
+    },
+    {
+      "number": 99,
+      "pdways_title": "塞翁失馬",
+      "chance_story_titles": [
+        "1.陶三春掛帥 ",
+        "2.塞翁失馬 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "等閑騎馬着鞭來",
+        "半有憂危半有財",
+        "似火方燒頭上屋",
+        "天教一雨蕩殃災"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "等閑騎馬着鞭來",
+        "半有憂危半有財",
+        "似火方燒頭上屋",
+        "天教一雨蕩殃災"
+      ]
+    },
+    {
+      "number": 100,
+      "pdways_title": "楚襄王陽臺夢醒",
+      "chance_story_titles": [
+        "1.三教談道 ",
+        "2.楚襄王陽臺夢醒 "
+      ],
+      "title_exact_attested": true,
+      "chance_original_zh": [
+        "欲就東兮欲就西",
+        "逢人說事轉痴迷",
+        "登山不見神仙面",
+        "莫若歸休更勿提"
+      ],
+      "verse_differences": [],
+      "verse_extraction_complete": true,
+      "temples_original_zh": [
+        "欲就東兮欲就西",
+        "逢人說事轉痴迷",
+        "登山不見神仙面",
+        "莫若歸休更勿提"
+      ]
+    }
+  ]
+}
