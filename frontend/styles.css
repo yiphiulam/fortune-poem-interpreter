@@ -78,7 +78,11 @@ textarea { display: block; resize: vertical; }
 .lot-label { border: 1px solid var(--rust); border-radius: 8px; padding: 4px 7px; color: var(--rust); font-size: 1.3rem; }
 #poem-text { font: 600 clamp(1.3rem, 3vw, 2.3rem)/1.75 'Noto Serif TC', serif; white-space: pre-line; margin-block: 20px; }
 .translation { white-space: pre-line; font-size: .9rem; }
-#poem-source { align-self: flex-start; position: relative; margin-top: 9px; font-size: .82rem; }
+.reference { margin-top: 14px; border-top: 1px solid #b6aa94; padding-top: 12px; font-size: .84rem; scroll-margin-top: 24px; }
+.reference summary { cursor: pointer; font-weight: 700; }
+.reference > p { margin-top: 10px; }
+.source-links { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 8px; }
+.source-links a { padding-block: 5px; }
 .lot-decoration { position: absolute; right: 0; bottom: 0; width: min(34%, 185px); height: auto; opacity: .24; z-index: -1; mix-blend-mode: multiply; }
 .results { margin-top: 40px; }
 .result-grid article h3, .keepsake h3 { font-size: 1.6rem; margin-bottom: 8px; }

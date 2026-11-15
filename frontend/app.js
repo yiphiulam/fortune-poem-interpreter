@@ -42,6 +42,10 @@ function showPoem(animate = false) {
   setText('poem-text', current.original_zh.join('\n'));
   setText('translation', current.translation_en.join('\n'));
   el('poem-source').href = current.source.url;
+  setText('source-citation', bilingual(
+    '《艋舺龍山寺季刊》第 ' + current.source.issue + ' 期〈' + current.source.article_title + '〉，印刷頁 ' + current.source.printed_pages + '（PDF 第 ' + current.source.pdf_pages.join('、') + ' 頁）。',
+    'Bangka Lungshan Temple Journal · Issue ' + current.source.issue + ' · “' + current.source.article_title + '” · Printed pages ' + current.source.printed_pages + ' (PDF pages ' + current.source.pdf_pages.join(', ') + ').'
+  ));
   if (animate) {
     const label = el('lot-label');
     if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
@@ -127,10 +131,9 @@ function displayReading(data) {
   el('story-details').open = mode === 'tourist';
   const sources = data.sources.map(source => {
     const link = document.createElement('a');
-    link.href = source.url;
-    link.target = '_blank';
-    link.rel = 'noopener';
-    link.textContent = bilingual(source.title, 'Lungshan Temple journal · Issue ' + data.record.source.issue) + ' ↗';
+    link.href = '#poem-reference';
+    link.onclick = () => { el('poem-reference').open = true; };
+    link.textContent = bilingual(source.title, 'Lungshan Temple journal · Issue ' + data.record.source.issue) + bilingual(' · 查看來源', ' · View source');
     return link;
   });
   el('sources').replaceChildren(...sources);
