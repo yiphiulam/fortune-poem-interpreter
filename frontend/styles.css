@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Noto+Serif+TC:wght@500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Lora:wght@600;700&family=Noto+Serif+TC:wght@500;600;700&display=swap');
 
 :root {
   color-scheme: light;
@@ -18,9 +18,10 @@ body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.65 v
 [hidden], .en { display: none !important; }
 html[lang="en"] .zh { display: none !important; }
 html[lang="en"] .en:not([hidden]) { display: revert !important; }
-html[lang="en"] { --serif: 'Instrument Serif', Georgia, serif; }
+html[lang="en"] { --serif: 'Lora', Georgia, serif; }
 h1, h2, h3, p, figure, blockquote { margin: 0; }
 h1, h2, h3 { font-family: var(--serif); line-height: 1.19; }
+html[lang="en"] h1, html[lang="en"] h2, html[lang="en"] h3 { font-weight: 700; }
 a { color: inherit; text-underline-offset: 4px; }
 button, select, textarea { font: inherit; color: inherit; }
 button { cursor: pointer; }
@@ -39,7 +40,7 @@ img { display: block; max-width: 100%; }
 .toggle button[aria-pressed="true"] { color: white; background: var(--green); }
 .hero { display: grid; grid-template-columns: minmax(0,.85fr) minmax(0,1.35fr); align-items: center; gap: clamp(24px, 5vw, 72px); padding: 42px 0 56px; }
 .hero-copy h1 { font-size: clamp(2.8rem, 6vw, 5.4rem); font-weight: 600; margin-block: 12px 16px; letter-spacing: -.035em; }
-html[lang="en"] .hero-copy h1 { font-weight: 400; }
+html[lang="en"] .hero-copy h1 { font-weight: 700; }
 .hero-copy p:not(.eyebrow) { color: var(--muted); max-width: 34ch; margin-bottom: 24px; }
 .eyebrow { color: var(--rust); font-size: .74rem; font-weight: 700; letter-spacing: .09em; }
 .hero-art { overflow: hidden; border-radius: 120px 18px 18px 18px; position: relative; background: #e2c8a7; border: 1px solid var(--line); }
