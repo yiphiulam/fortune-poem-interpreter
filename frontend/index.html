@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#234639">
+<title>籤詩白話解讀 · Fortune Poem Interpreter</title>
+<!-- STYLES -->
+</head>
+<body>
+<header class="top wrap">
+  <a class="brand" href="#top"><span class="seal" aria-hidden="true">籤</span><span>籤詩白話解讀<small>FORTUNE POEM INTERPRETER</small></span></a>
+  <nav aria-label="Site navigation">
+    <a class="nav-link" href="#culture"><span class="zh">廟宇文化</span><span class="en">Temple culture</span></a>
+    <div class="toggle"><button id="zhBtn" type="button" aria-pressed="true">中文</button><button id="enBtn" type="button" aria-pressed="false">EN</button></div>
+  </nav>
+</header>
+<main id="top" class="wrap">
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow zh">艋舺龍山寺 · 觀世音靈籤</p><p class="eyebrow en">Bangka Lungshan Temple · Guanyin lots</p>
+      <h1 class="zh">一支籤，<br>一段故事。</h1><h1 class="en">One poem.<br>A story to carry.</h1>
+      <p class="zh">讀懂手上的籤詩，認識它背後的典故，再把一張專屬插畫籤卡帶回家。</p>
+      <p class="en">Read the meaning behind your fortune poem, discover its cultural story, and take home a card illustrated just for you.</p>
+      <a class="primary" href="#reading"><span class="zh">開始解讀</span><span class="en">Read my poem</span><span aria-hidden="true">↓</span></a>
+    </div>
+    <figure class="hero-art">
+      <img src="/art/temple.webp" alt="" width="1260" height="840" fetchpriority="high">
+      <figcaption><span class="zh">艋舺 · 臺北｜插畫</span><span class="en">Bangka, Taipei · Illustration</span></figcaption>
+    </figure>
+  </section>
+  <section id="reading" class="reading" aria-labelledby="reading-title">
+    <div class="section-title">
+      <h2 id="reading-title"><span class="zh">讀你的籤詩</span><span class="en">Read your fortune poem</span></h2>
+      <p class="zh">對照艋舺龍山寺的籤號。本站已收錄第 1–10 首。</p>
+      <p class="en">Match the number on your Bangka Lungshan Temple slip. Lots 1–10 are available.</p>
+    </div>
+    <div class="reading-grid">
+      <form id="reading-form" class="panel">
+        <div class="toggle modes" aria-label="Reading mode">
+          <button type="button" id="localMode" aria-pressed="true"><span class="zh">本地訪客</span><span class="en">Local visitor</span></button>
+          <button type="button" id="touristMode" aria-pressed="false"><span class="zh">旅人導覽</span><span class="en">Culture guide</span></button>
+        </div>
+        <fieldset>
+          <legend><span class="zh">選擇籤號</span><span class="en">Choose a lot</span></legend>
+          <div id="lots" class="lots"></div>
+        </fieldset>
+        <button type="button" class="draw" id="draw" disabled><span aria-hidden="true">⟳</span><span class="zh">隨機探索一首</span><span class="en">Explore a random poem</span></button>
+        <label class="field" for="topic"><span class="zh">反思主題</span><span class="en">Reflection topic</span></label>
+        <select id="topic">
+          <option value="general">一般 / General</option><option value="wealth">求財 / Money</option><option value="relationship">婚姻與關係 / Relationships</option><option value="career">功名與工作 / Career</option><option value="study">學習 / Study</option><option value="health">健康 / Health</option>
+        </select>
+        <label class="field" for="question"><span class="zh">想帶著什麼問題來讀？（選填）</span><span class="en">What would you like to reflect on? (optional)</span></label>
+        <textarea id="question" maxlength="500" rows="3"></textarea>
+        <p class="hint zh">本站不保存你的問題。解讀時會將問題傳送至 OpenAI API，適用其資料保留政策。請避免輸入可辨識身分的資料。</p>
+        <p class="hint en">This site does not save your question. It sends it to the OpenAI API for the reading, subject to OpenAI’s data retention policy. Avoid identifying details.</p>
+        <button id="interpret" class="primary full" type="submit" disabled><span class="zh">檢索資料並開始解讀</span><span class="en">Retrieve sources &amp; interpret</span><span aria-hidden="true">→</span></button>
+        <p class="status" id="status" role="status"></p>
+      </form>
+      <aside id="poem" class="poem-card" aria-live="polite">
+        <div class="poem-top"><span id="lot-label" class="lot-label">01</span><div><p class="eyebrow"><span class="zh">籤詩原文</span><span class="en">Original poem</span></p><h3 id="poem-title"></h3><p id="grade" class="hint"></p></div></div>
+        <blockquote id="poem-text"></blockquote>
+        <p id="translation" class="translation en"></p>
+        <p class="hint en">English draft · Human review pending</p>
+        <a id="poem-source" target="_blank" rel="noopener"><span class="zh">龍山寺季刊原始資料</span><span class="en">Official temple journal</span> ↗</a>
+        <img class="lot-decoration" src="/art/bamboo.webp" width="480" height="400" alt="" loading="lazy">
+      </aside>
+    </div>
+    <section id="result" class="results" aria-labelledby="result-title" hidden>
+      <div class="section-title"><h2 id="result-title" tabindex="-1"><span class="zh">你的籤詩解讀</span><span class="en">Your interpretation</span></h2><p id="result-meta"></p></div>
+      <div class="result-grid">
+        <article class="panel"><h3><span class="zh">白話主旨</span><span class="en">Plain-language reading</span></h3><p id="summary"></p></article>
+        <article class="panel"><h3><span class="zh">留給自己的問題</span><span class="en">Questions to reflect on</span></h3><ol id="prompts"></ol></article>
+      </div>
+      <details class="panel story" id="story-details">
+        <summary><span class="zh">展開典故與文化脈絡</span><span class="en">Explore the story and cultural context</span></summary>
+        <div><p id="allusion"></p><p id="story"></p></div>
+      </details>
+      <div id="sources" class="sources"></div>
+      <div class="keepsake">
+        <div>
+          <p class="eyebrow"><span class="zh">文化紀念</span><span class="en">A cultural keepsake</span></p>
+          <h3><span class="zh">製作我的籤詩卡</span><span class="en">Make my poem card</span></h3>
+          <p class="zh">選一種畫風，為這首籤詩生成一張新插畫。可下載包含原文與英文初譯的 PNG。</p>
+          <p class="en">Choose an art style and generate a fresh illustration for this poem. Download a PNG with the original verse and draft English translation.</p>
+          <label class="field" for="art-style"><span class="zh">插畫風格</span><span class="en">Illustration style</span></label>
+          <select id="art-style"><option value="ink">水墨 / Ink wash</option><option value="print">木刻 / Woodcut</option><option value="watercolor">水彩 / Watercolor</option></select>
+          <p class="hint zh">生成只使用公開籤詩資料與畫風，通常需等待數十秒。</p>
+          <p class="hint en">Image generation uses the public poem and your selected style. It can take a minute or more.</p>
+          <div class="card-actions">
+            <button id="make-card" class="primary" type="button"><span class="zh">生成專屬插畫</span><span class="en">Generate my illustration</span><span aria-hidden="true">↗</span></button>
+            <button id="download-card" class="secondary" type="button" hidden><span class="zh">下載 PNG</span><span class="en">Download PNG</span><span aria-hidden="true">↓</span></button>
+          </div>
+          <p id="art-status" class="status" role="status"></p>
+        </div>
+        <figure class="card-preview"><img id="card-preview" src="/art/mirror.webp" width="480" height="400" alt="" loading="lazy"><figcaption id="card-caption"><span class="zh">插畫示意</span><span class="en">Sample illustration</span></figcaption></figure>
+      </div>
+    </section>
+  </section>
+  <section id="culture" aria-labelledby="culture-title">
+    <div class="section-title"><h2 id="culture-title"><span class="zh">籤詩背後的文化</span><span class="en">Behind the fortune poem</span></h2></div>
+    <div class="culture-grid">
+      <details class="culture-card">
+        <summary><img src="/art/bamboo.webp" width="480" height="400" alt="" loading="lazy"><span class="culture-label"><span class="zh">籤筒與籤號</span><span class="en">The bamboo lot</span></span></summary>
+        <p class="zh">籤號用來對照同一間廟、同一套籤詩的原文。不同廟宇的同一號籤可能是不同的詩。</p><p class="en">The number on a bamboo lot matches a poem in that temple’s own set. The same number can refer to a different verse at another temple.</p>
+      </details>
+      <details class="culture-card">
+        <summary><img src="/art/mirror.webp" width="480" height="400" alt="" loading="lazy"><span class="culture-label"><span class="zh">破鏡重圓</span><span class="en">The mended mirror</span></span></summary>
+        <p class="zh">第四首以破鏡重圓寫重聚。龍山寺季刊也引述《荊釵記》中王十朋與錢玉蓮的故事。</p><p class="en">Lot 4 uses a mended mirror as an image of reunion. The temple journal also discusses Wang Shipeng and Qian Yulian from <i>The Thorn Hairpin</i>.</p>
+        <button class="text-button" id="mirror-lot" type="button"><span class="zh">讀第四首</span><span class="en">Read lot 4</span> →</button>
+      </details>
+      <details class="culture-card">
+        <summary><img src="/art/mooncups.webp" width="480" height="400" alt="" loading="lazy"><span class="culture-label"><span class="zh">認識筊杯</span><span class="en">The moon blocks</span></span></summary>
+        <p class="zh">筊杯是兩片月牙形的器具，在廟裡用於擲筊。可參考廟方的求籤說明，了解現場流程。</p><p class="en">Jiaobei are a pair of crescent-shaped blocks used in temple rituals. The temple guide explains how they are used when drawing a lot.</p>
+        <a href="https://www.lungshan.org.tw/Tour_Guide/search" target="_blank" rel="noopener"><span class="zh">廟方求籤說明</span><span class="en">Temple guide</span> ↗</a>
+      </details>
+    </div>
+  </section>
+</main>
+<footer class="wrap footer">
+  <p class="zh">籤詩第 1–10 首對照龍山寺官方季刊第 23–32 期。英文初譯待人工覆核。AI 解讀供文化學習與反思，無法預測未來。重大決定請尋求專業意見。</p>
+  <p class="en">Lots 1–10 were checked against issues 23–32 of Lungshan Temple’s official journal. English translations are drafts. AI readings are for cultural learning and reflection. Seek qualified advice for major decisions.</p>
+</footer>
+<!-- SCRIPT -->
+</body>
+</html>
