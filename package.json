@@ -3,6 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "dev": "node scripts/build.mjs && node scripts/dev.mjs",
     "build": "node scripts/build.mjs",
     "validate": "node scripts/validate-artifact.mjs"
   }

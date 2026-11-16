@@ -32,8 +32,8 @@
   <section id="reading" class="reading" aria-labelledby="reading-title">
     <div class="section-title">
       <h2 id="reading-title"><span class="zh">讀你的籤詩</span><span class="en">Read your fortune poem</span></h2>
-      <p class="zh">對照艋舺龍山寺的籤號。本站已收錄第 1–10 首。</p>
-      <p class="en">Match the number on your Bangka Lungshan Temple slip. Lots 1–10 are available.</p>
+      <p class="zh">完整收錄龍山寺版本 100 首：籤文、逐句白話、傳統籤解與典故。選一首即可閱讀，再帶著自己的問題反思。</p>
+      <p class="en">Explore all 100 lots in the Lungshan tradition: verses, plain-language meanings, traditional commentary and story notes. Choose a poem to begin.</p>
     </div>
     <div class="reading-grid">
       <form id="reading-form" class="panel">
@@ -43,7 +43,12 @@
         </div>
         <fieldset>
           <legend><span class="zh">選擇籤號</span><span class="en">Choose a lot</span></legend>
+          <label class="field" for="lot-search"><span class="zh">搜尋籤號、籤題或詩句</span><span class="en">Search by number, title or verse</span></label>
+          <input id="lot-search" type="search" autocomplete="off" placeholder="1–100 · 詩句 / verse">
+          <label class="field" for="lot-range"><span class="zh">依籤號瀏覽</span><span class="en">Browse by number</span></label>
+          <select id="lot-range" aria-controls="lots"></select>
           <div id="lots" class="lots"></div>
+          <p id="lot-count" class="hint" role="status"></p>
         </fieldset>
         <button type="button" class="draw" id="draw" disabled><span aria-hidden="true">⟳</span><span class="zh">隨機探索一首</span><span class="en">Explore a random poem</span></button>
         <label class="field" for="topic"><span class="zh">反思主題</span><span class="en">Reflection topic</span></label>
@@ -54,7 +59,7 @@
         <textarea id="question" maxlength="500" rows="3"></textarea>
         <p class="hint zh">本站不保存你的問題。解讀時會將問題傳送至 OpenAI API，適用其資料保留政策。請避免輸入可辨識身分的資料。</p>
         <p class="hint en">This site does not save your question. It sends it to the OpenAI API for the reading, subject to OpenAI’s data retention policy. Avoid identifying details.</p>
-        <button id="interpret" class="primary full" type="submit" disabled><span class="zh">檢索資料並開始解讀</span><span class="en">Retrieve sources &amp; interpret</span><span aria-hidden="true">→</span></button>
+        <button id="interpret" class="primary full" type="submit" disabled><span class="zh">依資料延伸 AI 反思</span><span class="en">Reflect with AI and sources</span><span aria-hidden="true">→</span></button>
         <p class="status" id="status" role="status"></p>
       </form>
       <aside id="poem" class="poem-card" aria-live="polite">
@@ -62,10 +67,31 @@
         <blockquote id="poem-text"></blockquote>
         <p id="translation" class="translation en"></p>
         <p class="hint en">English draft · Human review pending</p>
-        <a id="poem-source" target="_blank" rel="noopener"><span class="zh">龍山寺季刊原始資料</span><span class="en">Official temple journal</span> ↗</a>
+        <p id="evidence-label" class="evidence-label"></p>
+        <details id="poem-reference" class="reference">
+          <summary><span class="zh">查看來源與原文出處</span><span class="en">View source details</span></summary>
+          <p id="source-citation"></p>
+          <ul id="source-links" class="source-links"></ul>
+          <p id="text-notes" class="hint"></p>
+          <p class="hint zh">外部連結若無法開啟，可長按或右鍵複製連結至瀏覽器。官方季刊 PDF 較大，也可從<a href="https://www.lungshan.org.tw/lungshan/eBooks.php" target="_blank" rel="noopener noreferrer">季刊目錄</a>選擇期數。</p>
+          <p class="hint en">If a link does not open, copy it into your browser. Large official PDFs can also be found by issue in the <a href="https://www.lungshan.org.tw/lungshan/eBooks.php" target="_blank" rel="noopener noreferrer">journal archive</a>.</p>
+        </details>
         <img class="lot-decoration" src="/art/bamboo.webp" width="480" height="400" alt="" loading="lazy">
       </aside>
     </div>
+    <section id="poem-guide" class="poem-guide" aria-labelledby="guide-title" hidden>
+      <div class="section-title">
+        <h2 id="guide-title"><span class="zh">讀懂這首籤</span><span class="en">Understand this poem</span></h2>
+        <p class="zh">本站依籤文與來源整理的白話初稿，可直接閱讀；不代表廟方解釋。典故是文化敘事，並非每段都可當作史實。</p>
+        <p class="en">An editorial reading based on the verse and cited sources, available without AI generation. These drafts are not temple-approved; traditional stories are not necessarily historical facts.</p>
+      </div>
+      <div class="guide-grid">
+        <article class="panel"><h3><span class="zh">白話含義</span><span class="en">Meaning at a glance</span></h3><p id="plain-meaning"></p><h4><span class="zh">想一想</span><span class="en">Reflect</span></h4><ul id="guide-reflections"></ul></article>
+        <article class="panel"><h3><span class="zh">逐句讀懂</span><span class="en">Line by line</span></h3><dl id="line-meanings" class="line-meanings"></dl></article>
+        <article class="panel"><h3><span class="zh">籤題與典故</span><span class="en">Title and story</span></h3><p id="guide-allusion"></p><p id="official-commentary" class="hint"></p></article>
+        <article class="panel"><h3><span class="zh">傳統「解」</span><span class="en">Traditional commentary</span></h3><blockquote id="traditional-explanation"></blockquote><p class="hint zh">此處保留傳統措辭作文化閱讀；吉凶與「必成」等語不是現實結果的保證。</p><p class="hint en">Historical wording is retained for cultural study. Its auspicious labels and assurances do not guarantee real-world outcomes.</p></article>
+      </div>
+    </section>
     <section id="result" class="results" aria-labelledby="result-title" hidden>
       <div class="section-title"><h2 id="result-title" tabindex="-1"><span class="zh">你的籤詩解讀</span><span class="en">Your interpretation</span></h2><p id="result-meta"></p></div>
       <div class="result-grid">
@@ -118,8 +144,8 @@
   </section>
 </main>
 <footer class="wrap footer">
-  <p class="zh">籤詩第 1–10 首對照龍山寺官方季刊第 23–32 期。英文初譯待人工覆核。AI 解讀供文化學習與反思，無法預測未來。重大決定請尋求專業意見。</p>
-  <p class="en">Lots 1–10 were checked against issues 23–32 of Lungshan Temple’s official journal. English translations are drafts. AI readings are for cultural learning and reflection. Seek qualified advice for major decisions.</p>
+  <p class="zh">收錄觀世音靈籤 100 首。第 1–10、47 首籤文已對照龍山寺官方季刊；其餘依民間轉錄比對，逐首列出出處與異文。傳統「解」轉錄自知籤意，尚未逐首核對廟方原件。本站白話整理及英文翻譯為待人工覆核的初稿，非廟方授權服務。籤詩供文化學習與反思，不能預測未來；重大決定請尋求專業意見。</p>
+  <p class="en">All 100 Guanyin lots are included. Verses 1–10 and 47 were checked against the official temple journal; the rest use compared multiple transcriptions with sources and variants listed. Traditional commentary is transcribed via Pdways and has not all been checked against temple originals. Our readings and translations are drafts pending human review, not a temple-authorized service. Poems support cultural reflection, not predictions.</p>
 </footer>
 <!-- SCRIPT -->
 </body>
