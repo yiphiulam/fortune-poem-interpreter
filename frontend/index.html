@@ -89,11 +89,11 @@
           <p class="hint en">Image generation uses the public poem and your selected style. It can take a minute or more.</p>
           <div class="card-actions">
             <button id="make-card" class="primary" type="button"><span class="zh">生成專屬插畫</span><span class="en">Generate my illustration</span><span aria-hidden="true">↗</span></button>
-            <button id="download-card" class="secondary" type="button" hidden><span class="zh">下載 PNG</span><span class="en">Download PNG</span><span aria-hidden="true">↓</span></button>
+            <a id="download-card" class="secondary" hidden><span class="zh">下載 PNG</span><span class="en">Download PNG</span><span aria-hidden="true">↓</span></a>
           </div>
           <p id="art-status" class="status" role="status"></p>
         </div>
-        <figure class="card-preview"><img id="card-preview" src="/art/mirror.webp" width="480" height="400" alt="" loading="lazy"><figcaption id="card-caption"><span class="zh">插畫示意</span><span class="en">Sample illustration</span></figcaption></figure>
+        <figure class="card-preview"><img id="card-preview" src="/art/mirror.webp" width="480" height="400" alt="" loading="lazy"><figcaption id="card-caption"><span class="zh">插畫示意</span><span class="en">Sample illustration</span></figcaption><p id="save-hint" class="hint" hidden><span class="zh">手機也可長按籤卡圖片儲存。</span><span class="en">On mobile, you can also touch and hold the card image to save it.</span></p></figure>
       </div>
     </section>
   </section>

@@ -8,17 +8,17 @@ let current = null;
 let reading = null;
 let mode = 'local';
 let revision = 0;
-let cardBlob = null;
 let previewUrl = null;
 
 function resetCard() {
   if (previewUrl) URL.revokeObjectURL(previewUrl);
   previewUrl = null;
-  cardBlob = null;
   el('card-preview').src = '/art/mirror.webp';
   el('card-preview').alt = '';
   setText('card-caption', bilingual('插畫示意', 'Sample illustration'));
   el('download-card').hidden = true;
+  el('download-card').removeAttribute('href');
+  el('save-hint').hidden = true;
   setText('art-status', '');
 }
 
@@ -241,13 +241,16 @@ el('make-card').onclick = async () => {
     const card = await composeCard(image, record);
     if (requestedRevision !== revision) return;
     if (previewUrl) URL.revokeObjectURL(previewUrl);
-    cardBlob = card;
-    previewUrl = URL.createObjectURL(cardBlob);
+    previewUrl = URL.createObjectURL(card);
     el('card-preview').src = previewUrl;
     el('card-preview').alt = bilingual('你的專屬籤詩卡', 'Your illustrated fortune poem card');
     setText('card-caption', bilingual('第 ' + record.number + ' 首 · AI 生成插畫', 'Lot ' + record.number + ' · AI illustration'));
     setText('art-status', bilingual('籤詩卡完成，可以下載。', 'Your card is ready to download.'));
-    el('download-card').hidden = false;
+    const download = el('download-card');
+    download.href = previewUrl;
+    download.download = 'lungshan-poem-' + numberLabel(record.number) + '.png';
+    download.hidden = false;
+    el('save-hint').hidden = false;
   } catch {
     if (requestedRevision === revision) {
       setText('art-status', bilingual('插畫暫時無法生成，請稍後再試。', 'The illustration is unavailable. Please try again later.'));
@@ -256,14 +259,6 @@ el('make-card').onclick = async () => {
     el('make-card').disabled = false;
     el('art-style').disabled = false;
   }
-};
-
-el('download-card').onclick = () => {
-  if (!cardBlob || !reading) return;
-  const link = document.createElement('a');
-  link.href = previewUrl;
-  link.download = 'lungshan-poem-' + numberLabel(reading.record.number) + '.png';
-  link.click();
 };
 
 loadCatalog();
