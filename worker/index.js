@@ -5,6 +5,29 @@ const CORPUS = { records: [] }; // BUILD_CORPUS
 const SYSTEM_ID = 'lungshan-guanyin-100';
 const publicVectors = new Map();
 const json = (data, status = 200) => new Response(JSON.stringify(data), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } });
+
+// Twenty percent of the $46 demo credit grant. Reserve conservatively before each paid request.
+const budgetCents = 920;
+const readingCents = 2;
+const artworkCents = 8;
+const readingModel = 'gpt-4o-mini';
+const embeddingModel = 'text-embedding-3-small';
+const artworkModel = 'gpt-image-2';
+
+async function reserveBudget(env, cents) {
+  try {
+    // One atomic write across Worker instances. Count admitted attempts even if upstream times out.
+    const result = await env.DB.prepare(`
+      INSERT INTO ai_budget (id, reserved_cents) VALUES (1, ?1)
+      ON CONFLICT(id) DO UPDATE SET reserved_cents = ai_budget.reserved_cents + excluded.reserved_cents
+      WHERE ai_budget.reserved_cents + excluded.reserved_cents <= ?2
+    `).bind(cents, budgetCents).run();
+    if (!result.success) return json({ error: 'BUDGET_UNAVAILABLE' }, 503);
+    return result.meta.changes === 1 ? null : json({ error: 'DEMO_BUDGET_REACHED' }, 429);
+  } catch {
+    return json({ error: 'BUDGET_UNAVAILABLE' }, 503);
+  }
+}
 function cosine(a, b) {
   let dot = 0, aa = 0, bb = 0;
   for (let i = 0; i < a.length; i++) { dot += a[i] * b[i]; aa += a[i] ** 2; bb += b[i] ** 2; }
@@ -27,7 +50,7 @@ function chunksFor(record) {
 }
 async function retrieve(record, query, env) {
   // Hard filtering by temple/system/lot comes before semantic ranking. No other lot enters the candidate set.
-  const docs = chunksFor(record), model = env.OPENAI_EMBEDDING_MODEL || 'text-embedding-3-small';
+  const docs = chunksFor(record), model = embeddingModel;
   const cacheKey = model + ':' + record.id;
   if (!publicVectors.has(cacheKey)) {
     const pending = openai('embeddings', env.OPENAI_API_KEY, { model, input: docs.map(d => d.text) }).then(r => r.data.sort((a,b) => a.index - b.index).map(d => d.embedding)).catch(e => { publicVectors.delete(cacheKey); throw e; });
@@ -53,6 +76,8 @@ async function interpret(request, env) {
   const language = input.language === 'en' ? 'English' : 'Traditional Chinese';
   const topic = Object.hasOwn(CORPUS.topic_catalog, input.topic) ? input.topic : 'general';
   if (!env.OPENAI_API_KEY) return json({ error: 'MODEL_NOT_CONFIGURED' }, 503);
+  const denied = await reserveBudget(env, readingCents);
+  if (denied) return denied;
   const retrieved = await retrieve(record, (CORPUS.topic_catalog[topic] || 'General meaning and cultural context') + '\n' + question, env);
   const evidence = retrieved.map(d => '[' + d.id + ']\n' + d.text).join('\n\n');
   const system = [
@@ -77,7 +102,7 @@ async function interpret(request, env) {
       reflections: { type: 'array', minItems: 2, maxItems: 3, items: { type: 'string', pattern: '\\S' } }
     }, required: ['summary', 'allusion', 'story', 'reflections']
   };
-  const completion = await openai('chat/completions', env.OPENAI_API_KEY, { model: env.OPENAI_CHAT_MODEL || 'gpt-4o-mini', store: false, temperature: 0.25, max_completion_tokens: 1500, response_format: { type: 'json_schema', json_schema: { name: 'fortune_reading', strict: true, schema: readingSchema } }, messages: [{ role: 'system', content: system }, { role: 'user', content: prompt }] });
+  const completion = await openai('chat/completions', env.OPENAI_API_KEY, { model: readingModel, store: false, temperature: 0.25, max_completion_tokens: 1500, response_format: { type: 'json_schema', json_schema: { name: 'fortune_reading', strict: true, schema: readingSchema } }, messages: [{ role: 'system', content: system }, { role: 'user', content: prompt }] });
   if (completion.choices?.[0]?.message?.refusal) throw new Error('This question cannot be interpreted safely. Please ask a general reflection question.');
   let result; try { result = JSON.parse(completion.choices?.[0]?.message?.content || ''); } catch { throw new Error('The model returned an invalid reading. Please try again.'); }
   if (!result || !['summary','allusion','story'].every(k => typeof result[k] === 'string' && result[k].trim()) || !Array.isArray(result.reflections) || result.reflections.length < 2 || result.reflections.length > 3 || !result.reflections.every(x => typeof x === 'string' && x.trim())) throw new Error('The model returned an incomplete reading. Please try again.');
@@ -90,6 +115,7 @@ const cardStyles = {
 };
 
 async function makeCardArtwork(request, env) {
+  if (Number(request.headers.get('content-length') || 0) > 800) return json({ error: 'Request too large' }, 413);
   const raw = await request.text();
   if (raw.length > 800) return json({ error: 'Request too large' }, 413);
   let input;
@@ -100,8 +126,10 @@ async function makeCardArtwork(request, env) {
   const record = CORPUS.records.find(item => item.number === input.poemNumber && item.system_id === SYSTEM_ID);
   if (!record) return json({ error: 'Unknown poem' }, 404);
   if (!env.OPENAI_API_KEY) return json({ error: 'MODEL_NOT_CONFIGURED' }, 503);
+  const denied = await reserveBudget(env, artworkCents);
+  if (denied) return denied;
   const artwork = await openai('images/generations', env.OPENAI_API_KEY, {
-    model: env.OPENAI_IMAGE_MODEL || 'gpt-image-2',
+    model: artworkModel,
     size: '1536x1024',
     quality: 'medium',
     output_format: 'webp',

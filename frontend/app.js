@@ -219,6 +219,10 @@ el('reading-form').onsubmit = async event => {
     setText('status', '');
   } catch (error) {
     if (requestedRevision === revision) {
+      if (error.message === 'DEMO_BUDGET_REACHED') {
+        setText('status', budgetMessage());
+        return;
+      }
       const unavailable = error.message === 'MODEL_NOT_CONFIGURED';
       setText('status', unavailable
         ? bilingual('解讀服務等待啟用。', 'The reading service is awaiting activation.')
@@ -228,6 +232,13 @@ el('reading-form').onsubmit = async event => {
     el('interpret').disabled = false;
   }
 };
+
+function budgetMessage() {
+  return bilingual(
+    '本網站的 AI 示範額度已達上限。你仍可閱讀全部籤詩、白話解讀和典故。',
+    'This site has reached its shared AI budget. You can still read every poem, its plain-language meaning, and its story.',
+  );
+}
 
 async function composeCard(imageBlob, record) {
   const image = await createImageBitmap(imageBlob);
@@ -290,7 +301,8 @@ el('make-card').onclick = async () => {
       headers: { 'content-type': 'application/json' },
       body: JSON.stringify({ systemId, poemNumber: record.number, style }),
     });
-    if (!response.ok || !response.headers.get('content-type')?.startsWith('image/webp')) {
+    if (!response.ok) throw new Error((await response.json()).error);
+    if (!response.headers.get('content-type')?.startsWith('image/webp')) {
       throw new Error('Illustration unavailable');
     }
     const image = await response.blob();
@@ -308,9 +320,11 @@ el('make-card').onclick = async () => {
     download.download = 'lungshan-poem-' + numberLabel(record.number) + '.png';
     download.hidden = false;
     el('save-hint').hidden = false;
-  } catch {
+  } catch (error) {
     if (requestedRevision === revision) {
-      setText('art-status', bilingual('插畫暫時無法生成，請稍後再試。', 'The illustration is unavailable. Please try again later.'));
+      setText('art-status', error.message === 'DEMO_BUDGET_REACHED'
+        ? budgetMessage()
+        : bilingual('插畫暫時無法生成，請稍後再試。', 'The illustration is unavailable. Please try again later.'));
     }
   } finally {
     el('make-card').disabled = false;

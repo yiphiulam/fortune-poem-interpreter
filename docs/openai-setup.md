@@ -12,8 +12,8 @@
 | 變數 | 值 | 類型 |
 |---|---|---|
 | OPENAI_API_KEY | 你建立的完整 API key | Secret，必要 |
-| OPENAI_CHAT_MODEL | gpt-4o-mini | 可選，程式預設值 |
-| OPENAI_EMBEDDING_MODEL | text-embedding-3-small | 可選，程式預設值 |
+
+公開版的 RAG 解讀（gpt-4o-mini 與 text-embedding-3-small）和籤卡生成（gpt-image-2）共用 US$9.20 的一次性網站額度，按先前取得的 US$46 額度計算。每次通過檢查的請求在 D1 預留 US$0.02（解讀）或 US$0.08（籤卡）。預留以保守估算計算，與 OpenAI 實際扣款有別，呼叫失敗時也不退回，額度不會自動重置。若 D1 暫時無法確認餘額，網站會先停止 AI 呼叫。修改模型或圖像品質前，請重新核對預估成本。
 
 此聊天的 Sites 連接器支援更新伺服器 secret 並重新部署。若找不到手動設定入口，可使用 OpenAI Developers 外掛的 API 入門流程；該外掛目前僅已建議安裝，尚未確認連接。連接後才能確認其安全建立金鑰流程與可用權限。不要為了設定而把 secret 貼入聊天。
 

@@ -1,8 +1,33 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { DatabaseSync } from 'node:sqlite';
 import worker from '../dist/server/index.js';
 const origin = 'https://example.test';
 const post = body => new Request(origin + '/api/interpret', { method:'POST', headers:{'content-type':'application/json'}, body:JSON.stringify(body) });
+const migration = readFileSync(new URL('../drizzle/0000_ai_budget.sql', import.meta.url), 'utf8');
+
+function withBudget() {
+  const db = new DatabaseSync(':memory:');
+  db.exec(migration);
+  return {
+    db,
+    env: {
+      OPENAI_API_KEY: 'test-only-not-a-real-key',
+      DB: {
+        prepare(sql) {
+          const statement = db.prepare(sql);
+          return { bind(cents, limit) {
+            return { run() {
+              const { changes } = statement.run({ 1: cents, 2: limit });
+              return { success: true, meta: { changes } };
+            } };
+          } };
+        },
+      },
+    },
+  };
+}
 test('complete corpus has 100 unique sourced poems and bilingual readings', async () => {
   const data = await (await worker.fetch(new Request(origin + '/api/catalog'), {})).json();
   assert.equal(data.records.length,100);
@@ -35,6 +60,7 @@ test('unknown systems/lots and oversized questions fail before model calls', asy
   assert.equal((await worker.fetch(post({systemId:'lungshan-guanyin-100',poemNumber:1}),{})).status,503);
 });
 test('RAG ranks only selected-lot chunks, grounds the LLM, and caches only public vectors', async () => {
+  const { db, env } = withBudget();
   const originalFetch=globalThis.fetch, calls=[];
   globalThis.fetch=async(url,opts)=>{
     const body=JSON.parse(opts.body); calls.push({url,body});
@@ -43,7 +69,7 @@ test('RAG ranks only selected-lot chunks, grounds the LLM, and caches only publi
   };
   try {
     for(const n of [4,100,4]) {
-      const response=await worker.fetch(post({systemId:'lungshan-guanyin-100',poemNumber:n,question:'private question sample',language:'en',topic:'career'}),{OPENAI_API_KEY:'test-only-not-a-real-key'});
+      const response=await worker.fetch(post({systemId:'lungshan-guanyin-100',poemNumber:n,question:'private question sample',language:'en',topic:'career'}),env);
       assert.equal(response.status,200); const result=await response.json();
       assert.equal(result.record.number,n); assert.equal(result.retrieval.length,3);
       assert.ok(result.retrieval.every(x=>x.id.startsWith('lungshan-guanyin-100-'+String(n).padStart(3,'0'))));
@@ -61,5 +87,42 @@ test('RAG ranks only selected-lot chunks, grounds the LLM, and caches only publi
     assert.equal(lastLotPrompt.evidenceTier,'secondary_compared');
     assert.ok(lastLotPrompt.traditionalCommentary.includes('滿籤'));
     assert.ok(generations[1].body.messages[0].content.includes('Never call secondary text an official temple interpretation'));
-  } finally {globalThis.fetch=originalFetch;}
+  } finally {globalThis.fetch=originalFetch; db.close();}
+});
+
+test('readings and cards share a persistent cap; blocked calls never reach OpenAI', async () => {
+  const { db, env } = withBudget();
+  const originalFetch = globalThis.fetch;
+  const poem = { systemId: 'lungshan-guanyin-100', poemNumber: 4 };
+  const card = () => new Request(origin + '/api/card-art', {
+    method: 'POST', body: JSON.stringify({ ...poem, style: 'ink' }),
+  });
+  const total = () => db.prepare('SELECT reserved_cents FROM ai_budget').get().reserved_cents;
+  const calls = [];
+  globalThis.fetch = async url => {
+    calls.push(url);
+    return Response.json({ data: [{ b64_json: 'dGVzdA==' }] });
+  };
+  try {
+    db.exec('INSERT INTO ai_budget (id, reserved_cents) VALUES (1, 910)');
+    assert.equal((await worker.fetch(card(), env)).status, 200);
+    assert.equal(total(), 918);
+    assert.equal((await worker.fetch(card(), env)).status, 429);
+    const unmetered = await worker.fetch(post(poem), { OPENAI_API_KEY: env.OPENAI_API_KEY });
+    assert.equal(unmetered.status, 503);
+    assert.equal((await unmetered.json()).error, 'BUDGET_UNAVAILABLE');
+    assert.deepEqual(calls, ['https://api.openai.com/v1/images/generations']);
+
+    const attempts = await Promise.all([worker.fetch(post(poem), env), worker.fetch(post(poem), env)]);
+    // The admitted read encounters the intentionally incomplete mock. The other stops before OpenAI.
+    assert.deepEqual(attempts.map(response => response.status).sort(), [429, 502]);
+    assert.equal(total(), 920);
+    assert.equal((await worker.fetch(card(), env)).status, 429);
+    assert.equal((await worker.fetch(post(poem), env)).status, 429);
+    assert.equal(total(), 920);
+    assert.equal((await worker.fetch(new Request(origin + '/api/catalog'), env)).status, 200);
+  } finally {
+    globalThis.fetch = originalFetch;
+    db.close();
+  }
 });
