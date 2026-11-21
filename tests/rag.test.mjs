@@ -37,6 +37,9 @@ test('complete corpus has 100 unique sourced poems and bilingual readings', asyn
     assert.equal(r.original_zh.length,4);
     assert.ok(r.original_zh.every(x=>Array.from(x).length===7));
     assert.equal(r.translation_en.length,4);
+    assert.equal(r.close_translation_en.length,4);
+    assert.ok(r.translation_en.every(line => typeof line === 'string' && line.trim()));
+    assert.match(r.translation_status, /review pending/);
     assert.equal(r.line_meanings_zh.length,4);
     assert.ok(r.translation_en.every(x=>x.trim()) && r.line_meanings_zh.every(x=>x.trim()));
     for(const key of ['plain_meaning_zh','plain_meaning_en','allusion_summary_zh','cultural_note_en','traditional_explanation']) assert.ok(r[key]?.trim(),`${r.number} missing ${key}`);
@@ -50,6 +53,13 @@ test('complete corpus has 100 unique sourced poems and bilingual readings', asyn
   assert.deepEqual(data.records.slice(0,10).filter(r=>r.fortune_level===null).map(r=>r.number),[3,7,10]);
   assert.equal(data.records[99].fortune_level,null);
   assert.ok(data.records[3].related_allusions[0].includes('荊釵記'));
+  const third = data.records[2];
+  assert.equal(third.original_zh[0], '衝風冒雨去還歸');
+  assert.equal(third.original_zh[1], '役役勞身似燕兒');
+  assert.match(third.translation_en[1], /swallow building its nest/);
+  assert.match(third.translation_en[3], /nest gives way/);
+  assert.match(third.plain_meaning_en, /foundations/);
+  assert.match(third.cultural_note_en, /Yan is a state name/);
   assert.equal((await (await worker.fetch(new Request(origin+'/api/health'),{})).json()).indexedPoemCount,100);
 });
 test('unknown systems/lots and oversized questions fail before model calls', async () => {
@@ -86,6 +96,11 @@ test('RAG ranks only selected-lot chunks, grounds the LLM, and caches only publi
     assert.equal(lastLotPrompt.lot,100);
     assert.equal(lastLotPrompt.evidenceTier,'secondary_compared');
     assert.ok(lastLotPrompt.traditionalCommentary.includes('滿籤'));
+    assert.equal(lastLotPrompt.contextualEnglish.length, 4);
+    assert.equal(lastLotPrompt.lineMeaningsChinese.length, 4);
+    assert.ok(lastLotPrompt.culturalContext);
+    assert.match(generations[1].body.messages[0].content, /No practitioner interviews have been collected/);
+    assert.ok(docBatches.every(call => call.body.input[0].includes('Chinese line meaning:')));
     assert.ok(generations[1].body.messages[0].content.includes('Never call secondary text an official temple interpretation'));
   } finally {globalThis.fetch=originalFetch; db.close();}
 });

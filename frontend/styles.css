@@ -78,6 +78,8 @@ textarea { display: block; resize: vertical; }
 .lot-label { border: 1px solid var(--rust); border-radius: 8px; padding: 4px 7px; color: var(--rust); font-size: 1.3rem; }
 #poem-text { font: 600 clamp(1.3rem, 3vw, 2.3rem)/1.75 'Noto Serif TC', serif; white-space: pre-line; margin-block: 20px; }
 .translation { white-space: pre-line; font-size: .9rem; }
+.poem-card > h4 { margin: 12px 0 6px; font-size: 1rem; }
+#meaning-preview, #traditional-context { font-size: 1rem; line-height: 1.7; }
 .reference { margin-top: 14px; border-top: 1px solid #b6aa94; padding-top: 12px; font-size: .84rem; scroll-margin-top: 24px; }
 .reference summary { cursor: pointer; font-weight: 700; }
 .reference > p { margin-top: 10px; }

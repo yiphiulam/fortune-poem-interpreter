@@ -42,6 +42,7 @@ function showGuide() {
   setText('plain-meaning', en ? current.plain_meaning_en : current.plain_meaning_zh);
   setText('guide-allusion', en ? current.cultural_note_en : current.allusion_summary_zh);
   setText('traditional-explanation', current.traditional_explanation);
+  setText('traditional-context', current.plain_meaning_en);
   setText('official-commentary', current.temple_commentary_summary_zh
     ? bilingual('官方季刊摘要：' + current.temple_commentary_summary_zh, 'Official journal: see the source link for the original Chinese commentary.') : '');
   el('guide-reflections').replaceChildren(...(en ? current.reflections_en : current.reflections_zh).map(text => {
@@ -98,6 +99,8 @@ function showPoem(animate = false) {
     (current.fortune_level || bilingual('來源未列等級', 'No grade listed in source')));
   setText('poem-text', current.original_zh.join('\n'));
   setText('translation', current.translation_en.join('\n'));
+  setText('meaning-preview', current.plain_meaning_en);
+  setText('close-translation', (current.close_translation_en || current.translation_en).join('\n'));
   showGuide();
   if (animate) {
     const label = el('lot-label');
@@ -272,10 +275,25 @@ async function composeCard(imageBlob, record) {
     record.original_zh.forEach((line, index) => context.fillText(line, 480, 726 + index * 55, 860));
     context.font = '26px Georgia, serif';
     context.fillStyle = '#394d42';
-    record.translation_en.forEach((line, index) => context.fillText(line, 480, 965 + index * 44, 850));
+    let lineY = 947;
+    for (const verseLine of record.translation_en) {
+      let wrapped = '';
+      for (const word of verseLine.split(' ')) {
+        const candidate = wrapped ? wrapped + ' ' + word : word;
+        if (wrapped && context.measureText(candidate).width > 830) {
+          context.fillText(wrapped, 480, lineY);
+          lineY += 29;
+          wrapped = word;
+        } else {
+          wrapped = candidate;
+        }
+      }
+      context.fillText(wrapped, 480, lineY);
+      lineY += 34;
+    }
     context.fillStyle = '#695c4b';
     context.font = '21px "DM Sans", sans-serif';
-    context.fillText('English draft · AI illustration · ' + (record.source.issue ? 'Temple journal, issue ' + record.source.issue : 'Independent transcription; see source'), 480, 1191, 850);
+    context.fillText('Contextual English draft · AI illustration · ' + (record.source.issue ? 'Journal issue ' + record.source.issue : 'Independent transcription'), 480, 1191, 850);
     context.font = '18px "DM Sans", sans-serif';
     context.fillText(record.source.url, 480, 1230, 850);
     return await new Promise((resolve, reject) => canvas.toBlob(blob => {

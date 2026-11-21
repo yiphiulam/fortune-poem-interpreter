@@ -51,6 +51,8 @@
           <p id="lot-count" class="hint" role="status"></p>
         </fieldset>
         <button type="button" class="draw" id="draw" disabled><span aria-hidden="true">⟳</span><span class="zh">隨機探索一首</span><span class="en">Explore a random poem</span></button>
+        <p class="hint zh">已有廟裡的籤紙時，請選相同籤系與籤號。隨機探索供認識籤詩文化。</p>
+        <p class="hint en">Have a temple slip? Match its poem set and number. Random exploration introduces the poems as a cultural activity.</p>
         <label class="field" for="topic"><span class="zh">反思主題</span><span class="en">Reflection topic</span></label>
         <select id="topic">
           <option value="general">一般 / General</option><option value="wealth">求財 / Money</option><option value="relationship">婚姻與關係 / Relationships</option><option value="career">功名與工作 / Career</option><option value="study">學習 / Study</option><option value="health">健康 / Health</option>
@@ -65,8 +67,16 @@
       <aside id="poem" class="poem-card" aria-live="polite">
         <div class="poem-top"><span id="lot-label" class="lot-label">01</span><div><p class="eyebrow"><span class="zh">籤詩原文</span><span class="en">Original poem</span></p><h3 id="poem-title"></h3><p id="grade" class="hint"></p></div></div>
         <blockquote id="poem-text"></blockquote>
+        <p class="eyebrow en">The poem in natural English</p>
         <p id="translation" class="translation en"></p>
-        <p class="hint en">English draft · Human review pending</p>
+        <p class="hint en">Context-informed editorial translation · Bilingual review pending</p>
+        <h4 class="en">What the imagery suggests</h4>
+        <p id="meaning-preview" class="en"></p>
+        <details class="reference en">
+          <summary>Compare the closer wording</summary>
+          <p id="close-translation" class="translation"></p>
+          <p class="hint">A close-reading draft for comparing words and images. Read alongside the whole poem and its cultural context.</p>
+        </details>
         <p id="evidence-label" class="evidence-label"></p>
         <details id="poem-reference" class="reference">
           <summary><span class="zh">查看來源與原文出處</span><span class="en">View source details</span></summary>
@@ -87,9 +97,9 @@
       </div>
       <div class="guide-grid">
         <article class="panel"><h3><span class="zh">白話含義</span><span class="en">Meaning at a glance</span></h3><p id="plain-meaning"></p><h4><span class="zh">想一想</span><span class="en">Reflect</span></h4><ul id="guide-reflections"></ul></article>
-        <article class="panel"><h3><span class="zh">逐句讀懂</span><span class="en">Line by line</span></h3><dl id="line-meanings" class="line-meanings"></dl></article>
+        <article class="panel"><h3><span class="zh">逐句讀懂</span><span class="en">Images in context</span></h3><dl id="line-meanings" class="line-meanings"></dl></article>
         <article class="panel"><h3><span class="zh">籤題與典故</span><span class="en">Title and story</span></h3><p id="guide-allusion"></p><p id="official-commentary" class="hint"></p></article>
-        <article class="panel"><h3><span class="zh">傳統「解」</span><span class="en">Traditional commentary</span></h3><blockquote id="traditional-explanation"></blockquote><p class="hint zh">此處保留傳統措辭作文化閱讀；吉凶與「必成」等語不是現實結果的保證。</p><p class="hint en">Historical wording is retained for cultural study. Its auspicious labels and assurances do not guarantee real-world outcomes.</p></article>
+        <article class="panel"><h3><span class="zh">傳統「解」與閱讀線索</span><span class="en">Traditional commentary &amp; reading notes</span></h3><blockquote id="traditional-explanation"></blockquote><p id="traditional-context" class="en"></p><p class="hint zh">傳統「解」來自所列民間轉錄來源。下方白話為本站整理，目前尚未加入廟方人員訪談。吉凶措辭屬傳統文化脈絡。</p><p class="hint en">The Chinese commentary is reproduced from the cited independent transcription. English reading notes are editorial. Practitioner interviews and bilingual review are still pending.</p></article>
       </div>
     </section>
     <section id="result" class="results" aria-labelledby="result-title" hidden>
@@ -108,7 +118,7 @@
           <p class="eyebrow"><span class="zh">文化紀念</span><span class="en">A cultural keepsake</span></p>
           <h3><span class="zh">製作我的籤詩卡</span><span class="en">Make my poem card</span></h3>
           <p class="zh">選一種畫風，為這首籤詩生成一張新插畫。可下載包含原文與英文初譯的 PNG。</p>
-          <p class="en">Choose an art style and generate a fresh illustration for this poem. Download a PNG with the original verse and draft English translation.</p>
+          <p class="en">Choose an art style and generate a fresh illustration for this poem. Download a PNG with the Chinese verse and context-informed English rendering.</p>
           <label class="field" for="art-style"><span class="zh">插畫風格</span><span class="en">Illustration style</span></label>
           <select id="art-style"><option value="ink">水墨 / Ink wash</option><option value="print">木刻 / Woodcut</option><option value="watercolor">水彩 / Watercolor</option></select>
           <p class="hint zh">生成只使用公開籤詩資料與畫風，通常需等待數十秒。</p>
