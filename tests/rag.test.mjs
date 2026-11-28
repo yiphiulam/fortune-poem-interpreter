@@ -35,7 +35,9 @@ test('all 100 authorized revisions are durable, carry scoped uncertainty, and pr
     assert.match(catalog.records[36].text_notes,/圖版.*靜處期/);
     assert.match(catalog.records[45].cultural_note_en,/Zhao Pu/);
     assert.match(catalog.records[85].cultural_note_en,/Yidi tu/);
-    assert.match(catalog.records[15].grounded_translation.payload.editorial_revision.uncertainty_note_en,/上上.*中上/);
+    assert.equal(catalog.records[15].fortune_level,'中上');
+    assert.equal(catalog.records[15].grounded_translation.payload.editorial_revision.provisional,false);
+    assert.match(catalog.records[15].translation_source_check.finding_en,/reading error.*withdrawn/);
     assert.match(catalog.records[2].cultural_note_en,/general of the state of Yan/);
     assert.match(catalog.records[28].translation_en[3],/no need for doubt/);
     assert.match(catalog.records[28].cultural_note_en,/Baili Xi/);
@@ -74,7 +76,7 @@ test('RAG selects revised English and carries a provisional line limit into gene
   }finally{globalThis.fetch=oldFetch;db.close();}
 });
 
-test('RAG retrieves r2 corrections and preserves unresolved Chinese limits for the LLM',async()=>{
+test('RAG retrieves versioned corrections, source conflicts and unresolved Chinese limits for the LLM',async()=>{
   const {db,env}=withBudget(),oldFetch=globalThis.fetch;let currentLot,generation;
   globalThis.fetch=async(url,options)=>{
     const body=JSON.parse(options.body);
@@ -84,7 +86,7 @@ test('RAG retrieves r2 corrections and preserves unresolved Chinese limits for t
     }
     const input=JSON.parse(body.messages[1].content);
     if(body.response_format.json_schema.name==='evaluate_evidence') {
-      const hit=input.passages.find(p=>p.id.includes('editorial-2026-11-29-r2'));
+      const hit=input.passages.find(p=>/editorial-2026-11-29-r[23]/.test(p.id));
       assert.ok(hit,'The new D1 English passage must actually reach evaluation');
       return Response.json({choices:[{finish_reason:'stop',message:{content:JSON.stringify({sufficient:true,missing:[],relevantIds:[hit.id]})}}]});
     }
@@ -92,16 +94,28 @@ test('RAG retrieves r2 corrections and preserves unresolved Chinese limits for t
     return Response.json({choices:[{finish_reason:'stop',message:{content:JSON.stringify({summary:'A sourced reading.',allusion:'The supplied title context.',story:'Unresolved details stay unresolved.',reflections:['What is known?','What remains uncertain?']})}}]});
   };
   try {
-    for(currentLot of [70,85]) {
+    for(currentLot of [70,85,37,16]) {
       const response=await worker.fetch(post({systemId:'lungshan-guanyin-100',poemNumber:currentLot,language:'en'}),env);
       assert.equal(response.status,200);const result=await response.json();
-      assert.ok(result.usedEvidenceIds.some(id=>id.includes('editorial-2026-11-29-r2')));
-      assert.equal(generation.editorialRevision.id,'editorial-2026-11-29-r2');
+      const version=currentLot===70?'editorial-2026-11-29-r2':'editorial-2026-11-29-r3';
+      assert.ok(result.usedEvidenceIds.some(id=>id.includes(version)));
+      assert.equal(generation.editorialRevision.id,version);
       if(currentLot===70) assert.match(generation.retrievedPassages,/Zhuge Jin rather than Zhuge Liang/);
-      else {assert.equal(generation.editorialRevision.provisional,true);assert.match(generation.retrievedPassages,/山後/);}
+      else if(currentLot===85) {
+        assert.equal(generation.editorialRevision.provisional,true);
+        assert.match(generation.retrievedPassages,/萬寶閣中可再圖/);
+        assert.match(generation.retrievedPassages,/not.*correction authorized/);
+      } else if(currentLot===37) {
+        assert.match(generation.retrievedPassages,/Guan Lu as Gongming and Guan Ning as You’an/);
+        assert.match(generation.retrievedPassages,/no temple erratum/);
+      } else {
+        assert.equal(generation.editorialRevision.provisional,false);
+        assert.match(generation.retrievedPassages,/reading error.*withdrawn/);
+        assert.equal(generation.grade,'中上');
+      }
       assert.equal(result.agentic.maxRetrievalRounds,2);
     }
-    assert.equal(db.prepare('SELECT reserved_cents FROM ai_budget').get().reserved_cents,6);
+    assert.equal(db.prepare('SELECT reserved_cents FROM ai_budget').get().reserved_cents,12);
   }finally{globalThis.fetch=oldFetch;db.close();}
 });
 
@@ -280,7 +294,7 @@ test('complete corpus has 100 unique sourced poems and bilingual readings', asyn
     assert.ok(r.sources.length>=3);
     assert.ok(r.sources.every(s=>['http:','https:'].includes(new URL(s.url).protocol)));
     assert.ok(r.sources.some(s=>s.url===r.source.url));
-    assert.equal(r.verification.evidence_tier,(r.number<=10 || [35,37,46,47].includes(r.number))?'official_journal':'secondary_compared');
+    assert.equal(r.verification.evidence_tier,(r.number<=10 || [16,35,37,46,47].includes(r.number))?'official_journal':'secondary_compared');
     assert.equal(r.verification.temple_endorsement,false);
   }
   assert.deepEqual(data.records.slice(0,10).filter(r=>r.fortune_level===null).map(r=>r.number),[3,7,10]);

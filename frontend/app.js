@@ -89,6 +89,17 @@ function showGuide() {
       const p = document.createElement('p'); p.textContent = topic.topic_zh + ' · ' + topic.label_en + bilingual('：原資料無此項的個別吉凶說明，不推測。', ': no topic-specific verdict in the source; none inferred.'); items.push(p);
     }
     const hash = document.createElement('p'); hash.className = 'hint quote-id'; hash.textContent = 'Chinese anchor SHA-256: ' + translation.anchor_hash;
+    const sourceCheck = edit?.source_check || current.translation_source_check;
+    if (sourceCheck) {
+      const checked = document.createElement('p');
+      checked.textContent = bilingual('原件與典故查核：' + sourceCheck.finding_zh, 'Source and allusion check: ' + sourceCheck.finding_en);
+      items.push(checked);
+      if (sourceCheck.unresolved_reason_zh) {
+        const limit = document.createElement('p');
+        limit.textContent = bilingual('核對限制：' + sourceCheck.unresolved_reason_zh, 'Limits: ' + sourceCheck.unresolved_reason_en);
+        items.push(limit);
+      }
+    }
     const note = translation.payload.lexical_notes;
     if (note) {
       const p = document.createElement('p'); p.textContent = bilingual(note.explanation_zh, note.term_zh + ': ' + (note.locked_english || 'A traditional dream image; see the Chinese dictionary sources for its historical usage.')); items.push(p);

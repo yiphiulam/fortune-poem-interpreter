@@ -670,7 +670,7 @@
     },
     {
       "number": 16,
-      "revision_id": "editorial-2026-11-29-r2",
+      "revision_id": "editorial-2026-11-29-r3",
       "date": "2026-11-29",
       "verse_en": [
         "Furrowed brows begin, for a time, to ease;",
@@ -686,9 +686,9 @@
         "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Like a piece of jade concealed in mud,",
         "Renders the supplied Chinese line as poetic imagery, not a personal prediction: A skilled craftsperson lifts it clear of the dust."
       ],
-      "provisional": true,
-      "uncertainty_note_zh": "已視覺核對官方季刊38期印刷02–03（PDF4–5頁）。神宗重新起用海瑞與先前獲釋是不同事件。原圖列上上，App保留中上；污／汙字形差異亦明列，不靜默改原文或等第。",
-      "uncertainty_note_en": "Provisional: The recall to office is resolved by the temple article. The facsimile gives 上上 whereas the retained catalog gives 中上; the 污/汙 glyph variant is recorded. The catalog grade and original verse have not been silently changed.",
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
       "review_sources": [
         "https://www.pdways.com/qian/guanyin/16/",
         "https://temples.tw/stick/fs_yin100",
@@ -699,17 +699,23 @@
       ],
       "source_check": {
         "date": "2026-11-29",
-        "status": "partial",
-        "scope": "Targeted text/allusion verification, not human translation approval",
-        "finding_zh": "已視覺核對官方季刊38期印刷02–03（PDF4–5頁）。神宗重新起用海瑞與先前獲釋是不同事件。原圖列上上，App保留中上；污／汙字形差異亦明列，不靜默改原文或等第。",
-        "finding_en": "The recall to office is resolved by the temple article. The facsimile gives 上上 whereas the retained catalog gives 中上; the 污/汙 glyph variant is recorded. The catalog grade and original verse have not been silently changed.",
+        "round": "source-followup-r3",
+        "status": "resolved",
+        "scope": "Scoped text/allusion verification, not human translation certification",
+        "finding_zh": "高解析重讀官方季刊38期PDF第5頁籤紙圖版，等第確為中上，與第4頁正文及App一致。上一輪上上的說法是本專案讀圖錯誤，已撤回。四句、題名及等第均可核對；正文與圖版可讀污字，不擅改汙。神宗重新起用海瑞與先前獲釋是不同事件。",
+        "finding_en": "A high-resolution rereading of the official issue 38 facsimile confirms 中上, agreeing with both the article and this catalog. The earlier claim that the image said 上上 was our reading error and is withdrawn. The four lines and title match; 污 is retained. Hai Rui’s recall to office is distinct from his earlier release.",
+        "unresolved_reason_zh": "本輪指定的等第、文字及事件區分已釐清；英文仍待真人雙語覆核，不能稱為官方英譯。",
+        "unresolved_reason_en": "The flagged source issues are resolved. English still awaits human bilingual review and is not an official translation.",
         "urls": [
-          "https://www.lungshan.org.tw/lungshan/eBooks/038.pdf#page=4",
           "https://www.lungshan.org.tw/lungshan/eBooks/038.pdf#page=5",
+          "https://www.lungshan.org.tw/lungshan/eBooks/038.pdf#page=4",
           "https://zh.wikisource.org/zh/明史/卷226"
+        ],
+        "locators": [
+          "Official issue 38, printed 02–03, PDF pages 4–5; high-resolution facsimile compared with article"
         ]
       },
-      "expected_anchor_hash": "a1ce3de462e15874b4350cc0151ad66a437a9e4ea045a97d2c67ccf42388bf20"
+      "expected_anchor_hash": "3cc8554ddf562b0aee1f3f9ea4faf71965bf91b96dde6653be7369a2bf3d7202"
     },
     {
       "number": 17,
@@ -1204,7 +1210,7 @@
     },
     {
       "number": 37,
-      "revision_id": "editorial-2026-11-29-r2",
+      "revision_id": "editorial-2026-11-29-r3",
       "date": "2026-11-29",
       "verse_en": [
         "If you ask when peace and ease will come,",
@@ -1212,7 +1218,7 @@
         "Better to carry it into a sheltered inner hall,",
         "Where its light can rest without being shaken."
       ],
-      "allusion_en": "The temple’s quarterly retains the title Guan Gongming Seeking Refuge in Liaodong, but explains it through Guan Ning’s retreat and refusal of official appointments. The title’s name and the article’s identification must remain distinct; the candle-in-the-wind image offers reflection on shelter and steadiness.",
+      "allusion_en": "The temple’s facsimile retains Guan Gongming in the title, while its article tells of Guan Ning in Liaodong. Records of the Three Kingdoms identifies Guan Lu as Gongming and Guan Ning as You’an; the publication’s mismatch is preserved rather than merging these distinct people.",
       "core_meaning_en": "The poem advises that the issue may not lie in the candle's flame but rather in its placement. It leans towards protecting existing strengths and minimizing disturbances, reflecting on the need for support and boundaries to stabilize situations; remaining still does not mean resisting change forever.",
       "line_rationales_en": [
         "Renders the supplied Chinese line as poetic imagery, not a personal prediction: If you ask when peace and ease will come,",
@@ -1221,27 +1227,41 @@
         "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Where its light can rest without being shaken."
       ],
       "provisional": true,
-      "uncertainty_note_zh": "已視覺核對官方季刊59期印刷06–07（PDF5頁）圖版，末句為庶免光搖靜處期，與App相符；文章行文另引近處期。圖版保留管公明，正文卻以管寧解題；不把管寧字幼安改成公明。",
-      "uncertainty_note_en": "Provisional: The issue 59 facsimile confirms 靜處期, matching this catalog; the article’s running text instead prints 近處期. The slip names Guan Gongming, while the article identifies Guan Ning. Their names are not merged and the discrepancy remains explicit.",
+      "uncertainty_note_zh": "官方59期圖版確作管公明、靜處期，正文則敘管寧並引近處期。三國志卷29明列管輅字公明，卷11明列管寧字幼安及避居遼東；可確認是兩個不同人物，不能把管寧寫成字公明。 同一官方刊物內部已有題名／人物及引句差異，未找到寺方勘誤或其他定本解釋何以如此。保留圖版題名與原句，不能自行把管公明改成管寧。",
+      "uncertainty_note_en": "Provisional: The official publication itself contains the mismatch; no temple erratum explaining it was located. The facsimile title and verse are retained without silently replacing Guan Gongming with Guan Ning.",
       "review_sources": [
         "https://www.pdways.com/qian/guanyin/37/",
         "https://temples.tw/stick/fs_yin100",
         "http://www.chance.org.tw/籤詩集/觀音一百籤.zip",
         "https://www.lungshan.org.tw/lungshan/eBooks/059.pdf#page=5",
-        "https://zh.wikisource.org/wiki/三國志/卷11"
+        "https://zh.wikisource.org/wiki/三國志/卷11",
+        "https://zh.wikisource.org/wiki/三國志/卷29"
       ],
       "source_check": {
         "date": "2026-11-29",
+        "round": "source-followup-r3",
         "status": "partial",
-        "scope": "Targeted text/allusion verification, not human translation approval",
-        "finding_zh": "已視覺核對官方季刊59期印刷06–07（PDF5頁）圖版，末句為庶免光搖靜處期，與App相符；文章行文另引近處期。圖版保留管公明，正文卻以管寧解題；不把管寧字幼安改成公明。",
-        "finding_en": "The issue 59 facsimile confirms 靜處期, matching this catalog; the article’s running text instead prints 近處期. The slip names Guan Gongming, while the article identifies Guan Ning. Their names are not merged and the discrepancy remains explicit.",
+        "scope": "Scoped text/allusion verification, not human translation certification",
+        "finding_zh": "官方59期圖版確作管公明、靜處期，正文則敘管寧並引近處期。三國志卷29明列管輅字公明，卷11明列管寧字幼安及避居遼東；可確認是兩個不同人物，不能把管寧寫成字公明。",
+        "finding_en": "Issue 59’s facsimile reads Guan Gongming and 靜處期; its prose discusses Guan Ning and prints 近處期. Records of the Three Kingdoms, volumes 29 and 11, identifies Guan Lu as Gongming and Guan Ning as You’an, respectively. These are distinct people.",
+        "unresolved_reason_zh": "同一官方刊物內部已有題名／人物及引句差異，未找到寺方勘誤或其他定本解釋何以如此。保留圖版題名與原句，不能自行把管公明改成管寧。",
+        "unresolved_reason_en": "The official publication itself contains the mismatch; no temple erratum explaining it was located. The facsimile title and verse are retained without silently replacing Guan Gongming with Guan Ning.",
         "urls": [
           "https://www.lungshan.org.tw/lungshan/eBooks/059.pdf#page=5",
+          "https://zh.wikisource.org/wiki/三國志/卷29",
           "https://zh.wikisource.org/wiki/三國志/卷11"
-        ]
+        ],
+        "locators": [
+          "Official issue 59, printed 06–07, PDF page 5",
+          "Sanguozhi volumes 29 (Guan Lu) and 11 (Guan Ning)"
+        ],
+        "transmitted_title_zh": "管公明避隱遼東",
+        "official_commentary_figure_zh": "管寧",
+        "historical_name_check": "管輅字公明；管寧字幼安",
+        "text_variant_status": "官方圖版靜／同刊正文近",
+        "selected_text_basis": "龍山寺季刊59期籤紙圖版"
       },
-      "expected_anchor_hash": "cb7cd45f75529e82933756ff6c99ea0b15fc37c7080f1b619b9d7390d6e74a60"
+      "expected_anchor_hash": "2a0a9d75c39a3af4f570244e41dfca9d414fbc776d91ef787593a8683b5ab3b1"
     },
     {
       "number": 38,
@@ -1737,7 +1757,7 @@
     },
     {
       "number": 58,
-      "revision_id": "editorial-2026-11-29-r2",
+      "revision_id": "editorial-2026-11-29-r3",
       "date": "2026-11-29",
       "verse_en": [
         "Keep in mind sincere and helpful advice,",
@@ -1745,7 +1765,7 @@
         "Focus on your familiar life and expertise,",
         "Evaluate if extra pursuits truly suit you."
       ],
-      "allusion_en": "The transmitted title has the readings 羅隱歸咎越王 and 羅隱歸吳越王. The biographical introduction in Quan Tang Shi, volume 655, records Luo Yin joining Qian Liu, supporting the latter story context without establishing this temple’s title or a lesson about blaming others.",
+      "allusion_en": "An 1884 Guanyin lot book titles this story with Luo Yin joining the king of Wu-Yue; Quan Tang Shi records him joining Qian Liu. This supports the affiliation story, while the Lungshan transcription’s different title is retained as an unresolved edition variant.",
       "core_meaning_en": "This poem emphasizes the value of revisiting foundational skills and knowledge. When faced with seemingly better options, one should discern what truly needs change and recognize the potential for growth in their existing experiences.",
       "line_rationales_en": [
         "This line encourages the retention of genuine and beneficial advice, highlighting the importance of wisdom.",
@@ -1754,27 +1774,36 @@
         "It advises careful consideration of whether new pursuits align with one's true capabilities."
       ],
       "provisional": true,
-      "uncertainty_note_zh": "全唐詩卷655小傳可核羅隱歸投錢鏐，不支持責怪他人的新增教訓。本廟題名歸咎／歸吳越王與末句除卻有餘仍待原件及古義覆核。",
-      "uncertainty_note_en": "Provisional: Quan Tang Shi supports Luo Yin joining Qian Liu, not an invented lesson about blaming others. The temple title’s 歸咎/歸吳 variant and the precise sense of line 4 remain unresolved; that line is a provisional paraphrase of the existing Chinese commentary.",
+      "uncertainty_note_zh": "已目視1884年刻本觀音靈PDF第17頁，第58首題名作羅隱歸吳越王，且末句已有除卻有餘都不是。這是歷史傳本見證，不是本廟定本。全唐詩卷655小傳另可核羅隱歸投錢鏐，支持歸附背景。 未取得本廟58首官方圖版／註解頁；歸咎與歸吳的廟版取捨不能由異版決定，古本也沒有足以定解末句有餘的逐句註。保留現文與暫譯，不猜測責怪他人的教訓。",
+      "uncertainty_note_en": "Provisional: No official Lungshan facsimile or annotated page for lot 58 was located. Another edition cannot settle the title variant, and its brief gloss does not resolve 有餘 in the final line. The retained wording and sense-based paraphrase remain provisional.",
       "review_sources": [
         "https://www.pdways.com/qian/guanyin/58/",
         "https://temples.tw/stick/fs_yin100",
         "http://www.chance.org.tw/籤詩集/觀音一百籤.zip",
         "https://www.ptt.cc/bbs/Oracles/M.1277737392.A.0EB.html",
         "https://www.tcsb.com.tw/9789757901303",
-        "https://zh.wikisource.org/zh/全唐詩/卷655"
+        "https://zh.wikisource.org/zh/全唐詩/卷655",
+        "https://upload.wikimedia.org/wikipedia/commons/3/32/NLC892-GBZX0301014462-272081_%E8%A7%80%E9%9F%B3%E9%9D%88_%E4%B8%80%E5%8D%B7.pdf#page=17"
       ],
       "source_check": {
         "date": "2026-11-29",
+        "round": "source-followup-r3",
         "status": "partial",
-        "scope": "Targeted text/allusion verification, not human translation approval",
-        "finding_zh": "全唐詩卷655小傳可核羅隱歸投錢鏐，不支持責怪他人的新增教訓。本廟題名歸咎／歸吳越王與末句除卻有餘仍待原件及古義覆核。",
-        "finding_en": "Quan Tang Shi supports Luo Yin joining Qian Liu, not an invented lesson about blaming others. The temple title’s 歸咎/歸吳 variant and the precise sense of line 4 remain unresolved; that line is a provisional paraphrase of the existing Chinese commentary.",
+        "scope": "Scoped text/allusion verification, not human translation certification",
+        "finding_zh": "已目視1884年刻本觀音靈PDF第17頁，第58首題名作羅隱歸吳越王，且末句已有除卻有餘都不是。這是歷史傳本見證，不是本廟定本。全唐詩卷655小傳另可核羅隱歸投錢鏐，支持歸附背景。",
+        "finding_en": "The visually inspected 1884 Guanyin ling, PDF page 17, titles lot 58 with Luo Yin joining the king of Wu-Yue and already contains the difficult final line 除卻有餘都不是. It is a historical witness, not this temple’s edition. Quan Tang Shi also records Luo Yin joining Qian Liu.",
+        "unresolved_reason_zh": "未取得本廟58首官方圖版／註解頁；歸咎與歸吳的廟版取捨不能由異版決定，古本也沒有足以定解末句有餘的逐句註。保留現文與暫譯，不猜測責怪他人的教訓。",
+        "unresolved_reason_en": "No official Lungshan facsimile or annotated page for lot 58 was located. Another edition cannot settle the title variant, and its brief gloss does not resolve 有餘 in the final line. The retained wording and sense-based paraphrase remain provisional.",
         "urls": [
+          "https://upload.wikimedia.org/wikipedia/commons/3/32/NLC892-GBZX0301014462-272081_%E8%A7%80%E9%9F%B3%E9%9D%88_%E4%B8%80%E5%8D%B7.pdf#page=17",
           "https://zh.wikisource.org/zh/全唐詩/卷655"
+        ],
+        "locators": [
+          "1884 woodblock Guanyin ling, PDF page 17, lot 58",
+          "Quan Tang Shi, volume 655, Luo Yin introduction"
         ]
       },
-      "expected_anchor_hash": "e754ba0bea56827593817f156fd4e99f6e1f1226d08a2bcf667da590ae31deb7"
+      "expected_anchor_hash": "8971b1bddab6a194fef16ac3ae9e5fd7129fa43214238231f20eed6ed1989b8f"
     },
     {
       "number": 59,
@@ -1862,7 +1891,7 @@
     },
     {
       "number": 63,
-      "revision_id": "editorial-2026-11-29-r2",
+      "revision_id": "editorial-2026-11-29-r3",
       "date": "2026-11-29",
       "verse_en": [
         "Once a sailor lost a needle at sea,",
@@ -1870,7 +1899,7 @@
         "Even if the needle is found again,",
         "The effort and time spent are not small."
       ],
-      "allusion_en": "The title invokes a filial son surnamed Huang undertaking a long search for his family. Distinct stories about Huang Juejing and Huang Xiangjian survive; the person intended in this temple’s title remains unidentified, so their lives must not be merged.",
+      "allusion_en": "In his published study of Lungshan’s fortune stories, Huang Fan presents two interpretations of this title: Huang Juejing and Huang Xiangjian, the latter in Li Yu’s Wanli yuan. The book does not establish a single temple-authorized identity, so the two lives are kept separate.",
       "core_meaning_en": "Searching for a needle in the sea amplifies the gap between goals and the costs of pursuit. The poem reminds us not to overlook the time, clues, and burdens involved in our search, encouraging a reevaluation of what we truly seek—be it an object, a relationship, or a feeling—and to consider alternative ways to address this need.",
       "line_rationales_en": [
         "The first line introduces the metaphor of losing a needle at sea, symbolizing lost goals or connections.",
@@ -1879,27 +1908,35 @@
         "The final line highlights the significant investment of time and energy in the search, cautioning against futile pursuits."
       ],
       "provisional": true,
-      "uncertainty_note_zh": "曲海總目提要及戲曲研究指出不同黃孝子尋親故事；中大館藏可核黃向堅尋親圖，但不能藉此指定本廟人物。針尚無足夠證據譯成指南針，保留needle。",
-      "uncertainty_note_en": "Provisional: Distinct Huang family-search traditions survive. A museum’s Huang Xiangjian painting cannot identify the person intended by this temple title. Needle is retained because the verse’s intended object has not been shown to be a compass.",
+      "uncertainty_note_zh": "黃凡2013年不拜神也要知道的龍山寺靈籤故事（聯合文學，ISBN 9789863230496）作者自序明確討論本廟第63首，並列元史黃覺經與李玉萬里圓的黃向堅兩種考據。這是研究者的具名出版意見，非廟方定本或訪談逐字稿。 可靠出版研究本身承認兩種人物解釋，沒有唯一指名的廟方依據；亦未找到本詩針字必指指南針的權威註。維持兩種傳統並列及needle，不補作compass。",
+      "uncertainty_note_en": "Provisional: The published research itself acknowledges two identities, and no temple ruling selects one. No authoritative line annotation establishing a compass was located. The two traditions remain separate and needle is retained.",
       "review_sources": [
         "https://www.pdways.com/qian/guanyin/63/",
         "https://temples.tw/stick/fs_yin100",
         "http://www.chance.org.tw/籤詩集/觀音一百籤.zip",
         "https://www.ch.ntnu.edu.tw/SIS/downloadfile.php?issue_id=11&paper_id=614",
-        "https://www.artmuseum.cuhk.edu.hk/en/collections/results/detail/12663"
+        "https://www.artmuseum.cuhk.edu.hk/en/collections/results/detail/12663",
+        "https://ebook.taaze.tw/do/preview/viewer2.aspx?oid=11100660152"
       ],
       "source_check": {
         "date": "2026-11-29",
+        "round": "source-followup-r3",
         "status": "partial",
-        "scope": "Targeted text/allusion verification, not human translation approval",
-        "finding_zh": "曲海總目提要及戲曲研究指出不同黃孝子尋親故事；中大館藏可核黃向堅尋親圖，但不能藉此指定本廟人物。針尚無足夠證據譯成指南針，保留needle。",
-        "finding_en": "Distinct Huang family-search traditions survive. A museum’s Huang Xiangjian painting cannot identify the person intended by this temple title. Needle is retained because the verse’s intended object has not been shown to be a compass.",
+        "scope": "Scoped text/allusion verification, not human translation certification",
+        "finding_zh": "黃凡2013年不拜神也要知道的龍山寺靈籤故事（聯合文學，ISBN 9789863230496）作者自序明確討論本廟第63首，並列元史黃覺經與李玉萬里圓的黃向堅兩種考據。這是研究者的具名出版意見，非廟方定本或訪談逐字稿。",
+        "finding_en": "Huang Fan’s 2013 book specifically discusses Lungshan lot 63 in its author’s preface and presents two readings: Huang Juejing from the Yuan history and Huang Xiangjian from Li Yu’s Wanli yuan. This is a named published interpretation, not a temple ruling or an interview transcript.",
+        "unresolved_reason_zh": "可靠出版研究本身承認兩種人物解釋，沒有唯一指名的廟方依據；亦未找到本詩針字必指指南針的權威註。維持兩種傳統並列及needle，不補作compass。",
+        "unresolved_reason_en": "The published research itself acknowledges two identities, and no temple ruling selects one. No authoritative line annotation establishing a compass was located. The two traditions remain separate and needle is retained.",
         "urls": [
+          "https://ebook.taaze.tw/do/preview/viewer2.aspx?oid=11100660152",
           "https://www.ch.ntnu.edu.tw/SIS/downloadfile.php?issue_id=11&paper_id=614",
           "https://www.artmuseum.cuhk.edu.hk/en/collections/results/detail/12663"
+        ],
+        "locators": [
+          "Huang Fan, 2013, author’s preface, paragraph discussing 六十三首黃孝子萬里尋親; ISBN 9789863230496"
         ]
       },
-      "expected_anchor_hash": "23575666d27861d33d0695673eb35ab686cffa3742654a469106be32faa2df2f"
+      "expected_anchor_hash": "52f5a432b8e6321b41325fe453c7a49e1e4487aa40ce6be6baeae45c0d0be30a"
     },
     {
       "number": 64,
@@ -2298,7 +2335,7 @@
     },
     {
       "number": 79,
-      "revision_id": "editorial-2026-11-29-r2",
+      "revision_id": "editorial-2026-11-29-r3",
       "date": "2026-11-29",
       "verse_en": [
         "A vow is made, and bonds with others are formed.",
@@ -2315,31 +2352,42 @@
         "Renders the supplied Chinese line as poetic imagery, not a personal prediction: How could the first pledge then be treated lightly?"
       ],
       "provisional": true,
-      "uncertainty_note_zh": "教育部可核得兔忘蹄中的蹄指捕兔網，也可核魏顆結草典故；但本廟原件免／兔尚未核定，不改中文、不在詩譯確加兔子。",
-      "uncertainty_note_en": "Provisional: The dictionary explains 蹄 as a rabbit snare in 得兔而忘蹄 and documents the Wei Ke legend. The temple verse’s 免/兔 variant is unresolved; line 3 is a general paraphrase without inserting a definite rabbit.",
+      "uncertainty_note_zh": "已目視1884年觀音靈PDF第22頁，第79首有得兔忘蹄的兔字形；教育部可核該成語的蹄是捕兔網，且魏顆結草典出左傳。異體字資料顯示兔字有省變字形，不能只憑現代字型斷言得免必為新打字錯。 歷史異本及訪客轉錄支持兔字讀法，但仍未取得本廟79首官方原紙圖像。故不把免靜默改兔；詩譯保留得益後不忘所憑，註解另說捕兔網成語背景。",
+      "uncertainty_note_en": "Provisional: The historical edition supports the rabbit idiom, but it does not authenticate the glyph on the Lungshan slip. The catalog retains 免; the English preserves remembering the means behind a gain, with the snare idiom explained separately.",
       "review_sources": [
         "https://www.pdways.com/qian/guanyin/79/",
         "https://temples.tw/stick/fs_yin100",
         "http://www.chance.org.tw/籤詩集/觀音一百籤.zip",
         "https://dict.revised.moe.edu.tw/dictView.jsp?ID=41989&la=0&powerMode=0",
-        "https://dict.revised.moe.edu.tw/dictView.jsp?ID=161489&la=0&powerMode=0"
+        "https://dict.revised.moe.edu.tw/dictView.jsp?ID=161489&la=0&powerMode=0",
+        "https://upload.wikimedia.org/wikipedia/commons/3/32/NLC892-GBZX0301014462-272081_%E8%A7%80%E9%9F%B3%E9%9D%88_%E4%B8%80%E5%8D%B7.pdf#page=22",
+        "https://dict.variants.moe.edu.tw/dictView.jsp?ID=2592"
       ],
       "source_check": {
         "date": "2026-11-29",
+        "round": "source-followup-r3",
         "status": "partial",
-        "scope": "Targeted text/allusion verification, not human translation approval",
-        "finding_zh": "教育部可核得兔忘蹄中的蹄指捕兔網，也可核魏顆結草典故；但本廟原件免／兔尚未核定，不改中文、不在詩譯確加兔子。",
-        "finding_en": "The dictionary explains 蹄 as a rabbit snare in 得兔而忘蹄 and documents the Wei Ke legend. The temple verse’s 免/兔 variant is unresolved; line 3 is a general paraphrase without inserting a definite rabbit.",
+        "scope": "Scoped text/allusion verification, not human translation certification",
+        "finding_zh": "已目視1884年觀音靈PDF第22頁，第79首有得兔忘蹄的兔字形；教育部可核該成語的蹄是捕兔網，且魏顆結草典出左傳。異體字資料顯示兔字有省變字形，不能只憑現代字型斷言得免必為新打字錯。",
+        "finding_en": "The inspected 1884 Guanyin ling, PDF page 22, supplies a historical rabbit-form reading of the idiom. The Ministry of Education explains 蹄 as a rabbit snare and documents the Wei Ke story. Historical character forms caution against labeling 免 a proven modern typing error.",
+        "unresolved_reason_zh": "歷史異本及訪客轉錄支持兔字讀法，但仍未取得本廟79首官方原紙圖像。故不把免靜默改兔；詩譯保留得益後不忘所憑，註解另說捕兔網成語背景。",
+        "unresolved_reason_en": "The historical edition supports the rabbit idiom, but it does not authenticate the glyph on the Lungshan slip. The catalog retains 免; the English preserves remembering the means behind a gain, with the snare idiom explained separately.",
         "urls": [
+          "https://upload.wikimedia.org/wikipedia/commons/3/32/NLC892-GBZX0301014462-272081_%E8%A7%80%E9%9F%B3%E9%9D%88_%E4%B8%80%E5%8D%B7.pdf#page=22",
           "https://dict.revised.moe.edu.tw/dictView.jsp?ID=41989&la=0&powerMode=0",
-          "https://dict.revised.moe.edu.tw/dictView.jsp?ID=161489&la=0&powerMode=0"
+          "https://dict.revised.moe.edu.tw/dictView.jsp?ID=161489&la=0&powerMode=0",
+          "https://dict.variants.moe.edu.tw/dictView.jsp?ID=2592"
+        ],
+        "locators": [
+          "1884 Guanyin ling, PDF page 22, lot 79",
+          "MOE entries 得兔而忘蹄 and 魏顆結草; variant-character entry A00276-018"
         ]
       },
-      "expected_anchor_hash": "cface286b02896c5e921af9b7cfc0e9c558a9772fb593b2baa07ea6cbbb7dda4"
+      "expected_anchor_hash": "c5e1a4d41ff28c47c27b6fb70d62a1d1d02a24702d367a11a889d14002d87000"
     },
     {
       "number": 80,
-      "revision_id": "editorial-2026-11-29-r2",
+      "revision_id": "editorial-2026-11-29-r3",
       "date": "2026-11-29",
       "verse_en": [
         "Climbing a high mountain to seek the way of the immortals,",
@@ -2347,7 +2395,7 @@
         "Under a clear sky, the bright sun shines steadily;",
         "The ambition is for a name known across the four seas."
       ],
-      "allusion_en": "The transmitted title names Guo Ziyi removing his helmet to meet Tubo forces. The Old Book of Tang, volume 120, instead describes him meeting the Huihe, who then joined his forces against Tubo; the title and historical account must be distinguished, without recommending a dangerous confrontation.",
+      "allusion_en": "The transmitted title names Tubo, a wording already present in an 1884 lot book. Zizhi Tongjian describes a combined Huihe–Tubo siege but identifies the leaders meeting Guo Ziyi as Huihe; the wider campaign and the immediate meeting are distinct, and neither prescribes a dangerous confrontation.",
       "core_meaning_en": "From the ascent to the summons, this poem reflects the intersection of personal ambition and external recognition. It invites reflection on one's desired life and the alignment with others' acknowledgment; while being valued is precious, one's judgment should not be overshadowed by fame.",
       "line_rationales_en": [
         "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Climbing a high mountain to seek the way of the immortals,",
@@ -2356,25 +2404,36 @@
         "Renders the supplied Chinese line as poetic imagery, not a personal prediction: The ambition is for a name known across the four seas."
       ],
       "provisional": true,
-      "uncertainty_note_zh": "舊唐書卷120明寫郭子儀免冑與回紇會面，再會軍對付吐蕃。保留App題名見吐蕃，並明列題名與原典的會面對象不同；不靜默改題或混成同一對象。",
-      "uncertainty_note_en": "Provisional: The Old Book of Tang describes meeting the Huihe and subsequently opposing Tubo. The retained title names Tubo; the mismatch is explicitly recorded rather than silently correcting the title or merging the groups.",
+      "uncertainty_note_zh": "已目視1884年觀音靈PDF第22頁，見吐蕃題名早已存在。資治通鑑卷223記回紇、吐蕃聯軍圍涇陽，郭子儀免冑後受回紇酋長迎拜；可釐清傳題所指戰局與實際交談對象，不把兩族混成一族。 史籍可確認聯軍背景與回紇會面，但沒有本廟編題說明可證明見吐蕃是概稱、戲曲改編或誤題。因此保留傳題，不宣稱已證廟方命名意圖，也不直接改回紇。",
+      "uncertainty_note_en": "Provisional: The chronicle establishes the allied campaign and Huihe meeting, but no temple account explaining the title’s wording was located. It cannot decide whether the title is shorthand, a dramatic adaptation or an error; the title is retained.",
       "review_sources": [
         "https://www.pdways.com/qian/guanyin/80/",
         "https://temples.tw/stick/fs_yin100",
         "http://www.chance.org.tw/籤詩集/觀音一百籤.zip",
-        "https://zh.wikisource.org/wiki/舊唐書/卷120"
+        "https://zh.wikisource.org/wiki/舊唐書/卷120",
+        "https://upload.wikimedia.org/wikipedia/commons/3/32/NLC892-GBZX0301014462-272081_%E8%A7%80%E9%9F%B3%E9%9D%88_%E4%B8%80%E5%8D%B7.pdf#page=22",
+        "https://zh.wikisource.org/wiki/資治通鑑/卷223"
       ],
       "source_check": {
         "date": "2026-11-29",
+        "round": "source-followup-r3",
         "status": "partial",
-        "scope": "Targeted text/allusion verification, not human translation approval",
-        "finding_zh": "舊唐書卷120明寫郭子儀免冑與回紇會面，再會軍對付吐蕃。保留App題名見吐蕃，並明列題名與原典的會面對象不同；不靜默改題或混成同一對象。",
-        "finding_en": "The Old Book of Tang describes meeting the Huihe and subsequently opposing Tubo. The retained title names Tubo; the mismatch is explicitly recorded rather than silently correcting the title or merging the groups.",
+        "scope": "Scoped text/allusion verification, not human translation certification",
+        "finding_zh": "已目視1884年觀音靈PDF第22頁，見吐蕃題名早已存在。資治通鑑卷223記回紇、吐蕃聯軍圍涇陽，郭子儀免冑後受回紇酋長迎拜；可釐清傳題所指戰局與實際交談對象，不把兩族混成一族。",
+        "finding_en": "The inspected 1884 book already has the title naming Tubo. Zizhi Tongjian, volume 223, describes an allied Huihe–Tubo siege and identifies the leaders meeting Guo Ziyi after he removes his helmet as Huihe. The campaign context and the immediate interlocutors are distinguished.",
+        "unresolved_reason_zh": "史籍可確認聯軍背景與回紇會面，但沒有本廟編題說明可證明見吐蕃是概稱、戲曲改編或誤題。因此保留傳題，不宣稱已證廟方命名意圖，也不直接改回紇。",
+        "unresolved_reason_en": "The chronicle establishes the allied campaign and Huihe meeting, but no temple account explaining the title’s wording was located. It cannot decide whether the title is shorthand, a dramatic adaptation or an error; the title is retained.",
         "urls": [
+          "https://upload.wikimedia.org/wikipedia/commons/3/32/NLC892-GBZX0301014462-272081_%E8%A7%80%E9%9F%B3%E9%9D%88_%E4%B8%80%E5%8D%B7.pdf#page=22",
+          "https://zh.wikisource.org/wiki/資治通鑑/卷223",
           "https://zh.wikisource.org/wiki/舊唐書/卷120"
+        ],
+        "locators": [
+          "1884 Guanyin ling, PDF page 22, lot 80",
+          "Zizhi Tongjian 223, Yongtai year 1, tenth month; Old Book of Tang 120"
         ]
       },
-      "expected_anchor_hash": "c18f3ad5578f1d5ed2bff3d04cf90ff10ab49638174e8994edbd9098a46a2183"
+      "expected_anchor_hash": "ee199f77fb80ae2d56bcfcedbd57bd7463eaa54cc218020b2324eb9b88dafe45"
     },
     {
       "number": 81,
@@ -2491,7 +2550,7 @@
     },
     {
       "number": 85,
-      "revision_id": "editorial-2026-11-29-r2",
+      "revision_id": "editorial-2026-11-29-r3",
       "date": "2026-11-29",
       "verse_en": [
         "With a fresh opening, earlier affairs remain concealed;",
@@ -2508,25 +2567,34 @@
         "Renders the supplied Chinese line as poetic imagery, not a personal prediction: A patron’s introduction opens a road to higher standing."
       ],
       "provisional": true,
-      "uncertainty_note_zh": "戰國策相關篇章可核蘇秦向趙王抵掌而談、於華屋下受知的文學背景；第一句山後句法及萬寶園所指仍未定，保守意譯不得當定本。",
-      "uncertainty_note_en": "Provisional: The Strategies of the Warring States supports Su Qin speaking to the king of Zhao in a grand hall. Line 1, especially 山後, and the precise reference of 萬寶園 remain unresolved; the English is a provisional sense-based paraphrase, not a settled textual reading.",
+      "uncertainty_note_zh": "已目視1884年觀音靈PDF第24頁，同題蘇秦抵掌華屋、同首句重開山後藏前事，但第二句作萬寶閣中可再圖，與App園／團不同。這證明有歷史異文；不能用古本閣／圖替換尚未核原紙的本廟園／團。 古本雖見同一首句，卻沒有定解山後句法的逐句註；園／閣、團／圖也存在實質異文。未找到本廟85首圖版與權威逐句解，不採用網誌將藏解成浮現的互相矛盾說法。",
+      "uncertainty_note_en": "Provisional: The historical witness gives no decisive line annotation for 山後, and the second line varies substantively across editions. No official Lungshan facsimile or authoritative line-by-line gloss was located. Contradictory blog paraphrases do not settle the reading.",
       "review_sources": [
         "https://www.pdways.com/qian/guanyin/85/",
         "https://temples.tw/stick/fs_yin100",
         "http://www.chance.org.tw/籤詩集/觀音一百籤.zip",
-        "https://zh.wikisource.org/zh/蘇秦以連橫說秦"
+        "https://zh.wikisource.org/zh/蘇秦以連橫說秦",
+        "https://upload.wikimedia.org/wikipedia/commons/3/32/NLC892-GBZX0301014462-272081_%E8%A7%80%E9%9F%B3%E9%9D%88_%E4%B8%80%E5%8D%B7.pdf#page=24"
       ],
       "source_check": {
         "date": "2026-11-29",
+        "round": "source-followup-r3",
         "status": "partial",
-        "scope": "Targeted text/allusion verification, not human translation approval",
-        "finding_zh": "戰國策相關篇章可核蘇秦向趙王抵掌而談、於華屋下受知的文學背景；第一句山後句法及萬寶園所指仍未定，保守意譯不得當定本。",
-        "finding_en": "The Strategies of the Warring States supports Su Qin speaking to the king of Zhao in a grand hall. Line 1, especially 山後, and the precise reference of 萬寶園 remain unresolved; the English is a provisional sense-based paraphrase, not a settled textual reading.",
+        "scope": "Scoped text/allusion verification, not human translation certification",
+        "finding_zh": "已目視1884年觀音靈PDF第24頁，同題蘇秦抵掌華屋、同首句重開山後藏前事，但第二句作萬寶閣中可再圖，與App園／團不同。這證明有歷史異文；不能用古本閣／圖替換尚未核原紙的本廟園／團。",
+        "finding_en": "The inspected 1884 Guanyin ling, PDF page 24, has the same Su Qin title and opening line, but its second line reads 萬寶閣中可再圖 rather than the catalog’s 園/團 forms. It documents a historical variant, not a correction authorized for the Lungshan edition.",
+        "unresolved_reason_zh": "古本雖見同一首句，卻沒有定解山後句法的逐句註；園／閣、團／圖也存在實質異文。未找到本廟85首圖版與權威逐句解，不採用網誌將藏解成浮現的互相矛盾說法。",
+        "unresolved_reason_en": "The historical witness gives no decisive line annotation for 山後, and the second line varies substantively across editions. No official Lungshan facsimile or authoritative line-by-line gloss was located. Contradictory blog paraphrases do not settle the reading.",
         "urls": [
+          "https://upload.wikimedia.org/wikipedia/commons/3/32/NLC892-GBZX0301014462-272081_%E8%A7%80%E9%9F%B3%E9%9D%88_%E4%B8%80%E5%8D%B7.pdf#page=24",
           "https://zh.wikisource.org/zh/蘇秦以連橫說秦"
+        ],
+        "locators": [
+          "1884 Guanyin ling, PDF page 24, lot 85",
+          "Strategies of the Warring States, Su Qin speaking to the king of Zhao in a grand hall"
         ]
       },
-      "expected_anchor_hash": "99cafff8b3fea7542bcfbbe38567e8b7253029ed9ee9d3b54823b1008dbd91aa"
+      "expected_anchor_hash": "9abe74cb870f12cac3092b88f091166420b705268cf07346309943dc2aea26fc"
     },
     {
       "number": 86,
@@ -2569,13 +2637,13 @@
     },
     {
       "number": 87,
-      "revision_id": "editorial-2026-11-29-r2",
+      "revision_id": "editorial-2026-11-29-r3",
       "date": "2026-11-29",
       "verse_en": [
         "Halfway up the ridge, the traveler sees the sun sink behind the hills;",
         "The steep, jagged crags still cannot be climbed.",
         "Looking upward for heaven's protective care,",
-        "The traveler remains beneath the vast, open sky."
+        "Still, the traveler remains in the vast open expanse."
       ],
       "allusion_en": "The title evokes Cao Cao, posthumously honored as Emperor Wu of Wei. His poem Bitter Cold Journey describes twisting mountain roads, losing the way and finding no lodging at dusk; it supplies a literary background, not an assessment of the reader’s actual journey.",
       "core_meaning_en": "The setting sun at half-mountain serves as a reminder to be mindful of remaining time, strength, and conditions. It encourages reflection on what support is still needed and which steps are truly feasible, advocating for cautious engagement rather than blind perseverance.",
@@ -2583,30 +2651,40 @@
         "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Halfway up the ridge, the traveler sees the sun sink behind the hills;",
         "Renders the supplied Chinese line as poetic imagery, not a personal prediction: The steep, jagged crags still cannot be climbed.",
         "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Looking upward for heaven's protective care,",
-        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: The traveler remains beneath the vast, open sky."
+        "Open expanse preserves the breadth of 太虛 without fixing its sense as sky or asserting a physically suspended body."
       ],
       "provisional": true,
-      "uncertainty_note_zh": "曹操苦寒行可核羊腸險路、迷路及薄暮無宿的文學背景；教育部太虛有天空及玄虛義，不能單憑字典定本句。暫採天空義，刪除身體確實懸空的推斷。",
-      "uncertainty_note_en": "Provisional: Cao Cao’s Bitter Cold Journey supplies a literary background. 太虛 can mean the sky or a realm of emptiness; line 4 provisionally uses sky. This is not proof of physical suspension or a claim that the traveler has reached safety.",
+      "uncertainty_note_zh": "已目視1884年觀音靈PDF第24頁，第87首四句與App同，舊解以淘沙見金之象、勞心有成概括，沒有說明太虛的唯一詞義。教育部另列天空與玄虛義；曹操苦寒行能支持險路背景，不能單獨決定詩末用義。 找到相同原句仍不等於找到詩義定解；古本短解、字典多義及背景詩皆不能排除其他讀法。末句改用空闊境界的保守譯法，保留天空或玄虛的可能，不斷言身體實際懸空或已脫險。",
+      "uncertainty_note_en": "Provisional: Matching words do not settle their intended sense. The short historical gloss, multiple dictionary senses and background poem cannot exclude alternatives. Open expanse leaves the precise sense unresolved; physical suspension or attained safety is not asserted.",
       "review_sources": [
         "https://www.pdways.com/qian/guanyin/87/",
         "https://temples.tw/stick/fs_yin100",
         "http://www.chance.org.tw/籤詩集/觀音一百籤.zip",
         "https://dict.concised.moe.edu.tw/dictView.jsp?ID=10116&la=0&powerMode=0",
-        "https://zh.wikisource.org/zh-hans/苦寒行_(曹操)"
+        "https://zh.wikisource.org/zh-hans/苦寒行_(曹操)",
+        "https://upload.wikimedia.org/wikipedia/commons/3/32/NLC892-GBZX0301014462-272081_%E8%A7%80%E9%9F%B3%E9%9D%88_%E4%B8%80%E5%8D%B7.pdf#page=24",
+        "https://dict.revised.moe.edu.tw/dictView.jsp?ID=49821&la=0&powerMode=0"
       ],
       "source_check": {
         "date": "2026-11-29",
+        "round": "source-followup-r3",
         "status": "partial",
-        "scope": "Targeted text/allusion verification, not human translation approval",
-        "finding_zh": "曹操苦寒行可核羊腸險路、迷路及薄暮無宿的文學背景；教育部太虛有天空及玄虛義，不能單憑字典定本句。暫採天空義，刪除身體確實懸空的推斷。",
-        "finding_en": "Cao Cao’s Bitter Cold Journey supplies a literary background. 太虛 can mean the sky or a realm of emptiness; line 4 provisionally uses sky. This is not proof of physical suspension or a claim that the traveler has reached safety.",
+        "scope": "Scoped text/allusion verification, not human translation certification",
+        "finding_zh": "已目視1884年觀音靈PDF第24頁，第87首四句與App同，舊解以淘沙見金之象、勞心有成概括，沒有說明太虛的唯一詞義。教育部另列天空與玄虛義；曹操苦寒行能支持險路背景，不能單獨決定詩末用義。",
+        "finding_en": "The inspected 1884 book, PDF page 24, preserves the same four lines; its broad finding-gold-after-effort gloss does not define 太虛. The dictionary permits sky and emptiness-related senses, and Cao Cao’s Bitter Cold Journey supplies a travel background rather than a unique line gloss.",
+        "unresolved_reason_zh": "找到相同原句仍不等於找到詩義定解；古本短解、字典多義及背景詩皆不能排除其他讀法。末句改用空闊境界的保守譯法，保留天空或玄虛的可能，不斷言身體實際懸空或已脫險。",
+        "unresolved_reason_en": "Matching words do not settle their intended sense. The short historical gloss, multiple dictionary senses and background poem cannot exclude alternatives. Open expanse leaves the precise sense unresolved; physical suspension or attained safety is not asserted.",
         "urls": [
-          "https://zh.wikisource.org/zh-hans/苦寒行_(曹操)",
-          "https://dict.concised.moe.edu.tw/dictView.jsp?ID=10116&la=0&powerMode=0"
+          "https://upload.wikimedia.org/wikipedia/commons/3/32/NLC892-GBZX0301014462-272081_%E8%A7%80%E9%9F%B3%E9%9D%88_%E4%B8%80%E5%8D%B7.pdf#page=24",
+          "https://dict.revised.moe.edu.tw/dictView.jsp?ID=49821&la=0&powerMode=0",
+          "https://zh.wikisource.org/zh-hans/苦寒行_(曹操)"
+        ],
+        "locators": [
+          "1884 Guanyin ling, PDF page 24, lot 87",
+          "MOE 太虛; Cao Cao, Bitter Cold Journey"
         ]
       },
-      "expected_anchor_hash": "9a5cd44ae59b1f2339e050efabdd9a101709252b12278cbfdc776af18a2861a3"
+      "expected_anchor_hash": "eb5b69f74d594f3f772b57db944dbca7f4eaf694dea48b1f3e19de27f8fab6ec"
     },
     {
       "number": 88,

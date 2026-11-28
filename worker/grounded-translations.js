@@ -199,10 +199,14 @@ export function mergeTranslation(record, translation) {
     grounded_translation: translation, source_note_en: translation.payload.source_note_en };
 }
 export function groundedChunk(translation, record) {
+  const check = translation.payload.editorial_revision?.source_check;
+  const checkedContext = check ? '\nScoped source check (not a practitioner quotation): ' + check.finding_zh + '\n' + check.finding_en +
+    '\nRemaining limit: ' + (check.unresolved_reason_en || check.unresolved_reason_zh || 'Human translation review pending.') +
+    '\nCheck sources: ' + check.urls.join(' ; ') : '';
   return { id: translation.id, recordId: record.id, kind: 'grounded_translation', sourceKind: translation.payload.editorial_revision ? 'ai_editorial_revision' : 'ai_assisted_draft',
     url: record.source.url, title: 'Chinese-grounded English draft · Lot ' + record.number,
     text: 'AI-assisted English, human review pending. Not independent or official evidence. Chinese anchor hash: ' + translation.anchor_hash + '\n' +
-      translation.payload.verse_en.join('\n') + '\n' + translation.payload.allusion_en + '\n' + translation.payload.core_meaning_en + '\n' + translation.payload.source_note_en };
+      translation.payload.verse_en.join('\n') + '\n' + translation.payload.allusion_en + '\n' + translation.payload.core_meaning_en + '\n' + translation.payload.source_note_en + checkedContext };
 }
 export function translationsCsv(records, translations) {
   const header = ['poem_number','title_zh','original_zh','verse_en','allusion_en','core_meaning_en','topics_en','source_note_en','anchor_hash','translation_id','status','human_review','evaluation','chinese_evidence_tier','source_urls','editorial_revision','review_method','provisional','uncertainty_note_en','fortune_level','line_meanings_zh','plain_meaning_zh','traditional_explanation','allusion_summary_zh','text_notes','uncertainty_note_zh','source_check_json'];
