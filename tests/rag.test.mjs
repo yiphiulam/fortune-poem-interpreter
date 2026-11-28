@@ -51,6 +51,40 @@ function mockTranslation(check = { grounded: true, issues: [] }) {
   return { calls, fetch };
 }
 
+test('dictionary term locks reject lotus mirrors and leaves even when the LLM evaluator would approve', async () => {
+  const { db, env } = withBudget(), originalFetch=globalThis.fetch;
+  const mock=mockTranslation(), attempts=new Map();
+  globalThis.fetch=async(url,options) => {
+    const body=JSON.parse(options.body), response=await mock.fetch(url,options);
+    if (body.response_format.json_schema.name !== 'grounded_translation') return response;
+    const input=JSON.parse(body.messages[1].content), n=input.number;
+    assert.ok(input.lexical_notes.sources.every(url => url.startsWith('https://dict.')));
+    const data=await response.json(), draft=JSON.parse(data.choices[0].message.content), attempt=(attempts.get(n)||0)+1;
+    attempts.set(n,attempt);
+    draft.verse_en[n===4?0:3]=n===4
+      ? attempt===1 ? 'A lotus mirror becomes whole.' : 'A patterned bronze mirror, once broken, becomes whole again.'
+      : attempt===1 ? 'Bears and leaves appear in dreams.' : 'A dream of bears carries an old wish for family joy.';
+    data.choices[0].message.content=JSON.stringify(draft); return Response.json(data);
+  };
+  try {
+    for(const n of [4,21]) {
+      const bad=await (await worker.fetch(translationPost('grounded-translation',{poemNumber:n}),env)).json();
+      assert.equal(bad.status,'rejected'); assert.match(bad.evaluation.issues[0],/TERM_LOCK/);
+      const good=await (await worker.fetch(translationPost('grounded-translation',{poemNumber:n}),env)).json();
+      assert.equal(good.status,'draft'); assert.ok(good.payload.lexical_notes);
+    }
+    const catalog=await (await worker.fetch(new Request(origin+'/api/catalog'),env)).json();
+    assert.match(catalog.records[3].translation_en[0],/patterned bronze mirror/);
+    assert.ok(!catalog.records[20].translation_en[3].includes('leaves'));
+    const csv=await (await worker.fetch(new Request(origin+'/api/grounded-translations.csv'),env)).text();
+    assert.ok(csv.includes('ID=65548'));
+    db.exec("UPDATE grounded_translations SET id = id || '-stale' WHERE poem_number = 4");
+    const stale=await (await worker.fetch(new Request(origin+'/api/catalog'),env)).json();
+    assert.equal(stale.records[3].grounded_translation,undefined);
+    assert.equal(db.prepare('SELECT reserved_cents FROM ai_budget').get().reserved_cents,12);
+  } finally { globalThis.fetch=originalFetch; db.close(); }
+});
+
 test('grounded translation uses Chinese only, deduplicates generation, exports drafts and records versioned private feedback', async () => {
   const { db, env } = withBudget(), originalFetch = globalThis.fetch;
   const mock = mockTranslation(); globalThis.fetch = mock.fetch;

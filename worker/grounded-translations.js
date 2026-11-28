@@ -1,4 +1,5 @@
 import glossary from '../data/translation-glossary.json';
+import lexicon from '../data/translation-lexicon.json';
 
 export const pipelineVersion = 'grounded-en-v2';
 export function chineseAnchor(record) {
@@ -11,6 +12,7 @@ export function chineseAnchor(record) {
     traditional_explanation: record.traditional_explanation,
     allusion_summary_zh: record.allusion_summary_zh, figures: record.figures,
     related_allusions: record.related_allusions, source_topic_labels: record.source_topic_labels,
+    ...(lexicon[record.number] ? { lexical_notes: lexicon[record.number] } : {}),
     official_commentary_paraphrase_zh: record.temple_commentary_summary_zh || null,
     provenance: { verse: record.verification.evidence_tier,
       commentary: record.traditional_explanation_provenance,
@@ -44,6 +46,11 @@ export function validateDraft(draft, record) {
     !Array.isArray(draft.line_basis) || draft.line_basis.length !== 4 ||
     !draft.line_basis.every((b,i) => b.line === i + 1 && b.basis_zh === record.line_meanings_zh[i] &&
       typeof b.rationale_en === 'string' && b.rationale_en.trim() && b.rationale_en.length <= 350)) throw new Error('TRANSLATION_VALIDATION_FAILED');
+  const note = lexicon[record.number];
+  if (note) {
+    const line = (note.field ? draft[note.field] : draft.verse_en[note.verse_line - 1]).toLowerCase();
+    if ((note.locked_english && !line.includes(note.locked_english.toLowerCase())) || note.forbidden_english.some(term => new RegExp('\\b' + term + '\\b', 'i').test(line))) throw new Error('TRANSLATION_TERM_LOCK_FAILED');
+  }
 }
 export async function buildTranslation(record, env, { reserve, ask }) {
   const { id, anchorHash } = await anchorIdentity(record);
@@ -71,6 +78,7 @@ export async function buildTranslation(record, env, { reserve, ask }) {
       'Provide line_basis entries with line numbers 1–4 in order. Explain each English line’s metaphor briefly in rationale_en; the server will attach the exact Chinese basis. Never claim official translation, expert review, or temple endorsement.',
       'Keep the verse imagery recognizable. Distinguish the narrative voice of an old poem from any claim about a visitor. The core meaning must explicitly preserve relevant caution and uncertainty from plain_meaning_zh. Attribute story content as a traditional account; do not add an undocumented ending. If multiple related stories are mentioned, do not merge their characters.',
       'Use these locked terms whenever the Chinese term is translated: ' + JSON.stringify(glossary.terms),
+      'If lexical_notes is present, use its locked_english phrase verbatim in its specified field or verse_line, and avoid its forbidden_english words there. These dictionary-backed notes disambiguate Chinese imagery or name pronunciation; do not import additional biography from the dictionary.',
       previous ? 'A previous automated audit rejected a draft. Correct these issues while staying within the Chinese anchor: ' + previous.evaluation_json : '',
     ].join('\n'), anchor, 1800);
     if (!Array.isArray(draft.line_basis) || draft.line_basis.length !== 4) throw new Error('TRANSLATION_VALIDATION_FAILED');
@@ -96,6 +104,7 @@ export async function buildTranslation(record, env, { reserve, ask }) {
       source_text_zh: null, meaning_en: null, status: 'not_available_in_source',
     }));
     draft.source_note_en = sourceNote(record);
+    if (lexicon[record.number]) draft.lexical_notes = lexicon[record.number];
     draft.model = 'gpt-4o-mini'; draft.glossary_version = glossary.version;
     const status = check.grounded && !check.issues.length ? 'draft' : 'rejected';
     await env.DB.prepare('UPDATE grounded_translations SET status = ?, payload_json = ?, evaluation_json = ? WHERE id = ?')
@@ -103,6 +112,11 @@ export async function buildTranslation(record, env, { reserve, ask }) {
     return { id, poem_number: record.number, anchor_hash: anchorHash, pipeline_version: pipelineVersion,
       status, human_review: 'pending', payload: draft, evaluation: check };
   } catch (error) {
+    if (['TRANSLATION_VALIDATION_FAILED','TRANSLATION_TERM_LOCK_FAILED'].includes(error.message)) {
+      const evaluation = { grounded: false, issues: [error.message + ': correct the four-line structure, exact line numbering and lexical_notes term locks.'] };
+      await env.DB.prepare("UPDATE grounded_translations SET status = 'rejected', payload_json = NULL, evaluation_json = ? WHERE id = ?").bind(JSON.stringify(evaluation), id).run();
+      return { id, poem_number: record.number, status: 'rejected', human_review: 'pending', payload: null, evaluation };
+    }
     await env.DB.prepare("UPDATE grounded_translations SET status = 'failed' WHERE id = ?").bind(id).run();
     throw error;
   }
@@ -145,7 +159,7 @@ export function translationsCsv(records, translations) {
   const header = ['poem_number','title_zh','original_zh','verse_en','allusion_en','core_meaning_en','topics_en','source_note_en','anchor_hash','translation_id','status','human_review','evaluation','chinese_evidence_tier','source_urls'];
   const rows = records.map(r => {
     const t = translations.find(t => t.poem_number === r.number), p = t?.payload;
-    return [r.number,r.title_zh,r.original_zh.join('\n'),p?.verse_en.join('\n') || '',p?.allusion_en || '',p?.core_meaning_en || '',JSON.stringify(p?.topics_en || []),sourceNote(r),t?.anchor_hash || '',t?.id || '',t?.status || 'not_generated',t?.human_review || 'pending',JSON.stringify(t?.evaluation || null),r.verification.evidence_tier,JSON.stringify(r.sources.filter(s => s.role !== 'archive').map(s => s.url))];
+    return [r.number,r.title_zh,r.original_zh.join('\n'),p?.verse_en.join('\n') || '',p?.allusion_en || '',p?.core_meaning_en || '',JSON.stringify(p?.topics_en || []),sourceNote(r),t?.anchor_hash || '',t?.id || '',t?.status || 'not_generated',t?.human_review || 'pending',JSON.stringify(t?.evaluation || null),r.verification.evidence_tier,JSON.stringify([...r.sources.filter(s => s.role !== 'archive').map(s => s.url), ...(lexicon[r.number]?.sources || [])])];
   });
   return '\ufeff' + [header,...rows].map(row => row.map(value => '"' + String(value).replaceAll('"','""') + '"').join(',')).join('\r\n') + '\r\n';
 }

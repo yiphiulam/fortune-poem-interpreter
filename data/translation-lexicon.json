@@ -1,0 +1,29 @@
+{
+  "4": {
+    "term_zh": "菱花鏡",
+    "explanation_zh": "菱花鏡指鏡背有菱花紋飾的鏡子；菱花也借指銅鏡。本詩重點是破鏡重新合攏的修復意象。",
+    "locked_english": "patterned bronze mirror",
+    "forbidden_english": ["lotus", "water-chestnut"],
+    "verse_line": 1,
+    "sources": ["https://dict.revised.moe.edu.tw/dictView.jsp?ID=65548&la=0&powerMode=0", "https://dict.revised.moe.edu.tw/dictView.jsp?ID=65547&la=0&powerMode=0"],
+    "status": "Editorial sense disambiguation using Ministry of Education dictionary; not temple commentary"
+  },
+  "39": {
+    "term_zh": "禰衡",
+    "explanation_zh": "禰衡的姓名讀音為 mí héng。此項只鎖定人名讀音與拼寫；不把辭典記載的其他生平補入本籤典故。",
+    "locked_english": "Mi Heng (禰衡)",
+    "forbidden_english": ["Qi Heng"],
+    "field": "allusion_en",
+    "sources": ["https://dict.revised.moe.edu.tw/dictView.jsp?ID=30856&la=0&powerMode=0"],
+    "status": "MOE personal-name pronunciation reference only; no additional biography imported"
+  },
+  "21": {
+    "term_zh": "熊羆叶夢",
+    "explanation_zh": "此處叶依上下文讀作協，取符合、相合之意。夢中見熊羆連結古代生子祝頌語；應說明其歷史文化脈絡，不能當作生育或性別預測。叶在本句不可譯作樹葉。",
+    "locked_english": null,
+    "forbidden_english": ["leaves", "leaf"],
+    "verse_line": 4,
+    "sources": ["https://dict.variants.moe.edu.tw/dictView.jsp?ID=4710&la=0", "https://dict.revised.moe.edu.tw/dictView.jsp?ID=112978&la=0&powerMode=0"],
+    "status": "Editorial contextual reading with MOE variant-character and idiom references; not temple authentication"
+  }
+}
