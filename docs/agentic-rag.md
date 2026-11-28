@@ -2,7 +2,7 @@
 
 The production Worker uses LangGraph.js, following the teaching document's State, Node, Conditional Edge and Loop structure.
 
-PLAN initializes the query from the selected topic and optional question using fixed logic. RETRIEVE hard-filters to the selected temple, system and lot, then semantically ranks its eight chunks and selects three. EVALUATE uses the LLM to judge whether the accumulated passages support the requested cultural reading. Relevant passage IDs are validated against the retrieved set.
+PLAN initializes the query from the selected topic and optional question using fixed logic. RETRIEVE hard-filters to the selected temple, system and lot, then semantically ranks its eight corpus chunks plus any verified matching practitioner excerpts read from D1, and selects three. EVALUATE uses the LLM to judge whether the accumulated passages support the requested cultural reading. Relevant passage IDs are validated against the retrieved set. Practitioner requests also require matching practitioner evidence; authored excerpts cannot satisfy interview/transcript requests. See practitioner-evidence.md for provenance and coverage.
 
 Sufficient evidence routes to GENERATE. Otherwise the first evaluation routes to an LLM REWRITE and a second RETRIEVE/EVALUATE. If evidence is still insufficient, UNCERTAIN returns a fixed bilingual explanation. The two-round limit is enforced by the server graph and cannot be raised by a client argument. Malformed evaluator or rewrite responses stop the request; they never silently bypass evaluation.
 

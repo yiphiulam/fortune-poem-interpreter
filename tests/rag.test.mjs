@@ -6,10 +6,12 @@ import worker from '../dist/server/index.js';
 const origin = 'https://example.test';
 const post = body => new Request(origin + '/api/interpret', { method:'POST', headers:{'content-type':'application/json'}, body:JSON.stringify(body) });
 const migration = readFileSync(new URL('../drizzle/0000_ai_budget.sql', import.meta.url), 'utf8');
+const quoteMigration = readFileSync(new URL('../drizzle/0001_practitioner_quotes.sql', import.meta.url), 'utf8');
 
 function withBudget() {
   const db = new DatabaseSync(':memory:');
   db.exec(migration);
+  db.exec(quoteMigration);
   return {
     db,
     env: {
@@ -17,12 +19,25 @@ function withBudget() {
       DB: {
         prepare(sql) {
           const statement = db.prepare(sql);
-          return { bind(cents, limit) {
-            return { run() {
-              const { changes } = statement.run({ 1: cents, 2: limit });
+          const bound = values => ({
+            bind(...next) { return bound(next); },
+            async run() {
+              const args = sql.includes('?1') ? [{ 1: values[0], 2: values[1] }] : values;
+              const { changes } = statement.run(...args);
               return { success: true, meta: { changes } };
-            } };
-          } };
+            },
+            async all() { return { success: true, results: statement.all(...values) }; },
+          });
+          return bound([]);
+        },
+        async batch(statements) {
+          db.exec('BEGIN');
+          try {
+            const results = [];
+            for (const statement of statements) results.push(await statement.run());
+            db.exec('COMMIT');
+            return results;
+          } catch (error) { db.exec('ROLLBACK'); throw error; }
         },
       },
     },
@@ -236,3 +251,85 @@ test('invalid evaluator evidence IDs halt the graph before any rewrite or genera
     db.close();
   }
 });
+
+test('quotation API persists source-checked rows, isolates lots and respects withdrawals without AI spending', async () => {
+  const { db, env } = withBudget();
+  const originalFetch = globalThis.fetch;
+  globalThis.fetch = () => { throw new Error('Viewing quotations must not call OpenAI'); };
+  const get = number => worker.fetch(new Request(origin + '/api/practitioner-quotes?poemNumber=' + number), env);
+  try {
+    const first = await (await get(29)).json();
+    assert.equal(first.storage, 'D1');
+    assert.deepEqual(first.coverage, [{ poem_number: 29, quote_count: 1 }, { poem_number: 44, quote_count: 1 }]);
+    assert.equal(first.quotes.length, 1);
+    const quote = first.quotes[0];
+    assert.equal(quote.author_zh, '連健亨');
+    assert.equal(quote.quote_zh, '寶劍光芒，代表著君子修為與才能');
+    assert.equal(quote.source_kind, 'published_authored_excerpt');
+    assert.equal(quote.printed_page, 7); assert.equal(quote.pdf_page, 5);
+    assert.match(quote.source_url, /lungshan\.org\.tw.*051\.pdf#page=5/);
+    assert.equal(db.prepare('SELECT COUNT(*) AS n FROM practitioner_quotes').get().n, 2);
+    assert.equal(db.prepare('SELECT COUNT(*) AS n FROM ai_budget').get().n, 0);
+    assert.deepEqual((await (await get(4)).json()).quotes, []);
+    assert.equal((await (await get(44)).json()).quotes[0].poem_number, 44);
+    assert.equal((await get(0)).status, 400);
+    assert.equal((await worker.fetch(new Request(origin + '/api/practitioner-quotes?poemNumber=29'), {})).status, 503);
+    db.prepare("UPDATE practitioner_quotes SET verification_status = 'withdrawn' WHERE poem_number = 29").run();
+    // A new binding forces seed synchronization again. Existing withdrawal must still win.
+    const rebinding = { ...env, DB: { ...env.DB } };
+    const result = await (await worker.fetch(new Request(origin + '/api/practitioner-quotes?poemNumber=29'), rebinding)).json();
+    assert.deepEqual(result.quotes, []);
+    assert.deepEqual(result.coverage, [{ poem_number: 44, quote_count: 1 }]);
+  } finally { globalThis.fetch = originalFetch; db.close(); }
+});
+
+for (const scenario of [
+  { lot: 29, question: '請逐字引述連健亨對寶劍意象的原話。', supported: true },
+  { lot: 29, question: '請提供解籤老師的現場訪談逐字稿。', supported: false },
+  { lot: 4, question: '請提供解籤者對本首籤的原話。', supported: false },
+]) {
+  test('D1 practitioner evidence: ' + scenario.question, async () => {
+    const { db, env } = withBudget();
+    const originalFetch = globalThis.fetch;
+    const calls = [];
+    globalThis.fetch = async (url, options) => {
+      const body = JSON.parse(options.body); calls.push(body);
+      if (url.endsWith('/embeddings')) {
+        const values = Array.isArray(body.input) ? body.input : [body.input];
+        return Response.json({ data: values.map((value, index) => ({
+          index, embedding: typeof body.input === 'string' || value.startsWith('Verified Chinese practitioner') ? [1, 0] : [0, 1],
+        })) });
+      }
+      const name = body.response_format.json_schema.name;
+      const input = JSON.parse(body.messages[1].content);
+      // Deliberately overconfident evaluator: deterministic source checks must still enforce the limits.
+      const result = name === 'evaluate_evidence'
+        ? { sufficient: true, missing: [], relevantIds: input.passages.map(p => p.id) }
+        : name === 'rewrite_query' ? { query: '連健亨 解籤者 原話 訪談 寶劍' }
+          : { summary: 'A sourced reading.', allusion: 'The sword represents character and ability.', story: 'A published authored excerpt.', reflections: ['What abilities can you develop?', 'What support can you seek?'] };
+      return Response.json({ choices: [{ finish_reason: 'stop', message: { content: JSON.stringify(result) } }] });
+    };
+    try {
+      const response = await worker.fetch(post({ systemId: 'lungshan-guanyin-100', poemNumber: scenario.lot, question: scenario.question }), env);
+      assert.equal(response.status, 200);
+      const result = await response.json();
+      assert.equal(result.agentic.status, scenario.supported ? 'supported' : 'insufficient_evidence');
+      const generated = calls.filter(call => call.response_format?.json_schema?.name === 'fortune_reading');
+      assert.equal(generated.length, scenario.supported ? 1 : 0);
+      if (scenario.supported) {
+        assert.equal(result.practitionerQuotes.length, 1);
+        const input = JSON.parse(generated[0].messages[1].content);
+        assert.ok(input.retrievedPassages.includes('寶劍光芒，代表著君子修為與才能'));
+        assert.ok(input.retrievedPassages.includes('published_authored_excerpt'));
+        assert.ok(!input.retrievedPassages.includes('目前所佔的優勢'));
+        assert.ok(result.sources.some(source => source.url.includes('051.pdf#page=5')));
+      } else {
+        assert.equal(result.agentic.retrievalRounds, 2);
+        assert.ok(result.agentic.rounds.every(round => round.missing.includes('practitioner')));
+      }
+      assert.equal(db.prepare('SELECT reserved_cents FROM ai_budget').get().reserved_cents, 3);
+      assert.equal(db.prepare('SELECT COUNT(*) AS n FROM practitioner_quotes').get().n, 2);
+      assert.ok(!JSON.stringify(result).includes(scenario.question));
+    } finally { globalThis.fetch = originalFetch; db.close(); }
+  });
+}

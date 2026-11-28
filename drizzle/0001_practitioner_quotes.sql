@@ -1,0 +1,26 @@
+CREATE TABLE practitioner_quotes (
+  id TEXT PRIMARY KEY,
+  temple_id TEXT NOT NULL,
+  system_id TEXT NOT NULL,
+  poem_number INTEGER NOT NULL CHECK (poem_number BETWEEN 1 AND 100),
+  author_zh TEXT NOT NULL,
+  role_zh TEXT NOT NULL,
+  role_en TEXT NOT NULL,
+  quote_zh TEXT NOT NULL CHECK (length(quote_zh) BETWEEN 1 AND 500),
+  translation_en TEXT NOT NULL,
+  context_zh TEXT NOT NULL,
+  context_en TEXT NOT NULL,
+  source_kind TEXT NOT NULL CHECK (source_kind IN ('published_authored_excerpt', 'published_interview', 'team_interview')),
+  source_title TEXT NOT NULL,
+  source_url TEXT NOT NULL,
+  source_issue INTEGER,
+  printed_page INTEGER NOT NULL,
+  pdf_page INTEGER NOT NULL,
+  publication_month TEXT,
+  role_source_url TEXT NOT NULL,
+  verified_at TEXT NOT NULL,
+  verification_status TEXT NOT NULL CHECK (verification_status IN ('primary_verified', 'pending', 'withdrawn')),
+  translation_status TEXT NOT NULL,
+  source_sha256 TEXT NOT NULL
+);
+CREATE INDEX practitioner_quotes_scope ON practitioner_quotes (temple_id, system_id, poem_number, verification_status);

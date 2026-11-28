@@ -9,6 +9,7 @@ let reading = null;
 let mode = 'local';
 let revision = 0;
 let previewUrl = null;
+const quoteRequests = new Map(); // Public quotations only; private questions never enter this cache.
 const normalizeSearch = value => value.normalize('NFKC').toLowerCase().replace(/[\s，。、；：！？]/g, '');
 
 function renderLots() {
@@ -102,12 +103,72 @@ function showPoem(animate = false) {
   setText('meaning-preview', current.plain_meaning_en);
   setText('close-translation', (current.close_translation_en || current.translation_en).join('\n'));
   showGuide();
+  showPractitionerQuotes();
   if (animate) {
     const label = el('lot-label');
     if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
       label.animate([{ transform: 'translateY(-5px)' }, { transform: 'translateY(0)' }], 260);
     }
   }
+}
+
+async function showPractitionerQuotes() {
+  const number = current.number;
+  el('practitioner-quotes').replaceChildren();
+  setText('quote-status', bilingual('正在讀取原話資料庫…', 'Loading the quotation database…'));
+  try {
+    if (!quoteRequests.has(number)) {
+      quoteRequests.set(number, fetch('/api/practitioner-quotes?poemNumber=' + number).then(async response => {
+        if (!response.ok) throw new Error('Unavailable');
+        return response.json();
+      }).catch(error => { quoteRequests.delete(number); throw error; }));
+    }
+    const data = await quoteRequests.get(number);
+    if (current.number !== number) return;
+    const count = data.coverage.reduce((sum, row) => sum + row.quote_count, 0);
+    const lots = data.coverage.map(row => row.poem_number).join('、');
+    setText('quote-coverage', bilingual(
+      '資料庫已收錄 ' + count + ' 則經原頁核對的公開著作短引述，對應第 ' + lots + ' 首。尚未收錄團隊訪談逐字稿。',
+      'The database contains ' + count + ' source-checked published excerpts, covering lots ' + lots + '. No team interview transcripts have been collected.',
+    ));
+    setText('quote-status', data.quotes.length ? bilingual('第 ' + number + ' 首 · 已核對原文', 'Lot ' + number + ' · Original wording checked') : bilingual(
+      '第 ' + number + ' 首尚未收錄可核對的解籤者原話；AI 不能據此聲稱有專家引述。',
+      'No verified practitioner quotation is recorded for lot ' + number + '. AI cannot claim an expert quotation for this lot.',
+    ));
+    el('practitioner-quotes').replaceChildren(...data.quotes.map(row => {
+      const article = document.createElement('article'); article.className = 'practitioner-quote';
+      const kind = document.createElement('p'); kind.className = 'evidence-label';
+      kind.textContent = row.source_kind === 'published_authored_excerpt'
+        ? bilingual('公開著作原文摘錄 · 非訪談逐字稿', 'Published authored excerpt · Not an interview transcript')
+        : bilingual('有來源的訪談摘錄', 'Sourced interview excerpt');
+      const quote = document.createElement('blockquote'); quote.lang = 'zh-Hant'; quote.textContent = '「' + row.quote_zh + '」';
+      const author = document.createElement('p'); author.textContent = row.author_zh + ' · ' + bilingual(row.role_zh, row.role_en);
+      const translation = document.createElement('p'); translation.className = 'en'; translation.lang = 'en';
+      translation.textContent = row.translation_en + ' (Editorial translation; bilingual review pending.)';
+      const context = document.createElement('p'); context.textContent = bilingual(row.context_zh, row.context_en);
+      const source = document.createElement('a'); source.href = row.source_url; source.target = '_blank'; source.rel = 'noopener noreferrer';
+      source.textContent = row.source_title + bilingual(' · 紙本第 ', ' · Printed p.') + row.printed_page + ' / PDF p.' + row.pdf_page;
+      const meta = document.createElement('p'); meta.className = 'hint';
+      meta.textContent = bilingual('出版：', 'Published: ') + row.publication_month + bilingual(' · 原頁查核：', ' · Source checked: ') + row.verified_at;
+      const identity = document.createElement('a'); identity.href = row.role_source_url; identity.target = '_blank'; identity.rel = 'noopener noreferrer';
+      identity.textContent = bilingual('核對作者的解籤者身分（第 46 期，紙本第 10 頁）', 'Check the author’s practitioner role (issue 46, printed p.10)');
+      const identifier = document.createElement('p'); identifier.className = 'hint quote-id'; identifier.textContent = 'ID: ' + row.id;
+      article.append(kind, quote, author, translation, context, source, meta, identity, identifier);
+      return article;
+    }));
+  } catch {
+    if (current.number === number) {
+      setText('quote-status', bilingual('原話資料庫暫時無法讀取，請重新整理再試。', 'The quotation database is temporarily unavailable. Refresh to retry.'));
+      setText('quote-coverage', '');
+    }
+  }
+}
+
+for (const number of [29, 44]) {
+  el('quote-lot-' + number).onclick = () => {
+    choosePoem(number);
+    el('practitioner-section').scrollIntoView({ block: 'start' });
+  };
 }
 
 function choosePoem(number, animate = false, reveal = true) {
@@ -188,8 +249,8 @@ function displayReading(data) {
   el('story-details').open = mode === 'tourist';
   const sources = data.sources.map(source => {
     const link = document.createElement('a');
-    link.href = '#poem-reference';
-    link.onclick = () => { el('poem-reference').open = true; };
+    link.href = source.url;
+    link.target = '_blank'; link.rel = 'noopener noreferrer';
     link.textContent = bilingual(source.title, source.title_en || source.title) + bilingual(' · 查看來源', ' · View source');
     return link;
   });
@@ -213,7 +274,7 @@ function displayReading(data) {
       allusion: bilingual('典故依據', 'allusion evidence'),
       translation: bilingual('翻譯依據', 'translation evidence'),
       source: bilingual('來源確認', 'source verification'),
-      practitioner: bilingual('解籤者訪談', 'practitioner interviews'),
+      practitioner: bilingual('對應的解籤者原話或訪談', 'matching practitioner quotations or interviews'),
       outside_scope: bilingual('超出籤詩可支持的資料', 'evidence beyond the poem'),
     };
     el('retrieval-rounds').replaceChildren(...agent.rounds.map(round => {
