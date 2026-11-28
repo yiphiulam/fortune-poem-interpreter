@@ -29,6 +29,7 @@ async function run() {
 }
 // Two fixed-source jobs at once. Each source/version can reserve at most twice, three cents each.
 await Promise.all([run(), run()]);
+await writeFile(resolve(output, 'batch-results.json'), JSON.stringify(results.sort((a,b) => a.number - b.number), null, 2));
 const csv = await fetch(new URL('/api/grounded-translations.csv', site));
 if (!csv.ok) throw new Error('CSV download failed');
 await writeFile(resolve(output, 'lungshan_grounded_english_utf8.csv'), Buffer.from(await csv.arrayBuffer()));
