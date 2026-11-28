@@ -352,6 +352,2543 @@
       "uncertainty_note_en": "",
       "review_sources": [],
       "expected_anchor_hash": "8a3845c370ce2b8af3d79d797af15fc0c2abe48cdfdff2f2586c0ad730af76bc"
+    },
+    {
+      "number": 1,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Heaven and earth open, forming a promising bond;",
+        "With day and hour well matched, all seems in place.",
+        "This lot speaks of no ordinary opening;",
+        "Upright conduct brings recognition through a royal summons."
+      ],
+      "allusion_en": "The poem references the story of Zhao Kuangyin's rise to power, emphasizing the importance of timing and preparation. It illustrates how seizing the moment requires readiness and moral uprightness.",
+      "core_meaning_en": "This verse highlights the significance of preparation and integrity in the face of new opportunities. It serves as a reminder that good fortune must be met with responsibility and effort, rather than complacency.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Heaven and earth open, forming a promising bond;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: With day and hour well matched, all seems in place.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: This lot speaks of no ordinary opening;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Upright conduct brings recognition through a royal summons."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.lungshan.org.tw/lungshan/eBooks/023.pdf#page=9",
+        "https://www.pdways.com/qian/guanyin/1/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "5e9955a51fa5fa39ae360a140ffe894df733638de38eab91d33e40b5f8880731"
+    },
+    {
+      "number": 5,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Digging into the earth with a hoe, one seeks a spring;",
+        "Persistent effort brings one nearer to the water.",
+        "Unexpectedly, someone who understands comes along;",
+        "Hand in hand, the two rise toward the open sky."
+      ],
+      "allusion_en": "In the supplied account, Guo Wei advises King Zhao of Yan to honor worthy people, using a story about seeking a fine horse. This title story supports a reading about effort and recognition, but the poem does not promise that a helpful companion will appear.",
+      "core_meaning_en": "To find water, one must dig; meeting a kindred spirit supports personal efforts. This verse connects proactive work with collaboration, highlighting that success is not guaranteed by merely finding a benefactor.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Digging into the earth with a hoe, one seeks a spring;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Persistent effort brings one nearer to the water.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Unexpectedly, someone who understands comes along;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Hand in hand, the two rise toward the open sky."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.lungshan.org.tw/lungshan/eBooks/027.pdf#page=9",
+        "https://www.pdways.com/qian/guanyin/5/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "c3335740f2222159acc99f422db2d84ee97b889926eb38c94097ca55768237d7"
+    },
+    {
+      "number": 6,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Casting oneself beneath the cliff to feed a tiger—",
+        "Such courage is praised as the mark of an honorable person.",
+        "One who gives so much of oneself is rarely found;",
+        "Nowhere under heaven is there another quite like this."
+      ],
+      "allusion_en": "The journal discusses Lin Xiangru preserving the jade and a separate story of Xue Rengui saving a ruler. These accounts and the tiger-feeding image are read together as themes of courage and judgment, not as a single event or an instruction to sacrifice oneself.",
+      "core_meaning_en": "This verse praises selflessness and integrity through vivid imagery, urging reflection on responsibility and courage. It emphasizes that true bravery should not lead to self-harm, advocating for boundaries and safety in actions.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Casting oneself beneath the cliff to feed a tiger—",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Such courage is praised as the mark of an honorable person.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: One who gives so much of oneself is rarely found;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Nowhere under heaven is there another quite like this."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.lungshan.org.tw/lungshan/eBooks/028.pdf#page=7",
+        "https://www.pdways.com/qian/guanyin/6/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "49d6abda852748252aa38c45bee3c0bba29210a2638cc226130bd5a1a7c496e8"
+    },
+    {
+      "number": 7,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Toiling on the road, danger follows danger;",
+        "Dragging through mud and water, crossing mountains again.",
+        "Still one thinks of seeking a place elsewhere;",
+        "Beyond a thousand mountains and rivers, return remains out of reach."
+      ],
+      "allusion_en": "The journal juxtaposes Du Qiuniang after losing favor with Lian Po hoping to serve Zhao again. They are separate stories used to explore the difficulty of leaving, staying and seeking another opening.",
+      "core_meaning_en": "The journey does not bring immediate relief but rather accumulates burdens. It serves as a reminder to assess one's resources and concerns before making hasty decisions about relocation or change.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Toiling on the road, danger follows danger;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Dragging through mud and water, crossing mountains again.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Still one thinks of seeking a place elsewhere;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Beyond a thousand mountains and rivers, return remains out of reach."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.lungshan.org.tw/lungshan/eBooks/029.pdf#page=9",
+        "https://www.pdways.com/qian/guanyin/7/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "053991160d86064d502b1acb1dd3735805b1309a8a8c1eee23f0987fd099b522"
+    },
+    {
+      "number": 8,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Pine and cypress, long cultivated, endure the bitter cold;",
+        "Rain, snow, wind and frost do not break them.",
+        "In days to come, their strength will find important use—",
+        "Timber fit to bear the weight of great beams."
+      ],
+      "allusion_en": "The journal presents Pei Du returning a belt and Fan Zhongyan studying in hardship as separate accounts. Together they support reflection on integrity, learning and care for others; they do not prove that hardship guarantees achievement.",
+      "core_meaning_en": "The resilience of pine and cypress symbolizes the cultivation of strength and character through hardship, not guaranteeing success but affirming the value of perseverance and integrity in learning and growth.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Pine and cypress, long cultivated, endure the bitter cold;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Rain, snow, wind and frost do not break them.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: In days to come, their strength will find important use—",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Timber fit to bear the weight of great beams."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.lungshan.org.tw/lungshan/eBooks/030.pdf#page=9",
+        "https://www.pdways.com/qian/guanyin/8/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "85fbfe8ce65dbe3633f190224999feaaf726ff295d549528057269daf157dac8"
+    },
+    {
+      "number": 9,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "You ask me about the matter in your heart;",
+        "This is what I would explain to you.",
+        "The inner mind is bright and clear as a mirror,",
+        "Like the full moon standing in an open sky."
+      ],
+      "allusion_en": "The verse references Zhao Pu's application of Confucian principles in governance, emphasizing the importance of practical learning. It also alludes to Zhuge Liang's military strategies, highlighting the value of knowledge in action.",
+      "core_meaning_en": "Clarity and integrity are essential for sound judgment and communication. Understanding one's thoughts and aligning actions with them fosters reliable decision-making, especially when faced with uncertainties.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: You ask me about the matter in your heart;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: This is what I would explain to you.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: The inner mind is bright and clear as a mirror,",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Like the full moon standing in an open sky."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.lungshan.org.tw/lungshan/eBooks/031.pdf#page=5",
+        "https://www.pdways.com/qian/guanyin/9/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "84b0c542ffd2e9cc436e56c1b841bcb0407f64e47f464cedfecd21ab7902a29e"
+    },
+    {
+      "number": 10,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Priceless treasure is already stored within the chest;",
+        "Yet one keeps searching in distant places.",
+        "Like carrying a lit lamp while looking for fire,",
+        "Better to settle the mind and cease the needless toil."
+      ],
+      "allusion_en": "The supplied journal summary discusses Pang Juan's defeat at Maling and King Zhaoxiang of Qin seeking the jade of Zhao as separate stories. The lamp-and-fire image invites attention to resources already at hand; no additional character or plot detail is established here.",
+      "core_meaning_en": "Recognize the resources and limitations you already possess before seeking externally. This reflection encourages a pause in frantic pursuits to build on a solid foundation of what is already known and available.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Priceless treasure is already stored within the chest;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Yet one keeps searching in distant places.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Like carrying a lit lamp while looking for fire,",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Better to settle the mind and cease the needless toil."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.lungshan.org.tw/lungshan/eBooks/032.pdf#page=5",
+        "https://www.pdways.com/qian/guanyin/10/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "2b114b6bee8a5e078cf4fa3f387442e1ebc549c68f6063e504da4ceec9248122"
+    },
+    {
+      "number": 11,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Seeking a good outcome brings exceptional joy;",
+        "For now, marriage ties bring a spell of bustle.",
+        "The verse looks toward a favorable outcome at the end,",
+        "With a supporter offering guidance and introduction."
+      ],
+      "allusion_en": "The transmitted title is associated with Liu Bei's marriage in Eastern Wu, a story elaborated in fiction and opera. Its twists and assistance offer a narrative background, not a forecast of an individual relationship.",
+      "core_meaning_en": "This poem intertwines chaos and hope, reminding one to recognize supportive forces that foster collaboration amidst challenges. In matters of relationships, clear communication and shared responsibilities are more beneficial than relying solely on optimistic predictions.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Seeking a good outcome brings exceptional joy;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: For now, marriage ties bring a spell of bustle.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: The verse looks toward a favorable outcome at the end,",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: With a supporter offering guidance and introduction."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/11/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "844638c6fce98963579aaa7a28f7107d79db750f1f20e14b2e8f69a72adb0788"
+    },
+    {
+      "number": 12,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "At the utmost of adversity, a favorable turn approaches;",
+        "Rouse yourself and emerge from shadow and dust.",
+        "When the named Mao and Yin signs bring welcome news,",
+        "Resolve is set toward affairs coming into harmony."
+      ],
+      "allusion_en": "The verse alludes to the story of Shen Bao Xu seeking aid from the Qin state, emphasizing the importance of earnest requests and persistent efforts in times of difficulty. This narrative serves as a backdrop for understanding the poem's meaning, but does not guarantee that waiting or pleading will change others' decisions.",
+      "core_meaning_en": "The contrast between adversity and fortune highlights that hardship is not the only state; the focus is on the encouragement to uplift oneself and set intentions. One can identify supportive figures and next steps, rather than interpreting the signs as fixed timelines. The poem's optimistic tone encourages without imposing deadlines on reality.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: At the utmost of adversity, a favorable turn approaches;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Rouse yourself and emerge from shadow and dust.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: When the named Mao and Yin signs bring welcome news,",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Resolve is set toward affairs coming into harmony."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/12/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "7f5d55aa712ba2a84a931106c119264a5acb2741ed447a8ffd45a26f0b7c211a"
+    },
+    {
+      "number": 13,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Born into a household of wealth and rank,",
+        "With splendor and abundance all around.",
+        "A gold-fish insignia pouch marks official distinction;",
+        "A name known far and wide is praised."
+      ],
+      "allusion_en": "The title invokes Lord Xinling aiding Zhao and declining a reward. The verse's gold-fish insignia pouch is a separate literary symbol of official distinction, not evidence that this later ceremonial object belonged to the Warring States figure.",
+      "core_meaning_en": "Wealth and honor create a picture of recognition, yet the verse prompts reflection on how to navigate success. It serves as a reminder of the balance between opportunity and responsibility, urging one to consider the support of others behind their accolades.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Born into a household of wealth and rank,",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: With splendor and abundance all around.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: A gold-fish insignia pouch marks official distinction;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: A name known far and wide is praised."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/13/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "c23888976145458f723c46eb0b824450f80273b2080fd6c8c131b6f220ab6b94"
+    },
+    {
+      "number": 15,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Hurtful words leave resentment hard to swallow;",
+        "Then sudden danger comes to the door.",
+        "Eggs broken, the nest empty, there is nowhere to settle;",
+        "Keep a steady mind and give thought to what is safe."
+      ],
+      "allusion_en": "This verse alludes to the story of Shang Yang ignoring Zhao Liang's advice, highlighting the tension between power, conflict, and counsel. It emphasizes the importance of recognizing warnings and considering consequences rather than assuming one's fate mirrors that of ancient figures.",
+      "core_meaning_en": "The poem warns against letting emotions dictate actions in the face of conflict and loss of stability. It suggests identifying true needs and maintaining boundaries before choosing safer moments for communication.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Hurtful words leave resentment hard to swallow;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Then sudden danger comes to the door.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Eggs broken, the nest empty, there is nowhere to settle;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Keep a steady mind and give thought to what is safe."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/15/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "3f2589e3ea6ba38bd72a54ab563ad96f4578d3b815e05b2f1db72e2e8a2abbec"
+    },
+    {
+      "number": 16,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Furrowed brows begin, for a time, to ease;",
+        "Close at hand, clouds part and the sun appears.",
+        "Like a piece of jade concealed in mud,",
+        "A skilled craftsperson lifts it clear of the dust."
+      ],
+      "allusion_en": "The temple’s quarterly explains this title through Emperor Shenzong’s later recall of Hai Rui to office, distinct from Hai Rui’s release after Emperor Shizong’s death. Jade lifted from mud expresses the recognition of overlooked integrity and ability, without promising a particular appointment.",
+      "core_meaning_en": "The dispersal of clouds and the emergence of the gem symbolize the revelation of hidden worth. This suggests that current struggles do not negate one's abilities; the right approach and understanding can clarify one's situation, emphasizing the importance of tangible evidence of one's strengths rather than mere optimism.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Furrowed brows begin, for a time, to ease;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Close at hand, clouds part and the sun appears.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Like a piece of jade concealed in mud,",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: A skilled craftsperson lifts it clear of the dust."
+      ],
+      "provisional": true,
+      "uncertainty_note_zh": "已視覺核對官方季刊38期印刷02–03（PDF4–5頁）。神宗重新起用海瑞與先前獲釋是不同事件。原圖列上上，App保留中上；污／汙字形差異亦明列，不靜默改原文或等第。",
+      "uncertainty_note_en": "Provisional: The recall to office is resolved by the temple article. The facsimile gives 上上 whereas the retained catalog gives 中上; the 污/汙 glyph variant is recorded. The catalog grade and original verse have not been silently changed.",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/16/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip",
+        "https://www.lungshan.org.tw/lungshan/eBooks/038.pdf#page=4",
+        "https://www.lungshan.org.tw/lungshan/eBooks/038.pdf#page=5",
+        "https://zh.wikisource.org/zh/明史/卷226"
+      ],
+      "source_check": {
+        "date": "2026-11-29",
+        "status": "partial",
+        "scope": "Targeted text/allusion verification, not human translation approval",
+        "finding_zh": "已視覺核對官方季刊38期印刷02–03（PDF4–5頁）。神宗重新起用海瑞與先前獲釋是不同事件。原圖列上上，App保留中上；污／汙字形差異亦明列，不靜默改原文或等第。",
+        "finding_en": "The recall to office is resolved by the temple article. The facsimile gives 上上 whereas the retained catalog gives 中上; the 污/汙 glyph variant is recorded. The catalog grade and original verse have not been silently changed.",
+        "urls": [
+          "https://www.lungshan.org.tw/lungshan/eBooks/038.pdf#page=4",
+          "https://www.lungshan.org.tw/lungshan/eBooks/038.pdf#page=5",
+          "https://zh.wikisource.org/zh/明史/卷226"
+        ]
+      },
+      "expected_anchor_hash": "a1ce3de462e15874b4350cc0151ad66a437a9e4ea045a97d2c67ccf42388bf20"
+    },
+    {
+      "number": 17,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Do not heed idle talk or disputes,",
+        "Morning and evening, chant Amitabha's name,",
+        "If false words are taken as truth,",
+        "How can a painted cake satisfy hunger?"
+      ],
+      "allusion_en": "The verse alludes to the story of Li Si and Han Fei, highlighting the dangers of slander. It emphasizes the importance of discerning truth from falsehood in interpersonal relationships, urging reliance on concrete actions and evidence.",
+      "core_meaning_en": "The painted bread contrasts claims with something that can actually nourish. Chanting Amitabha's name belongs to the poem's devotional setting; a present-day reflection can combine calm attention with checking evidence, without prescribing a religious practice to every visitor.",
+      "line_rationales_en": [
+        "This line advises against being influenced by gossip and controversies, promoting discernment.",
+        "Chanting Amitabha's name symbolizes finding peace and stability amidst distractions.",
+        "This line warns against mistaking falsehoods for reality, highlighting the risks of misjudgment.",
+        "The metaphor of a painted cake illustrates the futility of relying on illusions to fulfill real needs."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/17/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "b346ede95922a61255cb4f03d638ad62bda2b5438804780fe418f7980d6694c8"
+    },
+    {
+      "number": 18,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "The golden crow sets in the west; the moon-rabbit rises in the east;",
+        "Day and night have followed one another through the ages.",
+        "Buddhist monks and Daoist practitioners are wished good fortune,",
+        "As artisans, merchants, farmers and scholars each find joy."
+      ],
+      "allusion_en": "The title invokes a divination-related tradition associated with Guiguzi, rather than an identified historical teaching session. The golden crow represents the sun and the rabbit the moon; their cycle supports a general cultural blessing, not a calculation of personal fortune.",
+      "core_meaning_en": "The cycle of day and night reminds one to heed the rhythm of change, avoiding the mistake of seeing any moment as the entirety. The traditional auspicious language suggests that all professions can flourish, encouraging a thoughtful approach to daily order and collaboration: doing the right thing at the right time, balancing work and rest. The poem's general blessings do not guarantee specific outcomes.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: The golden crow sets in the west; the moon-rabbit rises in the east;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Day and night have followed one another through the ages.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Buddhist monks and Daoist practitioners are wished good fortune,",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: As artisans, merchants, farmers and scholars each find joy."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/18/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "19f98b11f3cc27147afe3b79c944c39e84bc608904975c3bf097c8bf45082c42"
+    },
+    {
+      "number": 19,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Launching a boat among the rushing rapids,",
+        "What can be done while fierce winds raise the waves?",
+        "Wait until the waves are quiet and the wind has ceased;",
+        "Then the boat can make a steadier passage home."
+      ],
+      "allusion_en": "The poem alludes to Yang Xiong's service during Wang Mang's new dynasty, highlighting the challenges of navigating political turbulence. It uses the metaphor of wind and waves to illustrate the importance of timing in decision-making, without equating historical figures with contemporary choices.",
+      "core_meaning_en": "The swift current symbolizes external conditions beyond control. The traditional interpretation emphasizes waiting for the right moment, suggesting the need to assess risks and maintain flexibility rather than acting impulsively to prove courage. The poem does not guarantee safety for any journey or decision.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Launching a boat among the rushing rapids,",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: What can be done while fierce winds raise the waves?",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Wait until the waves are quiet and the wind has ceased;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Then the boat can make a steadier passage home."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/19/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "4216bce6dcf44ee98b1e3baceb16de6625fe9c6161436792bb5866da0070d4fe"
+    },
+    {
+      "number": 20,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "After long spring rain, the first clear sky brings joy;",
+        "The moon-rabbit and golden crow grow bright once more.",
+        "Old affairs reach completion, new ones find their course;",
+        "A leap, in the verse's image, into Penglai and Yingzhou."
+      ],
+      "allusion_en": "The verse alludes to the story of Su Wu returning to the Han dynasty, reflecting a return to stability after prolonged hardship. The imagery of the sun and Penglai expands hope, yet the endurance of historical figures does not guarantee personal rewards.",
+      "core_meaning_en": "The transition from persistent rain to clear skies symbolizes gradual clarity rather than an instant resolution of difficulties. It encourages reflection on which past experiences can be concluded and which can inform future steps, emphasizing that while hope is retained, new goals require practical actions; Penglai represents an ideal rather than a guaranteed endpoint of success.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: After long spring rain, the first clear sky brings joy;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: The moon-rabbit and golden crow grow bright once more.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Old affairs reach completion, new ones find their course;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: A leap, in the verse's image, into Penglai and Yingzhou."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/20/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "e34324481546fbbd3b3b02ea7c67482856c2f7fba6166894761a07696d231b26"
+    },
+    {
+      "number": 22,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Fields in every direction lie parched and dry;",
+        "After long drought, rain suddenly falls for three days.",
+        "Flowers, fruit and tender shoots are all refreshed;",
+        "Only then is one rain known to be worth a thousand in gold."
+      ],
+      "allusion_en": "The poem recounts Wang Xiaoxian praying for rain, linking the life-giving rain to the care for the people. It emphasizes the importance of responding to difficulties with support, though the connection between prayer and natural events remains a cultural narrative rather than a proven cause-and-effect.",
+      "core_meaning_en": "The timely help in times of need is often more valuable than superficial abundance. Recognizing the most lacking resources—be it time, knowledge, rest, or collaboration—can lead to finding the true support needed to fill the gaps, reminding us to wisely utilize assistance rather than waiting for problems to resolve themselves.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Fields in every direction lie parched and dry;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: After long drought, rain suddenly falls for three days.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Flowers, fruit and tender shoots are all refreshed;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Only then is one rain known to be worth a thousand in gold."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/22/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "73f5e8cf8ba7de397a14a7db930aeec77eb7865f9a53a8a60679afa7aa04ca50"
+    },
+    {
+      "number": 23,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Seeking the cassia of distinction in the moon palace,",
+        "Why fear that heaven's gates will not open?",
+        "News of the hoped-for undertaking is favorable;",
+        "A knowledgeable supporter comes by the mountain ridge."
+      ],
+      "allusion_en": "This verse alludes to the legendary tale of Sun Ce borrowing troops with a jade seal, emphasizing the importance of leveraging resources to advance one's situation. It distinguishes between fictional embellishments and verifiable historical facts, cautioning against interpreting this as advice for asset exchange or loans.",
+      "core_meaning_en": "The imagery of reaching for the moon symbolizes worthy aspirations, while the arrival of a wise person reminds us that achievements often require collaboration. One should reflect on personal goals and seek appropriate connections and feedback, as optimism serves as encouragement for action, though it does not guarantee success in exams, careers, or applications.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Seeking the cassia of distinction in the moon palace,",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Why fear that heaven's gates will not open?",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: News of the hoped-for undertaking is favorable;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: A knowledgeable supporter comes by the mountain ridge."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/23/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "25532be224a2614e2bb9cd4aa3955554d6df6488a5db254634a3c36d4ce26406"
+    },
+    {
+      "number": 25,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Through how many layers of peril and worry have you passed?",
+        "The verse now imagines a road beyond such misfortune.",
+        "A calmer heart finds ways to meet what comes,",
+        "With a capable helper offering support along the way."
+      ],
+      "allusion_en": "The tale of Wu Zixu crossing the Zhao Pass illustrates the assistance received by those in distress. This story serves as a reminder of the importance of support in overcoming challenges, distinct from historical verification and personal experience.",
+      "core_meaning_en": "This verse transitions from deep worries to a sense of relief, reminding us that in times of tension, we may overlook available solutions. It emphasizes the value of past struggles, retained abilities, and trustworthy support, while acknowledging that future risks cannot be entirely dismissed; both calmness and caution can coexist.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Through how many layers of peril and worry have you passed?",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: The verse now imagines a road beyond such misfortune.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: A calmer heart finds ways to meet what comes,",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: With a capable helper offering support along the way."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/25/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "ac0506d9bff1e863e57b88588e09ae5dcb75340b06e18c2648847a6cca791541"
+    },
+    {
+      "number": 26,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Messages from above and below lack substance.",
+        "A letter from afar brings new expectations.",
+        "The letter promises me success and advancement.",
+        "Yet in the end, the promise remains unfulfilled."
+      ],
+      "allusion_en": "The supplied account links Huan Wen and Yin Hao through a blank reply and a lost opportunity for appointment. The blank-message episode and the poem's unfulfilled written promise are related images of expectation without delivery, not proof that every promise is false.",
+      "core_meaning_en": "The contrast between promised success and eventual disappointment serves as a reminder to discern between what is merely communicated and what is realized. It encourages verifying sources and maintaining alternative plans for uncertain outcomes, without dismissing all promises as untrustworthy.",
+      "line_rationales_en": [
+        "The first line suggests that the information received lacks real value or truth.",
+        "The second line introduces a letter from a distance, symbolizing hope and new possibilities.",
+        "The third line conveys the promise of success and career advancement contained within the letter.",
+        "The final line reveals the disappointment of waiting for a fulfillment that never arrives."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/26/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "acadc76d8c21e38a59bdcb178bce170542891ee1e3bb6f86eb723f8f3dd6cc96"
+    },
+    {
+      "number": 27,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Each plan and undertaking calls for its own judgment;",
+        "Doubting before and after, one hesitates to act.",
+        "When the moment comes, the verse speaks of helpful support,",
+        "And silver walls and iron ramparts offer a settled place."
+      ],
+      "allusion_en": "The story of Li Bi, the 'White-Clad Chancellor,' illustrates that capability and support do not solely depend on formal status. It emphasizes that practical pathways may not be dictated by the poem's narrative.",
+      "core_meaning_en": "This verse contrasts uncertainty with the idea of a solid foundation, suggesting that one should discern between real risks and imagined fears. It encourages gathering necessary information and support, reminding that helpful influences may not be miraculous but rather practical feedback, while the imagery of a secure home signifies the importance of preparation.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Each plan and undertaking calls for its own judgment;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Doubting before and after, one hesitates to act.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: When the moment comes, the verse speaks of helpful support,",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: And silver walls and iron ramparts offer a settled place."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/27/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip",
+        "https://authority.dila.edu.tw/person/search.php?aid=A009805",
+        "https://www.tup.tsinghua.edu.cn/upload/books/yz/082111-01.pdf"
+      ],
+      "expected_anchor_hash": "f22c5ca8169d6bf7b05c65395d02f84f78bc6ac220de914ed2afb2d6338a2777"
+    },
+    {
+      "number": 28,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "The moon rises fair and bright in the eastern sky;",
+        "In a moment, clouds cover half its face.",
+        "Do not say that its fullness has simply been lost;",
+        "The verse looks toward the obscured circle becoming whole again."
+      ],
+      "allusion_en": "The title invokes Lord Mengchang's escape through a gate with help from a retainer's unusual skill. This story and the clouded moon both depict obstruction and a possible turn; the legendary stratagem is not practical instruction in deceiving others.",
+      "core_meaning_en": "The obscured moon symbolizes uncertainty; one should not rush to conclusions based on partial information. In times of doubt, it is wise to pause and observe what truly changes, preparing for communication and gathering evidence, as the metaphor of the moon's return signifies hope, not guaranteed reconciliation.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: The moon rises fair and bright in the eastern sky;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: In a moment, clouds cover half its face.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Do not say that its fullness has simply been lost;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: The verse looks toward the obscured circle becoming whole again."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/28/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "b17b220c1ff963c133d517b9aeabe52eef5e58d422959c46cf26e322c7304e0a"
+    },
+    {
+      "number": 30,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "The verse counsels against pressing an outside request;",
+        "Like a flying crane exposed to a hidden arrow.",
+        "Gathering firewood, one finds a snake concealed in grass;",
+        "The image warns of harm that is not yet seen."
+      ],
+      "allusion_en": "The title recalls King Huai of Chu going to Qin and becoming confined there. It supplies a cautionary background about invitations and actual conditions, without proving that anyone in a visitor's life is setting a trap.",
+      "core_meaning_en": "The imagery of hidden dangers warns against acting hastily without sufficient information. It advises careful consideration and maintaining the option to decline or withdraw, especially when feeling pressured.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: The verse counsels against pressing an outside request;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Like a flying crane exposed to a hidden arrow.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Gathering firewood, one finds a snake concealed in grass;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: The image warns of harm that is not yet seen."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/30/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "1b7e351d520b6a5fdb7c2f988b6c055281244a3823f0d155c0a61a2fdb3fd762"
+    },
+    {
+      "number": 31,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "In quietude, find a place to sit,",
+        "When hungry, eat; when weary, rest.",
+        "Let go of haste, take your time,",
+        "In calmness, avoid misfortune's grip."
+      ],
+      "allusion_en": "The title invokes the Chan, or Chinese Buddhist, tradition of Bodhidharma facing a wall. This religious narrative resonates with quiet attention and ordinary needs; it does not prescribe prolonged withdrawal or guarantee that rest removes every difficulty.",
+      "core_meaning_en": "This verse emphasizes the importance of attending to basic needs like eating and resting, suggesting that in times of stress, prioritizing self-care can lead to clarity. It warns that while calmness is beneficial, it does not guarantee the absence of difficulties; rather, it creates space for recovery and thoughtful action.",
+      "line_rationales_en": [
+        "Finding a quiet place symbolizes the need for peace amidst chaos.",
+        "Eating when hungry and resting when tired highlights the importance of basic self-care.",
+        "Letting go of urgency suggests a more measured approach to life's demands.",
+        "The final line reinforces that maintaining calm can help one avoid troubles."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/31/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "b4a8fe9b26eaaf5336ee6b32655406d3b447ca115210c16e8b0586e21b79c0fe"
+    },
+    {
+      "number": 32,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "The distant road ahead remains uncertain;",
+        "Who knows that jade lies hidden in the stone?",
+        "One day a skilled craftsperson cuts it open,",
+        "And only then is the fine green jade revealed."
+      ],
+      "allusion_en": "This verse alludes to the story of Chang He recommending Ma Zhou, emphasizing the importance of showcasing one's talents to gain recognition. However, it does not guarantee that such recommendations will lead to success.",
+      "core_meaning_en": "The hidden gem symbolizes potential that requires effort to uncover. While the future may seem unclear, it does not diminish the intrinsic value of current endeavors; one must actively identify and refine their abilities to make them visible.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: The distant road ahead remains uncertain;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Who knows that jade lies hidden in the stone?",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: One day a skilled craftsperson cuts it open,",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: And only then is the fine green jade revealed."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/32/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "80cef0a4ff453284dd4d0cf375e5ee249c2938afdfba9bdd4f5f5ea028beb081"
+    },
+    {
+      "number": 33,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Fine jade is hidden deep within the stone;",
+        "Once shown where it lies, why search elsewhere?",
+        "Wait for a discerning helper to examine it,",
+        "Like timely rain washing trouble from the heart."
+      ],
+      "allusion_en": "The poem alludes to the story of Bao Shuya recommending Guan Zhong, highlighting the importance of recognizing others' strengths and mutual support. The 'wise person' in the poem symbolizes a knowledgeable helper rather than a fate-controlling figure.",
+      "core_meaning_en": "This verse emphasizes introspection and the value of guidance, suggesting that clarity comes not from seeking new options but from understanding existing resources with the help of others. Reliable support can illuminate one's path without relinquishing personal judgment.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Fine jade is hidden deep within the stone;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Once shown where it lies, why search elsewhere?",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Wait for a discerning helper to examine it,",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Like timely rain washing trouble from the heart."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/33/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "4937cb134ebd4e49693e8fc14650e99ec0eb7c0fff6b8affed0d63b94a25a082"
+    },
+    {
+      "number": 34,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "In all actions, uphold respect and virtue,",
+        "Speak with honesty, and listen with care,",
+        "With clarity in heart, discern the truth,",
+        "As bright as the sun, shining in the sky."
+      ],
+      "allusion_en": "The transmitted title invokes Wang Tong, known as Wenzhongzi, and his proposal for orderly government. It provides a cultural background for respectful conduct and attentive communication, rather than a fully verified account of his life.",
+      "core_meaning_en": "This verse integrates respect, sincerity, attentive listening, and clear judgment. It serves as a reminder that traditional auspicious phrases cannot replace the need for concrete communication and coordination.",
+      "line_rationales_en": [
+        "This line emphasizes the importance of maintaining respect and virtue in all interactions.",
+        "It highlights the value of honesty in speech and the necessity of truly listening to others.",
+        "This line suggests that inner clarity is essential for understanding the context of situations.",
+        "The metaphor of the sun symbolizes a state of transparency and openness."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/34/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "f765d7002c8c5a6fc99de09137b372e2d8ef183081d535375463b89641f1689c"
+    },
+    {
+      "number": 35,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Set dress and bearing in order, reshaping the old ways;",
+        "What seemed without achievement may still have served a purpose.",
+        "Clear the thorns and obstacles from the path;",
+        "Three people deliberate and find a common course."
+      ],
+      "allusion_en": "The temple’s quarterly connects the title with the literary reunion of Liu Bei, Guan Yu and Zhang Fei at Gucheng. It reads the verse as reorganization, reconsideration of old habits and shared deliberation, without guaranteeing that a visitor’s relationships will follow the same course.",
+      "core_meaning_en": "The focus of the poem is on reorganization and collaboration. Past disruptions do not negate previous efforts; clarifying obstacles and restoring trust are essential before confirming shared goals. Traditional interpretations view this as an auspicious sign of change, but cooperation requires clear roles and ongoing communication.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Set dress and bearing in order, reshaping the old ways;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: What seemed without achievement may still have served a purpose.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Clear the thorns and obstacles from the path;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Three people deliberate and find a common course."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/35/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip",
+        "https://www.lungshan.org.tw/lungshan/eBooks/057.pdf#page=5",
+        "https://zh.wikisource.org/wiki/三國演義/第028回"
+      ],
+      "source_check": {
+        "date": "2026-11-29",
+        "status": "resolved",
+        "scope": "Targeted text/allusion verification, not human translation approval",
+        "finding_zh": "已視覺核對官方季刊57期印刷06–07（PDF5頁）圖版：首句為衣冠重整舊宿風，與App四句相符，非就宿風；上上等第相符。文章以重整舊習、面對新時代及共同協商釋義，不能翻成必須回到舊方式。",
+        "finding_en": "The temple facsimile in issue 57 confirms 舊宿風 and all four catalog lines. The article reads reorganization as reconsidering old habits rather than requiring a return to them. This resolves the previously flagged variant for this edition, not every version of the idiom.",
+        "urls": [
+          "https://www.lungshan.org.tw/lungshan/eBooks/057.pdf#page=5",
+          "https://zh.wikisource.org/wiki/三國演義/第028回"
+        ]
+      },
+      "expected_anchor_hash": "01cdc529b4494b9066e368024f3d4caa7b0a41558eb2cfa3a098c177843ff68e"
+    },
+    {
+      "number": 36,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "The verse offers reassurance over present illness and disputes;",
+        "Look to resources that are actually within reach.",
+        "Like a tethered monkey now released from its chains,",
+        "Returning to its mountain cave, free to come and go."
+      ],
+      "allusion_en": "The poem alludes to Liu Bei's entry into the key pass of Jiameng, symbolizing the transition into new circumstances. The imagery of the monkey breaking free reflects the theme of liberation and newfound opportunities.",
+      "core_meaning_en": "The released monkey expresses burdens loosening and room to act again. This can prompt a search for practical support and a steadier arrangement of life; the opening reassurance is a traditional poetic blessing, not evidence that an illness will resolve or a legal dispute will be won.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: The verse offers reassurance over present illness and disputes;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Look to resources that are actually within reach.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Like a tethered monkey now released from its chains,",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Returning to its mountain cave, free to come and go."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/36/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "e8eb7e67795688f2e13988adc836a754724eefd0c51f4c96c0e0100001b06d79"
+    },
+    {
+      "number": 37,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "If you ask when peace and ease will come,",
+        "A candle exposed to wind is poorly placed.",
+        "Better to carry it into a sheltered inner hall,",
+        "Where its light can rest without being shaken."
+      ],
+      "allusion_en": "The temple’s quarterly retains the title Guan Gongming Seeking Refuge in Liaodong, but explains it through Guan Ning’s retreat and refusal of official appointments. The title’s name and the article’s identification must remain distinct; the candle-in-the-wind image offers reflection on shelter and steadiness.",
+      "core_meaning_en": "The poem advises that the issue may not lie in the candle's flame but rather in its placement. It leans towards protecting existing strengths and minimizing disturbances, reflecting on the need for support and boundaries to stabilize situations; remaining still does not mean resisting change forever.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: If you ask when peace and ease will come,",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: A candle exposed to wind is poorly placed.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Better to carry it into a sheltered inner hall,",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Where its light can rest without being shaken."
+      ],
+      "provisional": true,
+      "uncertainty_note_zh": "已視覺核對官方季刊59期印刷06–07（PDF5頁）圖版，末句為庶免光搖靜處期，與App相符；文章行文另引近處期。圖版保留管公明，正文卻以管寧解題；不把管寧字幼安改成公明。",
+      "uncertainty_note_en": "Provisional: The issue 59 facsimile confirms 靜處期, matching this catalog; the article’s running text instead prints 近處期. The slip names Guan Gongming, while the article identifies Guan Ning. Their names are not merged and the discrepancy remains explicit.",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/37/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip",
+        "https://www.lungshan.org.tw/lungshan/eBooks/059.pdf#page=5",
+        "https://zh.wikisource.org/wiki/三國志/卷11"
+      ],
+      "source_check": {
+        "date": "2026-11-29",
+        "status": "partial",
+        "scope": "Targeted text/allusion verification, not human translation approval",
+        "finding_zh": "已視覺核對官方季刊59期印刷06–07（PDF5頁）圖版，末句為庶免光搖靜處期，與App相符；文章行文另引近處期。圖版保留管公明，正文卻以管寧解題；不把管寧字幼安改成公明。",
+        "finding_en": "The issue 59 facsimile confirms 靜處期, matching this catalog; the article’s running text instead prints 近處期. The slip names Guan Gongming, while the article identifies Guan Ning. Their names are not merged and the discrepancy remains explicit.",
+        "urls": [
+          "https://www.lungshan.org.tw/lungshan/eBooks/059.pdf#page=5",
+          "https://zh.wikisource.org/wiki/三國志/卷11"
+        ]
+      },
+      "expected_anchor_hash": "cb7cd45f75529e82933756ff6c99ea0b15fc37c7080f1b619b9d7390d6e74a60"
+    },
+    {
+      "number": 38,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "The bright moon emerges, clear in the sky,",
+        "In an instant, clouds obscure the view,",
+        "Calm your heart, wait for the mist to clear,",
+        "Once the situation is clear, adjust as needed."
+      ],
+      "allusion_en": "This poem alludes to Han Xin's departure from Chu to join Han, highlighting the alignment of talent with circumstance. It emphasizes the importance of waiting for clarity before making decisions, rather than rushing to change direction immediately.",
+      "core_meaning_en": "A clouded moon suggests that temporary obscurity need not erase underlying value. Gather information and let immediate reactions settle before considering whether a change suits the circumstances; the verse allows reflection on adjustment, rather than setting an absolute rule about when action is permitted.",
+      "line_rationales_en": [
+        "The first line depicts the moon's brightness, symbolizing clarity and potential.",
+        "The second line introduces clouds, representing confusion and uncertainty.",
+        "The third line advises patience and calmness while waiting for clarity.",
+        "The final line suggests making adjustments only after understanding the situation."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/38/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "8d2723948cb273537e872c272ee40b9e3418aa4f1e4fbcdf7810875c1a9165d5"
+    },
+    {
+      "number": 40,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "The red sun sets in the west; the moon rises in the east;",
+        "Yin grows as yang declines, showing two changing phases.",
+        "If a woman consults this lot, in its historical wording,",
+        "It offers wishes for blessings, livelihood and contentment."
+      ],
+      "allusion_en": "This lot references the story of Ma Yuan's daughter becoming Empress during the Han Dynasty, linking ancient femininity with the symbolism of 'Yin'. It reflects cultural classifications of the past without determining personal fate based on gender.",
+      "core_meaning_en": "The interplay of day and night symbolizes the changing phases of life, where different strengths emerge at different times. While ancient interpretations associated Yin with women, this should not dictate inherent advantages; rather, it invites reflection on adaptability and often overlooked abilities.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: The red sun sets in the west; the moon rises in the east;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Yin grows as yang declines, showing two changing phases.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: If a woman consults this lot, in its historical wording,",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: It offers wishes for blessings, livelihood and contentment."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/40/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "d8657582f51036f98f08434262881a915a48bd8c43bf1a9b8f92bb9b9c0d4f63"
+    },
+    {
+      "number": 41,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Countless good things you must discern,",
+        "Like trusting a thief as your own son,",
+        "Don't be lured by fleeting delight,",
+        "Consider the pain that may yet come."
+      ],
+      "allusion_en": "The title concerns Dong Zhuo storing wealth at Meiwu; the supplied commentary separately connects the lot with his adoptive relationship with Lü Bu. These are distinct narrative strands used to reflect on short-term attraction and misplaced trust, not grounds for accusing a real person of being a thief.",
+      "core_meaning_en": "The allure of immediate benefits does not always align with long-term reliability. This poem advises careful evaluation of promises and actions before extending trust, highlighting the risk of overlooking inconsistencies for short-term gains.",
+      "line_rationales_en": [
+        "This line warns to be cautious and discerning about seemingly good opportunities.",
+        "It uses the metaphor of misplacing trust in unreliable individuals, akin to treating a thief as family.",
+        "This line cautions against being seduced by immediate pleasures or advantages.",
+        "It emphasizes the importance of considering potential future consequences of current decisions."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/41/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip",
+        "https://dict.revised.moe.edu.tw/dictView.jsp?ID=28847&la=0&powerMode=0"
+      ],
+      "expected_anchor_hash": "eef8ec0e7e2a580bb288edf935b9e5429d4a6278768c1577149110fd1c5ebab3"
+    },
+    {
+      "number": 42,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Grace like rain extends without bounds;",
+        "Prayers and care show no partisan preference.",
+        "All sentient beings may share in their benefit;",
+        "Well-being is shared, with none left out of the picture."
+      ],
+      "allusion_en": "The title invokes Sima Guang taking office and repealing the New Policies. The supplied reading focuses on broadly shared care; it does not require accepting one political verdict on the historical reforms or their reversal.",
+      "core_meaning_en": "The poem addresses the fairness of sharing benefits. When decisions cater only to a few, overlooked needs may arise; clear communication and resource allocation foster cooperation. The traditional imagery of sweet dew symbolizes universal nourishment rather than guaranteed personal gain.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Grace like rain extends without bounds;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Prayers and care show no partisan preference.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: All sentient beings may share in their benefit;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Well-being is shared, with none left out of the picture."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/42/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "33e65c7d0dcf5bc500b609bee7d8443479ddbfe3a2d4070f9ad4dd280bedf115"
+    },
+    {
+      "number": 43,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "The heavens and earth in harmony bring forth new life,",
+        "Each form and hue brings joy to the spirit,",
+        "A myriad of wonders vibrantly alive,",
+        "In mutual accord, all things align with desire."
+      ],
+      "allusion_en": "The title recalls Liu Bang's rise from a minor post at Sishui to emperor of the Han dynasty. This offers a cultural image of changed circumstances alongside the poem's harmony of heaven and earth, not a forecast of promotion.",
+      "core_meaning_en": "New beginnings arise not just from individual efforts but also from the synergy of environment, people, and resources. The poem highlights the importance of respecting differences and maintaining relationships that allow everyone to thrive, suggesting a need for awareness of current conditions and cooperation.",
+      "line_rationales_en": [
+        "The first line metaphorically describes the balance of nature, suggesting that harmony leads to renewal.",
+        "The second line emphasizes the beauty in diversity, indicating that every individual has unique qualities that can uplift the spirit.",
+        "The third line illustrates the vibrancy of life, where various elements contribute to a dynamic existence.",
+        "The fourth line conveys that when there is cooperation, outcomes are more likely to meet expectations."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/43/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "eab61a558d1ad8cd095a164e3034fcfcf8702b3ee293fd1d31b143eafc557f51"
+    },
+    {
+      "number": 45,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Gentle strength often conquers the harsh and the tough,",
+        "A home nourished by kindness brings great auspiciousness,",
+        "If someone reads this verse for guidance,",
+        "It's like finding sweet water when parched."
+      ],
+      "allusion_en": "The transmitted title invokes Zhang Liang receiving a book from an elder in the bridge-side encounter recorded in the Shiji tradition. The character 圯 denotes a bridge; the title's variant 圮 is not evidence for an invented crumbling path. The story is used here for patience and learning, not as a requirement to accept unreasonable treatment.",
+      "core_meaning_en": "The poem contrasts gentleness with harshness, focusing on how one can receive nourishment through kindness and patience. It suggests that the value of good deeds lies in daily interactions rather than guaranteed rewards.",
+      "line_rationales_en": [
+        "Gentle strength is depicted as more effective than brute force in overcoming obstacles.",
+        "A home filled with kindness is portrayed as a source of great fortune and prosperity.",
+        "The verse serves as a guide for those seeking insight into their situation.",
+        "Finding sweet water symbolizes receiving support in times of need."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/45/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip",
+        "https://dict.revised.moe.edu.tw/dictView.jsp?ID=10546&la=0&powerMode=0",
+        "https://zh.wikisource.org/wiki/史記/卷055"
+      ],
+      "expected_anchor_hash": "8fd2d3f3de9cdae73db4849e9c93e4d62d74cbabb541289c6db49e2e896cd141"
+    },
+    {
+      "number": 46,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Hold patiently to the livelihood you know;",
+        "Steady body and mind; do not heed misleading words.",
+        "Wait for someone to offer a little practical help,",
+        "And the withered trees of the garden bloom anew."
+      ],
+      "allusion_en": "The temple’s quarterly identifies the figure as Zhao Pu, later honored as the Prince of Han, and tells of his earlier life as a village teacher. That transmitted episode provides a context for patience and maintaining one’s foundations, distinct from independently verified details of his biography.",
+      "core_meaning_en": "The imagery of withered trees blooming again suggests that opportunities arise from established foundations rather than starting anew. It encourages reflection on which abilities or relationships are worth maintaining, recognizing reliable guidance, and identifying needed assistance, emphasizing that waiting is not passive but involves sustaining one's basics for suitable support to take root.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Hold patiently to the livelihood you know;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Steady body and mind; do not heed misleading words.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Wait for someone to offer a little practical help,",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: And the withered trees of the garden bloom anew."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/46/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip",
+        "https://www.lungshan.org.tw/lungshan/eBooks/068.pdf#page=5",
+        "https://zh.wikisource.org/wiki/宋史/卷256"
+      ],
+      "source_check": {
+        "date": "2026-11-29",
+        "status": "resolved",
+        "scope": "Targeted text/allusion verification, not human translation approval",
+        "finding_zh": "已視覺核對官方季刊68期印刷06–07（PDF5頁），四句、題名及上平等第與App相符。文章指主人公為趙普；村教師出身只歸屬廟刊傳述，不冒充獨立史證。",
+        "finding_en": "Issue 68’s facsimile matches the four catalog lines, title and grade. Its article identifies Zhao Pu. The village-teacher episode is attributed to the temple article, not claimed as independently established biography.",
+        "urls": [
+          "https://www.lungshan.org.tw/lungshan/eBooks/068.pdf#page=5",
+          "https://zh.wikisource.org/wiki/宋史/卷256"
+        ]
+      },
+      "expected_anchor_hash": "46658033d14096866b61fb3ceb85ccc220add79fe9e7e6a2c05b6b4efaa6d11c"
+    },
+    {
+      "number": 48,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "In autumn light, the kun bird changes into the great peng;",
+        "It soars at ease, rising freely in flight.",
+        "Straight through the clouds, far into the sky,",
+        "To heights no other bird can reach."
+      ],
+      "allusion_en": "The title invokes Ban Chao's service in the Western Regions and later distinction. The verse uses a transformation into the great peng bird, but its written 鵾鳥 differs from the fish 鯤 in the familiar Zhuangzi account; this is a textual distinction, not proof of an original new interpretation.",
+      "core_meaning_en": "The imagery of the Peng bird amplifies the vision and transformation of abilities, suitable for contemplating long-term aspirations. While lofty goals are inspiring, they require adequate preparation, resources, and actionable steps; mere departure from the starting point does not guarantee success.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: In autumn light, the kun bird changes into the great peng;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: It soars at ease, rising freely in flight.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Straight through the clouds, far into the sky,",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: To heights no other bird can reach."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/48/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "cb27a9f03f0e941d7ae766b1448e03e5093b490e6e152767e31997c18176cb42"
+    },
+    {
+      "number": 49,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Plans may prove as changeable as melting ice;",
+        "Why exhaust yourself in clinging and grasping?",
+        "Sit quietly and let the mind grow still,",
+        "Waiting for conditions to change, with doubt laid aside."
+      ],
+      "allusion_en": "This verse references the story of Prince Dan of Yan and his treatment of Jing Ke, highlighting the gap between aspirations and reality. It emphasizes the importance of understanding conditions rather than emulating the violent actions depicted in the narrative.",
+      "core_meaning_en": "The melting ice symbolizes unstable conditions, reminding us that excessive investment does not solidify fragile plans. Instead of stubbornly pursuing desires, it's wise to reassess and allow for adjustments, finding value in quiet observation rather than dismissing all efforts as futile.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Plans may prove as changeable as melting ice;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Why exhaust yourself in clinging and grasping?",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Sit quietly and let the mind grow still,",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Waiting for conditions to change, with doubt laid aside."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/49/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "98c534bddb86f12b86fedc883dff99ff2a30d48a03821294685260a7a63af25e"
+    },
+    {
+      "number": 50,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Sailing over broad lakes and seas,",
+        "Sails raised high, the helm held firm.",
+        "A favorable wind carries the voyage onward;",
+        "A ship laden with treasures brings contentment."
+      ],
+      "allusion_en": "The title recalls Zheng He's maritime expeditions. Favorable winds are the poem's supporting condition, while steering, preparation and collective work matter to using such conditions; preparation does not literally create the wind.",
+      "core_meaning_en": "The poem emphasizes the importance of external support and personal control in achieving success. It suggests recognizing available assistance while ensuring clarity in direction and collaboration, with the bounty symbolizing not just profit but also experiences and relationships.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Sailing over broad lakes and seas,",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Sails raised high, the helm held firm.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: A favorable wind carries the voyage onward;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: A ship laden with treasures brings contentment."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/50/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "f4d8b46c0e64229b845315f81e930197ee829c501db4f47be472a4b1b589e8a3"
+    },
+    {
+      "number": 51,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Summer has just begun, and the days grow long;",
+        "Everyone feels troubled by the exceptional heat.",
+        "Heaven, personified, seems to understand their need,",
+        "And sends a gentle seasonal breeze to cool them."
+      ],
+      "allusion_en": "This poem alludes to Zhuge Liang's retreat in Longzhong, symbolizing patience and preparation. The imagery of heat and cooling winds reflects the need for support during challenging times, rather than focusing solely on future outcomes.",
+      "core_meaning_en": "In the midst of heat, a breeze signifies relief from pressure. This poem reminds us to notice small supports available, allowing ourselves to breathe without waiting for all issues to resolve, while also reflecting on how discomfort may be magnified by fatigue and what environments restore clarity and calm.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Summer has just begun, and the days grow long;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Everyone feels troubled by the exceptional heat.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Heaven, personified, seems to understand their need,",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: And sends a gentle seasonal breeze to cool them."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/51/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "1d263dac95074b86cc7e8fe43250b477ab70f58ef1be501fba7f65f1addd6fdf"
+    },
+    {
+      "number": 52,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Reaching for the moon's reflection in water is a laborious task.",
+        "Even with all your effort, you cannot grasp the moon's image.",
+        "Do not heed unverified rumors and idle talk.",
+        "Chasing after illusions, no matter how hard you try, will yield nothing."
+      ],
+      "allusion_en": "The title draws on the folk tale of Li Bai trying to catch the moon's reflection while drunk. It is a vivid cultural narrative, not evidence establishing his historical cause of death or forecasting a similar event for a visitor.",
+      "core_meaning_en": "The moon's reflection can be seen but not grasped, reminding one to discern between appearances and verifiable facts. Pursuing others' descriptions of ideal outcomes should be approached with caution, ensuring clarity on the basis and conditions before acting.",
+      "line_rationales_en": [
+        "This line metaphorically illustrates the futility of trying to capture something unattainable, like the moon's reflection in water.",
+        "It emphasizes that no amount of effort can change the nature of illusions, reinforcing the theme of unattainability.",
+        "This line warns against believing in hearsay, suggesting that one should seek truth rather than be swayed by unverified claims.",
+        "It conveys that pursuing illusions, regardless of effort, leads to disappointment, highlighting the importance of focusing on what is real."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/52/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "c7def57fe0736ab07ba8b2f7150bf086b86be7c125cb229c185cbc92060759c4"
+    },
+    {
+      "number": 53,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Disappointment turns to a time of satisfaction;",
+        "The dragon's call and tiger's roar are both in accord.",
+        "A road through the high clouds leads toward the heights;",
+        "The verse holds out distinction as something to await."
+      ],
+      "allusion_en": "The poem references Wang Meng, known as Jinglue, discussing the state of affairs with Huan Wen. The imagery of dragon and tiger symbolizes the harmony of different forces, not a guarantee of personal success.",
+      "core_meaning_en": "This poem transitions from disappointment to renewed possibilities, emphasizing the synergy of strength and opportunity. It encourages self-reflection on one's abilities and the clarity of expression, while progress relies on concrete conditions and sustained effort.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Disappointment turns to a time of satisfaction;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: The dragon's call and tiger's roar are both in accord.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: A road through the high clouds leads toward the heights;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: The verse holds out distinction as something to await."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/53/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "aea8a70fa633442f02b5881753f242514a75f6799f67031c56553ed1720187fe"
+    },
+    {
+      "number": 54,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Treasure gained in a dream is gone upon waking;",
+        "The Wushan vision, too, is spoken of as a dream.",
+        "Though marriage, illness and disputes are anxiously questioned,",
+        "Seek another suitable way forward."
+      ],
+      "allusion_en": "The title invokes the Yellow Millet Dream tradition, while the verse also refers to Wushan dream imagery. These are distinct narratives; the exact roles and the title's transmitted wording should be checked before attributing both dreams to one figure.",
+      "core_meaning_en": "The poem warns against confusing dreams with reality, urging one to separate expectations from what is tangible. Instead of seeking affirmations, focus on identifying real information and viable options, especially regarding traditional concerns like health and disputes.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Treasure gained in a dream is gone upon waking;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: The Wushan vision, too, is spoken of as a dream.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Though marriage, illness and disputes are anxiously questioned,",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Seek another suitable way forward."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/54/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "7b347d054ac36409d521c089f216ff0b75ee002e1601081365bd0cdce20551dc"
+    },
+    {
+      "number": 55,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "A worthy line is pictured continuing through the generations;",
+        "Clothing and livelihood are abundant in heaven's blessing.",
+        "The Golden Horse and Jade Hall evoke honored courtly life,",
+        "Yet hunger calls for food, and weariness for sleep."
+      ],
+      "allusion_en": "The poem references the marriage of Guo Ai and Princess Shengping from the Tang dynasty, highlighting the continuation of blessings through family. Today, it emphasizes the importance of care and legacy, rather than viewing noble marriages as the sole ideal of life.",
+      "core_meaning_en": "The poem connects a good life to stable foundations, reflecting on how we inherit care and how we can pass on kindness, knowledge, or resources. Stability encompasses not just external status but also the fulfillment of daily needs; lineage should not define character or future prospects.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: A worthy line is pictured continuing through the generations;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Clothing and livelihood are abundant in heaven's blessing.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: The Golden Horse and Jade Hall evoke honored courtly life,",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Yet hunger calls for food, and weariness for sleep."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/55/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "2c6cf8dbd07833529a45a4c9c4b4b51d7b703e62fc85c6f016bcd5f1f768927e"
+    },
+    {
+      "number": 56,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "In a narrow ravine, water sounds among the rough rocks;",
+        "Straining to pole the boat through may cause damage.",
+        "Find the route that leads out toward the broader river;",
+        "With wind quiet and tide level, passage is more favorable."
+      ],
+      "allusion_en": "The poem references the traditional narrative of Fan Li, known as Shao Bo, who navigated the five lakes, symbolizing the completion of a task before making new arrangements. The contrast between the narrow stream and the wide river suggests the importance of recognizing environmental differences rather than mechanically interpreting the need to relocate or change jobs.",
+      "core_meaning_en": "Sometimes the issue lies not in the effort exerted but in the constraints of the environment. This poem encourages recognizing limitations, seeking more suitable conditions or methods, and valuing the transition process, emphasizing that not all changes will be effective; clarity on feasible options is crucial.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: In a narrow ravine, water sounds among the rough rocks;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Straining to pole the boat through may cause damage.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Find the route that leads out toward the broader river;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: With wind quiet and tide level, passage is more favorable."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/56/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "be2118e7f8e4d803100281e1ebe194a9094dabbd863cb6c0946812f01ec4cec7"
+    },
+    {
+      "number": 57,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Let talk of right and wrong pass like wind past the ear;",
+        "Fine clothing and livelihood shine under the sun.",
+        "Keep in mind the affairs of other years;",
+        "Your intention and mine are understood together."
+      ],
+      "allusion_en": "The poem draws on the story of Ning Qi feeding cattle and being heard by Duke Huan of Qi, illustrating that even those of humble status can be understood through expression. It emphasizes the importance of communication and mutual understanding rather than assuming the presence of benefactors.",
+      "core_meaning_en": "The poem contrasts external gossip with inner sincerity, reminding us not to let all opinions dictate our path. What truly matters may be whether our abilities are recognized and if there is mutual understanding, distinguishing helpful feedback from baseless criticism while maintaining clear expression and patient listening.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Let talk of right and wrong pass like wind past the ear;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Fine clothing and livelihood shine under the sun.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Keep in mind the affairs of other years;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Your intention and mine are understood together."
+      ],
+      "provisional": true,
+      "uncertainty_note_zh": "他年事在此指昔年或來日仍待詩脈核定；other years為保守暫譯，不推算年份。",
+      "uncertainty_note_en": "Provisional: the time reference of 他年事 is unresolved. Other years preserves that limit without assigning a past lesson or a future deadline.",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/57/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "bfb5b84a183f16a688a30f90a3a3dc5c1ccc457771813cf72e2c4f024ab13e3c"
+    },
+    {
+      "number": 58,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Keep in mind sincere and helpful advice,",
+        "Do not hastily seek new skills elsewhere,",
+        "Focus on your familiar life and expertise,",
+        "Evaluate if extra pursuits truly suit you."
+      ],
+      "allusion_en": "The transmitted title has the readings 羅隱歸咎越王 and 羅隱歸吳越王. The biographical introduction in Quan Tang Shi, volume 655, records Luo Yin joining Qian Liu, supporting the latter story context without establishing this temple’s title or a lesson about blaming others.",
+      "core_meaning_en": "This poem emphasizes the value of revisiting foundational skills and knowledge. When faced with seemingly better options, one should discern what truly needs change and recognize the potential for growth in their existing experiences.",
+      "line_rationales_en": [
+        "This line encourages the retention of genuine and beneficial advice, highlighting the importance of wisdom.",
+        "It warns against the temptation to chase after new skills simply because they appear appealing.",
+        "This line stresses the importance of nurturing one's established life and expertise before seeking change.",
+        "It advises careful consideration of whether new pursuits align with one's true capabilities."
+      ],
+      "provisional": true,
+      "uncertainty_note_zh": "全唐詩卷655小傳可核羅隱歸投錢鏐，不支持責怪他人的新增教訓。本廟題名歸咎／歸吳越王與末句除卻有餘仍待原件及古義覆核。",
+      "uncertainty_note_en": "Provisional: Quan Tang Shi supports Luo Yin joining Qian Liu, not an invented lesson about blaming others. The temple title’s 歸咎/歸吳 variant and the precise sense of line 4 remain unresolved; that line is a provisional paraphrase of the existing Chinese commentary.",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/58/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip",
+        "https://www.ptt.cc/bbs/Oracles/M.1277737392.A.0EB.html",
+        "https://www.tcsb.com.tw/9789757901303",
+        "https://zh.wikisource.org/zh/全唐詩/卷655"
+      ],
+      "source_check": {
+        "date": "2026-11-29",
+        "status": "partial",
+        "scope": "Targeted text/allusion verification, not human translation approval",
+        "finding_zh": "全唐詩卷655小傳可核羅隱歸投錢鏐，不支持責怪他人的新增教訓。本廟題名歸咎／歸吳越王與末句除卻有餘仍待原件及古義覆核。",
+        "finding_en": "Quan Tang Shi supports Luo Yin joining Qian Liu, not an invented lesson about blaming others. The temple title’s 歸咎/歸吳 variant and the precise sense of line 4 remain unresolved; that line is a provisional paraphrase of the existing Chinese commentary.",
+        "urls": [
+          "https://zh.wikisource.org/zh/全唐詩/卷655"
+        ]
+      },
+      "expected_anchor_hash": "e754ba0bea56827593817f156fd4e99f6e1f1226d08a2bcf667da590ae31deb7"
+    },
+    {
+      "number": 59,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "One climbs a high tower to find refuge;",
+        "Yet thorny growth surrounds it on every side.",
+        "Who could know what the shaping powers had arranged?",
+        "One who was content becomes disappointed."
+      ],
+      "allusion_en": "This poem reflects the experience of Li Deyu, who faced a fall from grace in Tang Dynasty politics, illustrating the unpredictable nature of fortune. It serves as a reminder that one's circumstances can change unexpectedly, and not all misfortunes stem from personal failings.",
+      "core_meaning_en": "Reaching for higher ground does not guarantee safety; success does not equate to control over fate. This poem encourages reflection on reliance on status or escape, suggesting that problems may persist even in elevated positions. Recognizing limitations and support is crucial in navigating change, rather than solely blaming oneself for setbacks.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: One climbs a high tower to find refuge;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Yet thorny growth surrounds it on every side.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Who could know what the shaping powers had arranged?",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: One who was content becomes disappointed."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/59/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "5162a501ed08daf602e48cf53d8740972d8842e155b86b27608084fc9ea5e795"
+    },
+    {
+      "number": 60,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Carrying firewood to put out a fire only raises more flame and smoke;",
+        "In the verse, the blaze reaches across vast worlds.",
+        "If the question concerns plans, departures and returns,",
+        "Better to gather things up than keep feeding the fire."
+      ],
+      "allusion_en": "The title invokes Liu Bei's linked camps in the Three Kingdoms account of his unsuccessful campaign against Wu. Carrying fuel to fight a fire is a separate image of a remedy worsening a problem; the Buddhist vast-world language is poetic scale, not a forecast of a physical disaster.",
+      "core_meaning_en": "This poem cautions against hastily applying solutions that may worsen existing problems. It emphasizes the importance of identifying true causes and avoiding ineffective actions before seeking clearer assistance.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Carrying firewood to put out a fire only raises more flame and smoke;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: In the verse, the blaze reaches across vast worlds.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: If the question concerns plans, departures and returns,",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Better to gather things up than keep feeding the fire."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/60/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "d272f85505633b6f9835106b6bd8f8d6015f68f52e29efdcffae2e6b55cffca1"
+    },
+    {
+      "number": 62,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Morning and evening, the verse rests on the Buddha's support;",
+        "It speaks of meeting danger and coming through it.",
+        "If a supportive person offers guidance,",
+        "Blessings and livelihood are pictured following along."
+      ],
+      "allusion_en": "The poem references the traditional story of Lü Mengzheng, who faced hardship in a broken kiln but later found support. This narrative emphasizes maintaining life and receiving help in adversity rather than guaranteeing success through suffering.",
+      "core_meaning_en": "This poem intertwines faith and human assistance, reflecting on how to avoid isolation in difficulties. It encourages contemplation of trust, communication of needs, and the accessibility of genuine support, while cautioning that faith alone does not guarantee safety and accepting help does not diminish dignity.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Morning and evening, the verse rests on the Buddha's support;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: It speaks of meeting danger and coming through it.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: If a supportive person offers guidance,",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Blessings and livelihood are pictured following along."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/62/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "3239637832a2f9bb9dc085f6017a464cfa95196dab525f8d3b14bf5ccf7e9ae1"
+    },
+    {
+      "number": 63,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Once a sailor lost a needle at sea,",
+        "Now still searching the waves for it,",
+        "Even if the needle is found again,",
+        "The effort and time spent are not small."
+      ],
+      "allusion_en": "The title invokes a filial son surnamed Huang undertaking a long search for his family. Distinct stories about Huang Juejing and Huang Xiangjian survive; the person intended in this temple’s title remains unidentified, so their lives must not be merged.",
+      "core_meaning_en": "Searching for a needle in the sea amplifies the gap between goals and the costs of pursuit. The poem reminds us not to overlook the time, clues, and burdens involved in our search, encouraging a reevaluation of what we truly seek—be it an object, a relationship, or a feeling—and to consider alternative ways to address this need.",
+      "line_rationales_en": [
+        "The first line introduces the metaphor of losing a needle at sea, symbolizing lost goals or connections.",
+        "The second line emphasizes the ongoing effort to search, reflecting persistence despite challenges.",
+        "The third line suggests that even if the lost item is recovered, it may not justify the effort expended.",
+        "The final line highlights the significant investment of time and energy in the search, cautioning against futile pursuits."
+      ],
+      "provisional": true,
+      "uncertainty_note_zh": "曲海總目提要及戲曲研究指出不同黃孝子尋親故事；中大館藏可核黃向堅尋親圖，但不能藉此指定本廟人物。針尚無足夠證據譯成指南針，保留needle。",
+      "uncertainty_note_en": "Provisional: Distinct Huang family-search traditions survive. A museum’s Huang Xiangjian painting cannot identify the person intended by this temple title. Needle is retained because the verse’s intended object has not been shown to be a compass.",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/63/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip",
+        "https://www.ch.ntnu.edu.tw/SIS/downloadfile.php?issue_id=11&paper_id=614",
+        "https://www.artmuseum.cuhk.edu.hk/en/collections/results/detail/12663"
+      ],
+      "source_check": {
+        "date": "2026-11-29",
+        "status": "partial",
+        "scope": "Targeted text/allusion verification, not human translation approval",
+        "finding_zh": "曲海總目提要及戲曲研究指出不同黃孝子尋親故事；中大館藏可核黃向堅尋親圖，但不能藉此指定本廟人物。針尚無足夠證據譯成指南針，保留needle。",
+        "finding_en": "Distinct Huang family-search traditions survive. A museum’s Huang Xiangjian painting cannot identify the person intended by this temple title. Needle is retained because the verse’s intended object has not been shown to be a compass.",
+        "urls": [
+          "https://www.ch.ntnu.edu.tw/SIS/downloadfile.php?issue_id=11&paper_id=614",
+          "https://www.artmuseum.cuhk.edu.hk/en/collections/results/detail/12663"
+        ]
+      },
+      "expected_anchor_hash": "23575666d27861d33d0695673eb35ab686cffa3742654a469106be32faa2df2f"
+    },
+    {
+      "number": 64,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Like a gold-scaled fish released into clear green ripples,",
+        "Unseen nets surround it on every side.",
+        "It searches for a way to turn and escape, but finds none;",
+        "At the underworld's gate, the figure grieves alone."
+      ],
+      "allusion_en": "This verse alludes to the historical narrative of Shi Chong from the Western Jin, highlighting the intertwining of wealth, power, and political peril. It serves as a reminder to recognize unseen limitations and seek support rather than assume harm is imminent.",
+      "core_meaning_en": "The imagery of the fish net warns of unseen constraints and conditions. When feeling trapped, it's essential to break down the problem and seek reliable information and support, rather than concluding that one is being harmed. The final line's vivid depiction should not be interpreted as a prediction of death or misfortune.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Like a gold-scaled fish released into clear green ripples,",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Unseen nets surround it on every side.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: It searches for a way to turn and escape, but finds none;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: At the underworld's gate, the figure grieves alone."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/64/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "dced67ce9acbb8f6a51f64735a848ee2322349e3fe480859893b0ea8ffe14139"
+    },
+    {
+      "number": 65,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Present delight is not yet secure delight;",
+        "Neither danger nor safety is clearly settled.",
+        "Why cut flesh only to create a wound?",
+        "Better to hold to a steadier course for safety."
+      ],
+      "allusion_en": "The title alludes to the story of King Goujian of Yue, who endured hardship at Kuaiji Mountain, symbolizing patience after setbacks. Today, it reflects the importance of maintaining stability and making careful choices rather than equating suffering with success.",
+      "core_meaning_en": "The poem warns against mistaking temporary benefits for overall improvement and cautions against remedies that may cause greater harm. It suggests clarifying true needs and comparing old and new methods before deciding on change, emphasizing that rash actions can lead to adverse outcomes.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Present delight is not yet secure delight;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Neither danger nor safety is clearly settled.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Why cut flesh only to create a wound?",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Better to hold to a steadier course for safety."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/65/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "a516d84840c59d9ca0b25f9228483495b66b2794463578bd13af8f0b4f1b18fc"
+    },
+    {
+      "number": 66,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "On a perilous road, rider and horse travel far;",
+        "A sheep cut off from its flock faces a tiger.",
+        "A boat crosses dangerous shallows as wind raises waves;",
+        "Late-spring blossoms fade and frost descends."
+      ],
+      "allusion_en": "The title recalls Xiang Yu losing his way at Yinling in the Chu-Han narrative. The isolated sheep, dangerous water and late frost are separate poetic comparisons, not a record of everything he experienced or a list of events awaiting the visitor.",
+      "core_meaning_en": "These four images reflect unfavorable conditions, lack of support, and mounting burdens. Rather than viewing this as a forewarning of disaster, it encourages assessing current challenges and seeking assistance, emphasizing caution and clarity in navigating difficulties.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: On a perilous road, rider and horse travel far;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: A sheep cut off from its flock faces a tiger.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: A boat crosses dangerous shallows as wind raises waves;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Late-spring blossoms fade and frost descends."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/66/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "9e2e553b442b932d495153231909211b2f89eae654e6b4deb0012880812d519b"
+    },
+    {
+      "number": 67,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "A golden balance offers an even measure;",
+        "Without adding, subtracting or favoring either weight.",
+        "It speaks of a life conducted uprightly;",
+        "Even without learning in letters, right conduct may be understood."
+      ],
+      "allusion_en": "This verse alludes to the story of Guan Zhong assisting the State of Qi, emphasizing the importance of fairness in governance and interpersonal relations. It suggests that understanding behavior and judgment is as crucial as literary skill, advocating for a balance between knowledge and character.",
+      "core_meaning_en": "Fairness relies on consistent standards rather than status or eloquence. It encourages self-reflection on whether personal biases affect judgment while recognizing that integrity requires situational awareness; knowledge and character can complement each other without conflict.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: A golden balance offers an even measure;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Without adding, subtracting or favoring either weight.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: It speaks of a life conducted uprightly;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Even without learning in letters, right conduct may be understood."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/67/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "d6d6ba68ea3c1c7626658d385e6efdb3cff829fbc9b80fc8a6cc80725d2d35cd"
+    },
+    {
+      "number": 68,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "A tranquil home, where dreams weave auspicious visions,",
+        "Goodness flourishes, bringing prosperity to the door,",
+        "Disputes resolved, love blossoms, and silkworms thrive,",
+        "In illness, the right remedy brings peace and health."
+      ],
+      "allusion_en": "The title references Li Jifu, whose family's success reflects the virtues of goodness and fortune. The mention of 'three generations' should not be taken as a definitive lineage without historical verification.",
+      "core_meaning_en": "This verse illustrates a harmonious life intertwined with kindness and appropriate support, emphasizing that favorable circumstances rely on daily goodwill and timely assistance. Traditional auspicious phrases encourage nurturing relationships and recognizing resources, but cannot guarantee outcomes in disputes, marriages, or health matters.",
+      "line_rationales_en": [
+        "The first line evokes a peaceful home where even dreams are filled with good fortune.",
+        "The second line connects the prosperity of the household with the accumulation of good deeds.",
+        "The third line depicts favorable outcomes in legal matters and relationships, likening them to the thriving of silkworms.",
+        "The final line suggests that encountering the right remedy leads to recovery and tranquility in times of illness."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/68/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "8e0dc95bf772e17b5ca5dd994c3ce58b838dffdbf4a1831a895f8c08e3b8eae8"
+    },
+    {
+      "number": 69,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "A plum branch stands on the ridge in winter;",
+        "Leaves fall, yet the bare branches are not broken.",
+        "It finds a sign that warm spring is approaching,",
+        "And again takes its place foremost among the blossoms."
+      ],
+      "allusion_en": "The title invokes Cheng Ying sheltering the orphan of the Zhao family, in the tradition known as The Orphan of Zhao. Its historical and dramatic versions should be distinguished; the image supports endurance and care, not imitation of tragic sacrifice.",
+      "core_meaning_en": "The plum blossom thrives not by denying winter but by preserving its vitality in adversity. This reflects on what strengths are worth maintaining during prolonged struggles and how to recognize favorable changes, emphasizing that waiting involves self-care without guaranteeing success.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: A plum branch stands on the ridge in winter;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Leaves fall, yet the bare branches are not broken.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: It finds a sign that warm spring is approaching,",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: And again takes its place foremost among the blossoms."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/69/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "8d0f4a60885c98324c0c7633cf782b9076d6c2fc87ce111d0ba57712870a6988"
+    },
+    {
+      "number": 70,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Busy each day, just like a bee;",
+        "Flying to and fro, from west to east.",
+        "Late spring leaves faded flowers nowhere to seek;",
+        "This body no longer clings to the old flowering clump."
+      ],
+      "allusion_en": "The transmitted title names a Zhuge intermediary in an unsuccessful marriage proposal involving Guan Yu. The Romance of the Three Kingdoms, chapter 73, identifies Zhuge Jin rather than Zhuge Liang; this literary comparison does not by itself authenticate every detail of the temple's title or the historical event.",
+      "core_meaning_en": "The poem separates busyness from results: no matter how much one travels back and forth, one may miss the blooming season. It is essential to assess whether goals still exist and if methods are suitable, rather than merely questioning one's effort. The final line suggests flexibility in old ways, but change depends on actual conditions.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Busy each day, just like a bee;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Flying to and fro, from west to east.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Late spring leaves faded flowers nowhere to seek;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: This body no longer clings to the old flowering clump."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/70/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip",
+        "https://zh.wikisource.org/wiki/三國演義/第073回"
+      ],
+      "expected_anchor_hash": "8c23e1264c4ae9423b5777cb1b2d71e8525eb8efdbff595c228674f8e94cd82c"
+    },
+    {
+      "number": 71,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Who could know that favor would bring an encounter with a powerful aggressor?",
+        "In the tale, a woman is bound to two men.",
+        "One bow is used to send out two arrows;",
+        "Riding a dragon and mounting a horse, the figure reaches a settled home."
+      ],
+      "allusion_en": "The title references the intricate schemes from the Three Kingdoms, illustrating a woman's entanglement with two powerful figures. This narrative technique serves storytelling rather than endorsing any form of marriage or deceit.",
+      "core_meaning_en": "This verse reflects the tension between conflicting forces and transformations, cautioning against overlooking the complexities behind 'Supreme Luck.' It encourages clarity and respect for autonomy in navigating expectations.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Who could know that favor would bring an encounter with a powerful aggressor?",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: In the tale, a woman is bound to two men.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: One bow is used to send out two arrows;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Riding a dragon and mounting a horse, the figure reaches a settled home."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/71/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "4d35feb3fcbe41a38800221fb1f56f2b3dbaab57a33c04d78c259042490f8f9e"
+    },
+    {
+      "number": 72,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "To handle bees is to seek their honey;",
+        "Yet there is reason to fear the sting in their tails.",
+        "An unusual path may seem to open before the eyes,",
+        "While a thicket of thorns lies hidden within."
+      ],
+      "allusion_en": "The transmitted title, Liu Zhiyuan and the Millhouse, invokes a popular-story tradition. The Chinese forms 劉智遠 and 劉知遠 share the romanization Liu Zhiyuan. The precise episode and the verb in the title still need checking; the millhouse should not be described as a house being polished.",
+      "core_meaning_en": "Honey and bee stings are two sides of the same coin: the allure of benefits often comes with unseen costs. This verse advises understanding the conditions, responsibilities, and limitations before committing, emphasizing that not all opportunities are dangerous, but one should not focus solely on the sweet aspects.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: To handle bees is to seek their honey;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Yet there is reason to fear the sting in their tails.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: An unusual path may seem to open before the eyes,",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: While a thicket of thorns lies hidden within."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/72/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip",
+        "https://www.ptt.cc/bbs/Oracles/M.1215361028.A.9F1.html",
+        "https://nagomeru.com/longshantemple-mikuji08/"
+      ],
+      "expected_anchor_hash": "eea9d0dacf3939adae4a0816a6c7a58ce438879c489d2ea817e5503d6329b7b8"
+    },
+    {
+      "number": 73,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Spring thunder wakes a creature from its winter rest;",
+        "It leaves the dusty world and the old enclosing walls.",
+        "Suddenly it meets the gathering wind and clouds,",
+        "And in that moment of change becomes a dragon."
+      ],
+      "allusion_en": "The title references the story of Xiao He pursuing Han Xin under the moonlight, illustrating the recognition and support of talent. The dramatic imagery of 'under the moon' should be read separately from historical accounts, avoiding a literal interpretation of every scene.",
+      "core_meaning_en": "From dormancy to transformation, the focus is on existing abilities meeting new environments and recognition. This verse encourages preparation and seeking the right stage, while also reflecting on how to showcase one's talents; opportunities require specific conditions, and 'becoming a dragon' is a metaphor, not a guaranteed promise of advancement or success.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Spring thunder wakes a creature from its winter rest;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: It leaves the dusty world and the old enclosing walls.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Suddenly it meets the gathering wind and clouds,",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: And in that moment of change becomes a dragon."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/73/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "88d40b8886f92f3747eada0e1d9966096e8bd0f3187b44a7559f5cc707bc28da"
+    },
+    {
+      "number": 74,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "A wild crane, weary of flight, enters a cage;",
+        "Hoping to rise to the sky, it falls into confinement.",
+        "North, south, east and west are all obstructed;",
+        "Worn down, the figure is left with unending regret."
+      ],
+      "allusion_en": "The title references Han Fei's confinement and demise in Qin, illustrating the clash between talent, ambition, and the constraints of power. It serves as a cautionary tale, reminding readers that their circumstances may not mirror the fate of the characters in the story.",
+      "core_meaning_en": "The image of the crane in a cage reflects the disparity between aspirations and reality. This verse encourages reflection on whether commitments are limiting one's freedom and emphasizes understanding constraints and available support rather than forcing oneself to break free.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: A wild crane, weary of flight, enters a cage;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Hoping to rise to the sky, it falls into confinement.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: North, south, east and west are all obstructed;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Worn down, the figure is left with unending regret."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/74/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "ba000ea1fde55fbbd1f8465ad76bc6a6c53470d30fdd6221b5e240d90b9249f3"
+    },
+    {
+      "number": 75,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "It is like carrying a tiger across the mountainside;",
+        "Trembling with fear, the heart turns cold.",
+        "Fortunately, a skilled helper is met ahead;",
+        "Only with that help does the figure come safely through."
+      ],
+      "allusion_en": "The title references the story of Wu Zixu, who received help from a fisherman during his escape, highlighting the importance of assistance in times of crisis. This connection serves as a narrative link rather than a specific prediction for the reader's journey or encounters.",
+      "core_meaning_en": "Carrying a tiger over the mountain vividly illustrates the pressure of facing daunting challenges alone. The turning point lies in recognizing one's limitations and identifying those who can help; it does not guarantee assistance will come but reminds us not to view seeking help as a failure while remaining aware of real risks.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: It is like carrying a tiger across the mountainside;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Trembling with fear, the heart turns cold.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Fortunately, a skilled helper is met ahead;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Only with that help does the figure come safely through."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/75/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "8aa3ac4b5c78d6ff646ebe20f1d2a5948dd5a8452d687554db3a6249e577be48"
+    },
+    {
+      "number": 76,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Fish and dragons mingle, sharing a common purpose;",
+        "They wait patiently in the cold pool, not yet across.",
+        "Then, almost unnoticed, horns rise above the head;",
+        "One leap through the Dragon Gate reaches the heavenly palace."
+      ],
+      "allusion_en": "The title references Sun Shuao's journey from obscurity to recognition, highlighting the theme of undiscovered talent. The imagery of fish leaping over the dragon gate serves as a traditional symbol of transformation, distinct from historical narratives.",
+      "core_meaning_en": "This verse separates the concepts of 'unseen potential' and 'lack of ability.' Waiting in the cold pond signifies the accumulation of strength and understanding thresholds, while leaping through the Yu Gate symbolizes the emergence of results, emphasizing that passive waiting alone does not guarantee recognition.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Fish and dragons mingle, sharing a common purpose;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: They wait patiently in the cold pool, not yet across.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Then, almost unnoticed, horns rise above the head;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: One leap through the Dragon Gate reaches the heavenly palace."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/76/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "9236b8ca45ff28fa50dcd08679231d7e5bab5a666f2b253ee0dae27a8826c298"
+    },
+    {
+      "number": 77,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Within a dream, talk of a dream brings imagined wealth;",
+        "Do not become absorbed in outward reputation.",
+        "With waters and mountains far away, certainty is hard to find;",
+        "A helpful person points the way, and a smile returns."
+      ],
+      "allusion_en": "The title invokes Fan Ju serving as Qin's chancellor. The supplied account connects his experience with recognizing a person's abilities and finding an opening; its role is cultural context, not proof that a patron or financial gain will appear.",
+      "core_meaning_en": "This verse warns against confusing dreams and rumors with reality, urging discernment in what is truly attainable. It emphasizes the value of experienced guidance over empty promises when faced with uncertainty.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Within a dream, talk of a dream brings imagined wealth;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Do not become absorbed in outward reputation.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: With waters and mountains far away, certainty is hard to find;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: A helpful person points the way, and a smile returns."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/77/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "25763d399e32cd914633358e15530cdd3375091344d61d387ba6832ce0da3b63"
+    },
+    {
+      "number": 79,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "A vow is made, and bonds with others are formed.",
+        "Safety returns, yet the promise remains unfulfilled.",
+        "Once the gain is secured, its means may be forgotten.",
+        "How could the first pledge then be treated lightly?"
+      ],
+      "allusion_en": "The title invokes the Wei Ke legend in the Zuozhuan tradition: kindness shown to a woman is repaid when her father’s spirit tangles grass to help Wei Ke in battle. This is a tale of remembering kindness, not evidence that good deeds guarantee supernatural rewards.",
+      "core_meaning_en": "This verse reflects on the importance of honoring commitments made during times of need, rather than expecting rewards in return for good fortune. It encourages sincere gratitude and a mindful approach to promises, acknowledging past support while being cautious about future vows.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: A vow is made, and bonds with others are formed.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Safety returns, yet the promise remains unfulfilled.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Once the gain is secured, its means may be forgotten.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: How could the first pledge then be treated lightly?"
+      ],
+      "provisional": true,
+      "uncertainty_note_zh": "教育部可核得兔忘蹄中的蹄指捕兔網，也可核魏顆結草典故；但本廟原件免／兔尚未核定，不改中文、不在詩譯確加兔子。",
+      "uncertainty_note_en": "Provisional: The dictionary explains 蹄 as a rabbit snare in 得兔而忘蹄 and documents the Wei Ke legend. The temple verse’s 免/兔 variant is unresolved; line 3 is a general paraphrase without inserting a definite rabbit.",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/79/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip",
+        "https://dict.revised.moe.edu.tw/dictView.jsp?ID=41989&la=0&powerMode=0",
+        "https://dict.revised.moe.edu.tw/dictView.jsp?ID=161489&la=0&powerMode=0"
+      ],
+      "source_check": {
+        "date": "2026-11-29",
+        "status": "partial",
+        "scope": "Targeted text/allusion verification, not human translation approval",
+        "finding_zh": "教育部可核得兔忘蹄中的蹄指捕兔網，也可核魏顆結草典故；但本廟原件免／兔尚未核定，不改中文、不在詩譯確加兔子。",
+        "finding_en": "The dictionary explains 蹄 as a rabbit snare in 得兔而忘蹄 and documents the Wei Ke legend. The temple verse’s 免/兔 variant is unresolved; line 3 is a general paraphrase without inserting a definite rabbit.",
+        "urls": [
+          "https://dict.revised.moe.edu.tw/dictView.jsp?ID=41989&la=0&powerMode=0",
+          "https://dict.revised.moe.edu.tw/dictView.jsp?ID=161489&la=0&powerMode=0"
+        ]
+      },
+      "expected_anchor_hash": "cface286b02896c5e921af9b7cfc0e9c558a9772fb593b2baa07ea6cbbb7dda4"
+    },
+    {
+      "number": 80,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Climbing a high mountain to seek the way of the immortals,",
+        "Who expected a sudden summons from the ruler?",
+        "Under a clear sky, the bright sun shines steadily;",
+        "The ambition is for a name known across the four seas."
+      ],
+      "allusion_en": "The transmitted title names Guo Ziyi removing his helmet to meet Tubo forces. The Old Book of Tang, volume 120, instead describes him meeting the Huihe, who then joined his forces against Tubo; the title and historical account must be distinguished, without recommending a dangerous confrontation.",
+      "core_meaning_en": "From the ascent to the summons, this poem reflects the intersection of personal ambition and external recognition. It invites reflection on one's desired life and the alignment with others' acknowledgment; while being valued is precious, one's judgment should not be overshadowed by fame.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Climbing a high mountain to seek the way of the immortals,",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Who expected a sudden summons from the ruler?",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Under a clear sky, the bright sun shines steadily;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: The ambition is for a name known across the four seas."
+      ],
+      "provisional": true,
+      "uncertainty_note_zh": "舊唐書卷120明寫郭子儀免冑與回紇會面，再會軍對付吐蕃。保留App題名見吐蕃，並明列題名與原典的會面對象不同；不靜默改題或混成同一對象。",
+      "uncertainty_note_en": "Provisional: The Old Book of Tang describes meeting the Huihe and subsequently opposing Tubo. The retained title names Tubo; the mismatch is explicitly recorded rather than silently correcting the title or merging the groups.",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/80/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip",
+        "https://zh.wikisource.org/wiki/舊唐書/卷120"
+      ],
+      "source_check": {
+        "date": "2026-11-29",
+        "status": "partial",
+        "scope": "Targeted text/allusion verification, not human translation approval",
+        "finding_zh": "舊唐書卷120明寫郭子儀免冑與回紇會面，再會軍對付吐蕃。保留App題名見吐蕃，並明列題名與原典的會面對象不同；不靜默改題或混成同一對象。",
+        "finding_en": "The Old Book of Tang describes meeting the Huihe and subsequently opposing Tubo. The retained title names Tubo; the mismatch is explicitly recorded rather than silently correcting the title or merging the groups.",
+        "urls": [
+          "https://zh.wikisource.org/wiki/舊唐書/卷120"
+        ]
+      },
+      "expected_anchor_hash": "c18f3ad5578f1d5ed2bff3d04cf90ff10ab49638174e8994edbd9098a46a2183"
+    },
+    {
+      "number": 81,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Leaves fall in the courtyard as autumn deepens,",
+        "Travelers rush forth, their journey swift as flight.",
+        "A gentle push from the heavens aids their quest,",
+        "With favorable winds, the treasure ship returns."
+      ],
+      "allusion_en": "The title invokes Wang Bo and the Pavilion of Prince Teng, usually written 滕王閣; the transmitted title here uses 藤. A favorable wind belongs to the legendary telling. The existence of a literary work associated with the pavilion does not establish supernatural assistance as historical fact.",
+      "core_meaning_en": "This poem reflects not only smooth sailing but also the passage of seasons and journeys: good fortune often reveals itself once one has set out and knows the direction. It encourages reflection on current support and favorable conditions, while acknowledging that favorable winds symbolize potential rather than guaranteed success.",
+      "line_rationales_en": [
+        "The imagery of falling leaves signifies the transition of seasons, marking the deepening of autumn.",
+        "The swift pace of travelers suggests urgency and the fleeting nature of time.",
+        "The gentle push from the heavens symbolizes unexpected assistance that comes at the right moment.",
+        "The favorable winds represent the conditions that allow for a successful return journey, emphasizing the importance of timing."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/81/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip",
+        "https://nagomeru.com/longshantemple-mikuji09/"
+      ],
+      "expected_anchor_hash": "5b4c462c2e91f5b7ba0d982e14b5a26a638d0c9f662107269991437f9bd99acc"
+    },
+    {
+      "number": 82,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Fierce flames blaze up to the sky;",
+        "Yet within the fire a lotus blooms.",
+        "Its root endures without being destroyed,",
+        "And its branches and leaves remain fresh."
+      ],
+      "allusion_en": "The title invokes a legend of Lü Chunyang, also known as Lü Dongbin, restoring a catalpa tree to life. This transmitted story is distinct from the lotus-in-fire image of the verse; both invite reflection on resilience without promising immunity from harm.",
+      "core_meaning_en": "The imagery of a lotus growing in fire illustrates resilience against adversity, emphasizing the importance of safeguarding foundational aspects of life. Rebuilding often starts from these essentials, rather than expecting individuals to endure danger without harm.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Fierce flames blaze up to the sky;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Yet within the fire a lotus blooms.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Its root endures without being destroyed,",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: And its branches and leaves remain fresh."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/82/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "377f303ee7369aa7e49a017529bb1e206a12a7267434651ebe93f9cb294294f7"
+    },
+    {
+      "number": 83,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Like the young moon on the third, fourth or fifth lunar night,",
+        "Partly there and partly missing, it is not yet whole.",
+        "Wait for the fair night of the lunar fifteenth,",
+        "When its clear light and full roundness can be seen everywhere."
+      ],
+      "allusion_en": "The title 'Ma Zhou Enters the Capital and Stays at an Inn' reflects the story of Ma Zhou, who was initially overlooked but later recognized for his worth. This narrative connects the theme of gradual development from incompleteness to fulfillment.",
+      "core_meaning_en": "The waxing moon offers an image of something still taking shape. An incomplete result may call for time and preparation, but it may also need reassessment. The lunar dates describe the image; they do not set a deadline or guarantee a successful outcome.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Like the young moon on the third, fourth or fifth lunar night,",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Partly there and partly missing, it is not yet whole.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Wait for the fair night of the lunar fifteenth,",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: When its clear light and full roundness can be seen everywhere."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/83/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "da26189cecb0fa56c86d4ced04bb77de92c10f21d0341ce5540658a337147db8"
+    },
+    {
+      "number": 84,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Pursuing a name at the cost of virtue brings discord;",
+        "Take care lest haste turn the situation toward harm.",
+        "After drinking, the way ahead is no longer clear;",
+        "Among the shadows of green pines, the figure sleeps in a haze."
+      ],
+      "allusion_en": "The title invokes Li Guang and Baling (灞陵). Its hunting-at-night wording and the historical accounts associated with the location need to be compared before their details are combined. Here the verse offers a warning about judgment, reputation and losing one's bearings.",
+      "core_meaning_en": "The poem links fame, haste, and loss of clarity, urging awareness of how emotions affect judgment. It serves as a reminder to regain clear thinking before responding, rather than rushing to prove oneself, especially when feeling pressured or fatigued.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Pursuing a name at the cost of virtue brings discord;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Take care lest haste turn the situation toward harm.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: After drinking, the way ahead is no longer clear;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Among the shadows of green pines, the figure sleeps in a haze."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/84/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "5b1c0cee16240d39634457ad322f3418a4dc2754db0f62368a9f553ea97fb4bd"
+    },
+    {
+      "number": 85,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "With a fresh opening, earlier affairs remain concealed;",
+        "In the garden of treasures, a gathering may take place again.",
+        "Singing new poems over wine brings fresh delight;",
+        "A patron’s introduction opens a road to higher standing."
+      ],
+      "allusion_en": "The title recalls an account in the Strategies of the Warring States: after earlier setbacks, Su Qin speaks persuasively to the king of Zhao in a grand hall and wins recognition. It provides a literary background for renewed preparation and effective communication, not a guarantee of a similar outcome.",
+      "core_meaning_en": "The themes of reopening, reunion, and new poetry suggest a reorganization of life. Past disappointments need not define one's identity; instead, they can prepare one for new opportunities, though success is not guaranteed.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: With a fresh opening, earlier affairs remain concealed;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: In the garden of treasures, a gathering may take place again.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Singing new poems over wine brings fresh delight;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: A patron’s introduction opens a road to higher standing."
+      ],
+      "provisional": true,
+      "uncertainty_note_zh": "戰國策相關篇章可核蘇秦向趙王抵掌而談、於華屋下受知的文學背景；第一句山後句法及萬寶園所指仍未定，保守意譯不得當定本。",
+      "uncertainty_note_en": "Provisional: The Strategies of the Warring States supports Su Qin speaking to the king of Zhao in a grand hall. Line 1, especially 山後, and the precise reference of 萬寶園 remain unresolved; the English is a provisional sense-based paraphrase, not a settled textual reading.",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/85/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip",
+        "https://zh.wikisource.org/zh/蘇秦以連橫說秦"
+      ],
+      "source_check": {
+        "date": "2026-11-29",
+        "status": "partial",
+        "scope": "Targeted text/allusion verification, not human translation approval",
+        "finding_zh": "戰國策相關篇章可核蘇秦向趙王抵掌而談、於華屋下受知的文學背景；第一句山後句法及萬寶園所指仍未定，保守意譯不得當定本。",
+        "finding_en": "The Strategies of the Warring States supports Su Qin speaking to the king of Zhao in a grand hall. Line 1, especially 山後, and the precise reference of 萬寶園 remain unresolved; the English is a provisional sense-based paraphrase, not a settled textual reading.",
+        "urls": [
+          "https://zh.wikisource.org/zh/蘇秦以連橫說秦"
+        ]
+      },
+      "expected_anchor_hash": "99cafff8b3fea7542bcfbbe38567e8b7253029ed9ee9d3b54823b1008dbd91aa"
+    },
+    {
+      "number": 86,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Spring flowers bloom, reflected on the sunlit terrace;",
+        "From far away, a ship arrives bearing treasures.",
+        "It leaps through three tiers of waves at the Dragon Gate—",
+        "As sudden as a clap of thunder from level ground."
+      ],
+      "allusion_en": "The title draws on a myth recorded in the Lushi: the Queen Mother of the West presents Shun with the Yidi tu, a map linked in that account to expanding the realm from nine provinces to twelve. This is a transmitted myth, not a promise of present-day wealth or divine favor.",
+      "core_meaning_en": "This verse connects spring flowers, treasure ships, and crossing thresholds, prompting reflection on how to manifest results under favorable conditions. While 'Great Auspiciousness' suggests positive outcomes, sudden good news requires verification and does not imply that all efforts come without cost.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Spring flowers bloom, reflected on the sunlit terrace;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: From far away, a ship arrives bearing treasures.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: It leaps through three tiers of waves at the Dragon Gate—",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: As sudden as a clap of thunder from level ground."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/86/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip",
+        "https://zh.wikisource.org/zh/路史/卷四十六"
+      ],
+      "source_check": {
+        "date": "2026-11-29",
+        "status": "resolved",
+        "scope": "Targeted text/allusion verification, not human translation approval",
+        "finding_zh": "路史卷46西王母可核益地圖的名稱，並連到舜將九州廣為十二的神話敘事。改用Yidi tu保留專名，不再翻Beneficial Map；並非史實或本廟英文認證。",
+        "finding_en": "Lushi names the Yidi tu and links it to a mythic expansion from nine provinces to twelve. This resolves the unsupported Beneficial Map gloss, not the historicity of the myth or official authentication of this poem’s entire text.",
+        "urls": [
+          "https://zh.wikisource.org/zh/路史/卷四十六"
+        ]
+      },
+      "expected_anchor_hash": "c7fab57b795f2eb5c277743220e8e1f435c968c1f9f60658b7aaa2c3e362fc56"
+    },
+    {
+      "number": 87,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Halfway up the ridge, the traveler sees the sun sink behind the hills;",
+        "The steep, jagged crags still cannot be climbed.",
+        "Looking upward for heaven's protective care,",
+        "The traveler remains beneath the vast, open sky."
+      ],
+      "allusion_en": "The title evokes Cao Cao, posthumously honored as Emperor Wu of Wei. His poem Bitter Cold Journey describes twisting mountain roads, losing the way and finding no lodging at dusk; it supplies a literary background, not an assessment of the reader’s actual journey.",
+      "core_meaning_en": "The setting sun at half-mountain serves as a reminder to be mindful of remaining time, strength, and conditions. It encourages reflection on what support is still needed and which steps are truly feasible, advocating for cautious engagement rather than blind perseverance.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Halfway up the ridge, the traveler sees the sun sink behind the hills;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: The steep, jagged crags still cannot be climbed.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Looking upward for heaven's protective care,",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: The traveler remains beneath the vast, open sky."
+      ],
+      "provisional": true,
+      "uncertainty_note_zh": "曹操苦寒行可核羊腸險路、迷路及薄暮無宿的文學背景；教育部太虛有天空及玄虛義，不能單憑字典定本句。暫採天空義，刪除身體確實懸空的推斷。",
+      "uncertainty_note_en": "Provisional: Cao Cao’s Bitter Cold Journey supplies a literary background. 太虛 can mean the sky or a realm of emptiness; line 4 provisionally uses sky. This is not proof of physical suspension or a claim that the traveler has reached safety.",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/87/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip",
+        "https://dict.concised.moe.edu.tw/dictView.jsp?ID=10116&la=0&powerMode=0",
+        "https://zh.wikisource.org/zh-hans/苦寒行_(曹操)"
+      ],
+      "source_check": {
+        "date": "2026-11-29",
+        "status": "partial",
+        "scope": "Targeted text/allusion verification, not human translation approval",
+        "finding_zh": "曹操苦寒行可核羊腸險路、迷路及薄暮無宿的文學背景；教育部太虛有天空及玄虛義，不能單憑字典定本句。暫採天空義，刪除身體確實懸空的推斷。",
+        "finding_en": "Cao Cao’s Bitter Cold Journey supplies a literary background. 太虛 can mean the sky or a realm of emptiness; line 4 provisionally uses sky. This is not proof of physical suspension or a claim that the traveler has reached safety.",
+        "urls": [
+          "https://zh.wikisource.org/zh-hans/苦寒行_(曹操)",
+          "https://dict.concised.moe.edu.tw/dictView.jsp?ID=10116&la=0&powerMode=0"
+        ]
+      },
+      "expected_anchor_hash": "9a5cd44ae59b1f2339e050efabdd9a101709252b12278cbfdc776af18a2861a3"
+    },
+    {
+      "number": 88,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "A tiger carved from wood stands in the mountain forest;",
+        "Seen from afar, its imposing form is hard to face.",
+        "Though one is told it cannot harm, it still inspires fear;",
+        "The feeling is of being out in the middle of a great river."
+      ],
+      "allusion_en": "The title refers to Zhang Liang's story of mistakenly hitting a secondary cart while aiming at a target, highlighting the theme of misjudgment. This connects with the wooden tiger's deceptive appearance, emphasizing the need for discernment in assessing risks.",
+      "core_meaning_en": "The wooden tiger symbolizes the separation between outward appearance and true power, acknowledging that knowing and feeling secure are not the same. This poem guides you to distinguish between doubts based on evidence and those based on speculation, urging you to seek information that enhances your confidence while not dismissing real risks.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: A tiger carved from wood stands in the mountain forest;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Seen from afar, its imposing form is hard to face.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Though one is told it cannot harm, it still inspires fear;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: The feeling is of being out in the middle of a great river."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/88/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "55a4fc80b8aa1ccdefa77b11729de8af2dafbd50d345465648fdd25f4754f807"
+    },
+    {
+      "number": 89,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Coming and going, plans are met with auspicious prospects;",
+        "Flawless jade lies hidden inside a stone.",
+        "Now, fortunately, a discerning person points it out;",
+        "Finding that treasure brings exceptional joy."
+      ],
+      "allusion_en": "The title 'Jiang Taigong Meets King Wen at Weishui' reflects the story of recognizing talent, resonating with the discernment of jade. This encounter serves as a cultural metaphor, suggesting that change in life requires more than just waiting for a powerful figure to act.",
+      "core_meaning_en": "The hidden jade within stone symbolizes that true value often requires insight and method to reveal. This verse encourages recognizing overlooked abilities or resources and emphasizes the importance of informed feedback, independent of status or reputation.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Coming and going, plans are met with auspicious prospects;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Flawless jade lies hidden inside a stone.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Now, fortunately, a discerning person points it out;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Finding that treasure brings exceptional joy."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/89/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "08eae9814daff6f7d2e625bab3d9088eb09cb76d407f3ada3ec4433e36973dcd"
+    },
+    {
+      "number": 90,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Suddenly a message arrives from the high court;",
+        "A ship returns home laden with treasures.",
+        "If one asks what will bring the undertaking to fruition,",
+        "The verse points to a patron's support from beginning to end."
+      ],
+      "allusion_en": "The title references Liu Bei's alliance with Zhuge Liang in the Three Kingdoms, illustrating the synergy of complementary partnerships. This cooperation should not be oversimplified as reliance on a single savior, nor should all authoritative opinions be accepted uncritically.",
+      "core_meaning_en": "This verse connects good news with the support of benefactors, emphasizing suitable collaboration: someone understands your needs, and another complements your shortcomings. It invites reflection on reciprocity, responsibility, and trust in relationships, while the image of the treasure ship symbolizes auspiciousness without guaranteeing specific outcomes.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Suddenly a message arrives from the high court;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: A ship returns home laden with treasures.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: If one asks what will bring the undertaking to fruition,",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: The verse points to a patron's support from beginning to end."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/90/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "e5814cda6c50882cb020e01ca8ba5d032dcee70f61d0a95912e9543becc223f8"
+    },
+    {
+      "number": 91,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Let the worried brow at last unfold;",
+        "Great ability is recommended for important use.",
+        "A broad road lies as level as the palm of a hand;",
+        "The verse imagines undertakings turning out as one hopes."
+      ],
+      "allusion_en": "The title 'Zong Que's Long Wind Breaking Waves' reflects Zong Que's ambition to face the vast world. It inspires contemplation of direction and ability, without demanding that everyone pursue fame or guaranteeing that lofty aspirations will be fulfilled.",
+      "core_meaning_en": "This verse conveys a sense of openness stemming from the recognition of one's talents, urging reflection on personal investment and the necessary conditions for progress. Transforming encouragement into concrete preparation is more beneficial than viewing the 'smooth road' as entirely obstacle-free.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Let the worried brow at last unfold;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Great ability is recommended for important use.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: A broad road lies as level as the palm of a hand;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: The verse imagines undertakings turning out as one hopes."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/91/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "84faef8e5ba96967782dfdda23341095b3fc6105badcd3ab4dcd4e03cbf5d6e2"
+    },
+    {
+      "number": 92,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Trade brings gains that satisfy the heart;",
+        "Blessings, status and prosperity suggest abundant wealth.",
+        "If the question concerns advancement and ambition,",
+        "The image is of a scholar returning as the imperial examinations' top-ranked graduate."
+      ],
+      "allusion_en": "The title 'Li Guyan and the Willow Juice Stain' references a legend where staining clothes with willow juice is seen as an auspicious sign. This cultural interpretation should be viewed separately from modern verifiable conditions for success.",
+      "core_meaning_en": "The verse expresses joy in achieving recognition through business success and academic excellence. It invites reflection on what one defines as 'achievement' beyond mere income or rank, while cautioning that traditional auspicious ratings do not guarantee specific outcomes in investments or exams.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Trade brings gains that satisfy the heart;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Blessings, status and prosperity suggest abundant wealth.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: If the question concerns advancement and ambition,",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: The image is of a scholar returning as the imperial examinations' top-ranked graduate."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/92/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "784b5479a18556f68c648d5db407e97f1c9fcf2dcee4aa6c62d198d383f83322"
+    },
+    {
+      "number": 94,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Distinguish the petty from the upright, the wise from the unwise;",
+        "Errors in affairs can give rise to disputes.",
+        "When a qin meets someone who understands its music, its melody may be played;",
+        "Yet quiet composure may serve one better."
+      ],
+      "allusion_en": "The title 'Wang Jun Gong Avoids the World East of the Wall' connects to the story of Wang Jun Gong, who chose to remain hidden in turbulent times. It illustrates the autonomy of opting out of conflict, though seclusion isn't the only answer to facing disagreements.",
+      "core_meaning_en": "The verse emphasizes the importance of discernment in relationships and the timing of expression. It suggests that patience and clarity can lead to better understanding, rather than forcing one's views on others.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Distinguish the petty from the upright, the wise from the unwise;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Errors in affairs can give rise to disputes.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: When a qin meets someone who understands its music, its melody may be played;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Yet quiet composure may serve one better."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/94/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip",
+        "https://dict.revised.moe.edu.tw/dictView.jsp?ID=98174&la=0&powerMode=0"
+      ],
+      "expected_anchor_hash": "062323f94721f0a28a8ad20dcaf47334de180ece851275e5715ec356a45f12c9"
+    },
+    {
+      "number": 95,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Work and effort fill evening and morning;",
+        "Splendor and abundance fill the scene.",
+        "Remember the golden rooster named in the verse;",
+        "The verse pictures growing blessings, livelihood and renown."
+      ],
+      "allusion_en": "The title references Liu Kun and Zu Ti, who were inspired by the crowing of a rooster to practice diligently. This story serves as a reminder that true effort should not come at the cost of health or rest.",
+      "core_meaning_en": "Consistent effort and patience are essential for success, as results often require gradual accumulation rather than sudden bursts. One should evaluate the effectiveness of their practice and allow for rest, recognizing that symbols like the 'golden rooster' represent ideals rather than guarantees of success.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Work and effort fill evening and morning;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Splendor and abundance fill the scene.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Remember the golden rooster named in the verse;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: The verse pictures growing blessings, livelihood and renown."
+      ],
+      "provisional": true,
+      "uncertainty_note_zh": "金雞鬬的字形與詩中具體指涉未定；第三句只保留金雞意象，不猜成雞啼、雞年或實際鬥雞建議。",
+      "uncertainty_note_en": "Provisional: the precise sense of 金雞鬬 remains unresolved. Line 3 retains the golden-rooster image without identifying it as a crowing signal, a calendar year or an instruction about cockfighting.",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/95/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "1fa829e026dc0156277abe7d931a7ff7e2000735055b684633506761ec35528c"
+    },
+    {
+      "number": 96,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "The towering pagoda is no ordinary sight;",
+        "Its eight facets shine with light.",
+        "The verse urges wholehearted devotion and repeated bows;",
+        "Celestial and naga guardians bestow countless blessings."
+      ],
+      "allusion_en": "The title evokes a legend of Guo Ziyi meeting the Weaver Girl, the celestial granddaughter associated with the seventh night of the seventh lunar month. This tale expresses hopes for fortune and longevity; it is distinct from a verified account of his life.",
+      "core_meaning_en": "The pagoda and its light symbolize inner focus, faith, and respect. This verse encourages reflection on the values that bring stability and how sincerity can manifest in daily care and actions, understanding that religious blessings are wishes rather than guaranteed exchanges for rituals.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: The towering pagoda is no ordinary sight;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Its eight facets shine with light.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: The verse urges wholehearted devotion and repeated bows;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Celestial and naga guardians bestow countless blessings."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/96/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip",
+        "https://www.cundi.com.tw/newsite/about09_11.htm"
+      ],
+      "expected_anchor_hash": "e34e31a9605eb52b9c9dbce17a4fa61269e8316a0f048c0bba33e3e7dfe9c4f9"
+    },
+    {
+      "number": 98,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "In trading and coming and going, uncertainty remains;",
+        "There is fear of attracting fresh worries and disputes.",
+        "Like a bird that flies into an enclosing net,",
+        "How many onlookers can understand its plight?"
+      ],
+      "allusion_en": "The title evokes Tao Yuanming closing the gate of his secluded home. The three paths are a literary image of a retreat, rather than simply three public roads being closed. It invites reflection on choices and boundaries without directing the reader to resign, cut ties or withdraw from all contact.",
+      "core_meaning_en": "This verse highlights the limitations that become apparent only after commitment, and the loneliness of facing difficulties that may not be understood by others. It advises clarifying commitments and seeking understanding from those who can discuss the details together.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: In trading and coming and going, uncertainty remains;",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: There is fear of attracting fresh worries and disputes.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Like a bird that flies into an enclosing net,",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: How many onlookers can understand its plight?"
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/98/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "1f3d2a556819e64b6f4a7e552dbbc31feaf8274e7eaafbbb751c388a327a1b63"
+    },
+    {
+      "number": 99,
+      "revision_id": "editorial-2026-11-29-r2",
+      "date": "2026-11-29",
+      "verse_en": [
+        "Riding along casually, urging the horse with a whip,",
+        "One finds both danger to worry about and the prospect of gain.",
+        "It is like a fire beginning to burn the roof overhead,",
+        "Until heaven sends a rain that washes the calamity away."
+      ],
+      "allusion_en": "The title 'The Old Man Lost His Horse' references a story from the 'Huainanzi' illustrating the interplay of fortune and misfortune. It emphasizes humility towards the future, cautioning against rationalizing all harm as a precursor to future benefits.",
+      "core_meaning_en": "Fortune and worry are intertwined, reminding us not to hastily label situations as entirely good or bad. It highlights the need to distinguish current facts from unclear impacts and aspects that can still be adjusted, with the rain symbolizing a turning point that does not guarantee risks will vanish; uncertainty must still be taken seriously.",
+      "line_rationales_en": [
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Riding along casually, urging the horse with a whip,",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: One finds both danger to worry about and the prospect of gain.",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: It is like a fire beginning to burn the roof overhead,",
+        "Renders the supplied Chinese line as poetic imagery, not a personal prediction: Until heaven sends a rain that washes the calamity away."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.pdways.com/qian/guanyin/99/",
+        "https://temples.tw/stick/fs_yin100",
+        "http://www.chance.org.tw/籤詩集/觀音一百籤.zip"
+      ],
+      "expected_anchor_hash": "51c6390a9ebd35e9faa0482a30b028b41fcace01e4eed017dc2424de22f81323"
     }
   ]
 }

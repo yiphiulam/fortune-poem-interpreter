@@ -2,7 +2,10 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { DatabaseSync } from 'node:sqlite';
+import { build } from 'esbuild';
 import worker from '../dist/server/index.js';
+const unitBundle=await build({entryPoints:[new URL('../worker/grounded-translations.js',import.meta.url).pathname.replace(/^\/([A-Za-z]:)/,'$1')],bundle:true,format:'esm',platform:'node',write:false});
+const translationUnit=await import('data:text/javascript;base64,'+Buffer.from(unitBundle.outputFiles[0].contents).toString('base64'));
 const origin = 'https://example.test';
 const post = body => new Request(origin + '/api/interpret', { method:'POST', headers:{'content-type':'application/json'}, body:JSON.stringify(body) });
 const migration = readFileSync(new URL('../drizzle/0000_ai_budget.sql', import.meta.url), 'utf8');
@@ -10,30 +13,36 @@ const quoteMigration = readFileSync(new URL('../drizzle/0001_practitioner_quotes
 const translationMigration = readFileSync(new URL('../drizzle/0002_translation_references.sql', import.meta.url), 'utf8');
 const translationPost = (path, body) => new Request(origin + '/api/' + path, { method:'POST', headers:{'content-type':'application/json'}, body:JSON.stringify(body) });
 
-test('all 15 authorized revisions are durable, provisional only where specified, and cost no API budget', async () => {
+test('all 100 authorized revisions are durable, carry scoped uncertainty, and preserve the shared budget', async () => {
   const {db,env}=withBudget(), oldFetch=globalThis.fetch;
   globalThis.fetch=async()=>{throw new Error('Editorial migration is not paid generation');};
   try {
     const revisions=JSON.parse(readFileSync(new URL('../data/editorial-english-revisions.json',import.meta.url),'utf8'));
+    db.exec('INSERT INTO ai_budget (id,reserved_cents) VALUES (1,397)');
     const catalog=await (await worker.fetch(new Request(origin+'/api/catalog'),env)).json();
-    assert.equal(db.prepare('SELECT COUNT(*) n FROM grounded_translations').get().n,15);
+    assert.equal(db.prepare('SELECT COUNT(*) n FROM grounded_translations').get().n,100);
     for(const edit of revisions.records) {
       const r=catalog.records[edit.number-1],t=r.grounded_translation;
-      assert.ok(t.id.includes(revisions.revision_id)); assert.equal(t.anchor_hash,edit.expected_anchor_hash);
+      assert.ok(t.id.includes(edit.revision_id || revisions.revision_id)); assert.equal(t.anchor_hash,edit.expected_anchor_hash);
       assert.deepEqual(r.translation_en,edit.verse_en); assert.equal(r.cultural_note_en,edit.allusion_en); assert.equal(r.plain_meaning_en,edit.core_meaning_en);
       assert.equal(t.human_review,'pending'); assert.equal(t.payload.editorial_revision.provisional,edit.provisional);
       assert.match(t.payload.editorial_revision.method,/not human certification/);
       const hit=await (await worker.fetch(translationPost('grounded-translation',{poemNumber:edit.number}),env)).json();
       assert.equal(hit.id,t.id);
     }
-    assert.deepEqual(catalog.records.filter(r=>r.grounded_translation?.payload.editorial_revision.provisional).map(r=>r.number),[24,78]);
+    assert.deepEqual(catalog.records.filter(r=>r.grounded_translation?.payload.editorial_revision.provisional).map(r=>r.number),revisions.records.filter(r=>r.provisional).map(r=>r.number).sort((a,b)=>a-b));
+    assert.match(catalog.records[34].translation_en[0],/reshaping the old ways/);
+    assert.match(catalog.records[36].text_notes,/圖版.*靜處期/);
+    assert.match(catalog.records[45].cultural_note_en,/Zhao Pu/);
+    assert.match(catalog.records[85].cultural_note_en,/Yidi tu/);
+    assert.match(catalog.records[15].grounded_translation.payload.editorial_revision.uncertainty_note_en,/上上.*中上/);
     assert.match(catalog.records[2].cultural_note_en,/general of the state of Yan/);
     assert.match(catalog.records[28].translation_en[3],/no need for doubt/);
     assert.match(catalog.records[28].cultural_note_en,/Baili Xi/);
     assert.match(catalog.records[60].cultural_note_en,/release the king of Zhao/);
     const csv=await (await worker.fetch(new Request(origin+'/api/grounded-translations.csv'),env)).text();
     assert.ok(csv.includes('uncertainty_note_en')); assert.ok(csv.includes('Provisional: the syntax'));
-    assert.equal(db.prepare('SELECT COUNT(*) n FROM ai_budget').get().n,0);
+    assert.equal(db.prepare('SELECT reserved_cents FROM ai_budget').get().reserved_cents,397);
   }finally{globalThis.fetch=oldFetch;db.close();}
 });
 
@@ -62,6 +71,37 @@ test('RAG selects revised English and carries a provisional line limit into gene
     assert.match(generation.retrievedPassages,/syntax and classical sense/);
     assert.equal(result.agentic.maxRetrievalRounds,2);
     assert.equal(db.prepare('SELECT reserved_cents FROM ai_budget').get().reserved_cents,3);
+  }finally{globalThis.fetch=oldFetch;db.close();}
+});
+
+test('RAG retrieves r2 corrections and preserves unresolved Chinese limits for the LLM',async()=>{
+  const {db,env}=withBudget(),oldFetch=globalThis.fetch;let currentLot,generation;
+  globalThis.fetch=async(url,options)=>{
+    const body=JSON.parse(options.body);
+    if(url.endsWith('/embeddings')) {
+      const values=Array.isArray(body.input)?body.input:[body.input];
+      return Response.json({data:values.map((text,index)=>({index,embedding:Array.isArray(body.input)?text.includes('editorial revision:')?[1,0]:[0,1]:[1,0]}))});
+    }
+    const input=JSON.parse(body.messages[1].content);
+    if(body.response_format.json_schema.name==='evaluate_evidence') {
+      const hit=input.passages.find(p=>p.id.includes('editorial-2026-11-29-r2'));
+      assert.ok(hit,'The new D1 English passage must actually reach evaluation');
+      return Response.json({choices:[{finish_reason:'stop',message:{content:JSON.stringify({sufficient:true,missing:[],relevantIds:[hit.id]})}}]});
+    }
+    generation=input;
+    return Response.json({choices:[{finish_reason:'stop',message:{content:JSON.stringify({summary:'A sourced reading.',allusion:'The supplied title context.',story:'Unresolved details stay unresolved.',reflections:['What is known?','What remains uncertain?']})}}]});
+  };
+  try {
+    for(currentLot of [70,85]) {
+      const response=await worker.fetch(post({systemId:'lungshan-guanyin-100',poemNumber:currentLot,language:'en'}),env);
+      assert.equal(response.status,200);const result=await response.json();
+      assert.ok(result.usedEvidenceIds.some(id=>id.includes('editorial-2026-11-29-r2')));
+      assert.equal(generation.editorialRevision.id,'editorial-2026-11-29-r2');
+      if(currentLot===70) assert.match(generation.retrievedPassages,/Zhuge Jin rather than Zhuge Liang/);
+      else {assert.equal(generation.editorialRevision.provisional,true);assert.match(generation.retrievedPassages,/山後/);}
+      assert.equal(result.agentic.maxRetrievalRounds,2);
+    }
+    assert.equal(db.prepare('SELECT reserved_cents FROM ai_budget').get().reserved_cents,6);
   }finally{globalThis.fetch=oldFetch;db.close();}
 });
 
@@ -130,7 +170,7 @@ test('editorial dictionary corrections persist without model spending and cannot
   } finally { globalThis.fetch=originalFetch; db.close(); }
 });
 
-test('grounded translation uses Chinese only, deduplicates generation, exports drafts and records versioned private feedback', async () => {
+test('cached editorial translations export all 100 lots and record versioned private feedback without paid generation', async () => {
   const { db, env } = withBudget(), originalFetch = globalThis.fetch;
   const mock = mockTranslation(); globalThis.fetch = mock.fetch;
   try {
@@ -138,11 +178,7 @@ test('grounded translation uses Chinese only, deduplicates generation, exports d
     assert.ok(responses.every(r => r.status === 200));
     const cached = await (await worker.fetch(translationPost('grounded-translation', { poemNumber:1 }), env)).json();
     assert.equal(cached.status, 'draft'); assert.equal(cached.human_review, 'pending');
-    assert.equal(mock.calls.length, 2); assert.equal(mock.calls[0].store, false);
-    assert.ok(!JSON.stringify(mock.calls).includes('must never reach model'));
-    const anchor = JSON.parse(mock.calls[0].messages[1].content);
-    assert.equal(anchor.translation_en, undefined); assert.equal(anchor.cultural_note_en, undefined);
-    assert.match(mock.calls[0].messages[0].content, /Supreme Luck/);
+    assert.equal(mock.calls.length, 0);
     assert.equal(cached.payload.topics_en[0].meaning_en, null);
     assert.equal(cached.payload.topics_en[0].label_en, 'Wealth & Finances');
     const catalog = await (await worker.fetch(new Request(origin + '/api/catalog'), env)).json();
@@ -156,25 +192,33 @@ test('grounded translation uses Chinese only, deduplicates generation, exports d
     assert.equal((await worker.fetch(translationPost('translation-feedback',{ ...feedback,translationId:'stale' }),env)).status,409);
     const csv = await worker.fetch(new Request(origin+'/api/grounded-translations.csv'),env);
     const bytes = new Uint8Array(await csv.arrayBuffer()); assert.deepEqual([...bytes.slice(0,3)],[239,187,191]);
-    assert.match(new TextDecoder().decode(bytes), /not_generated/);
+    assert.ok(!new TextDecoder().decode(bytes).includes('not_generated'));
+    assert.match(new TextDecoder().decode(bytes), /source_check_json/);
     db.exec("UPDATE grounded_translations SET human_review = 'changes_requested' WHERE poem_number = 1");
     const flagged = await (await worker.fetch(new Request(origin+'/api/catalog'),env)).json();
     assert.equal(flagged.records[0].grounded_translation, undefined);
-    assert.equal(db.prepare('SELECT reserved_cents FROM ai_budget').get().reserved_cents,3);
+    assert.equal(db.prepare('SELECT COUNT(*) n FROM ai_budget').get().n,0);
   } finally { globalThis.fetch=originalFetch; db.close(); }
 });
 
-test('rejected translation gets at most one revision, and a depleted shared budget never calls the model', async () => {
+test('a future changed Chinese anchor uses Chinese only and limits paid retries even after editorial publication', async () => {
   const { db, env } = withBudget(), originalFetch=globalThis.fetch;
-  const mock=mockTranslation({ grounded:false, issues:['Unsupported allusion detail.'] }); globalThis.fetch=mock.fetch;
+  const base=JSON.parse(readFileSync(new URL('../data/lungshan-poems.json',import.meta.url),'utf8')).records;
+  const record={...base[0],allusion_summary_zh:base[0].allusion_summary_zh+' 本測試模擬新的中文來源。'};
+  let spent=0,asks=0;
+  const reserve=async()=>spent>=6?{blocked:true}:(spent+=3,null);
+  const ask=async(_env,name,_schema,_prompt,input)=>{
+    asks++;
+    if(name==='check_grounded_translation') return {grounded:false,issues:['Unsupported allusion detail.']};
+    assert.equal(input.translation_en,undefined);assert.equal(input.cultural_note_en,undefined);
+    return {verse_en:['A beginning unfolds.','Conditions align.','Take the opening seriously.','Proceed with integrity.'],allusion_en:'A sourced title story.',core_meaning_en:'A bounded interpretation.',line_basis:input.line_meanings_zh.map((_,i)=>({line:i+1,rationale_en:'A reading of this Chinese line.'}))};
+  };
   try {
-    for(let i=0;i<3;i++) assert.equal((await (await worker.fetch(translationPost('grounded-translation',{poemNumber:1}),env)).json()).status,'rejected');
-    assert.equal(mock.calls.length,4); assert.equal(db.prepare('SELECT reserved_cents FROM ai_budget').get().reserved_cents,6);
-    const catalog=await (await worker.fetch(new Request(origin+'/api/catalog'),env)).json();
-    assert.equal(catalog.records[0].grounded_translation,undefined);
-    db.exec('UPDATE ai_budget SET reserved_cents = 920');
-    assert.equal((await (await worker.fetch(translationPost('grounded-translation',{poemNumber:5}),env)).json()).status,'budget_blocked');
-    assert.equal(mock.calls.length,4);
+    for(let i=0;i<3;i++) assert.equal((await translationUnit.buildTranslation(record,env,{reserve,ask})).status,'rejected');
+    assert.equal(asks,4);assert.equal(spent,6);
+    const next={...record,allusion_summary_zh:record.allusion_summary_zh+' 再次變更。'};
+    assert.equal((await translationUnit.buildTranslation(next,env,{reserve,ask})).status,'budget_blocked');
+    assert.equal(asks,4);
     const crossOrigin=translationPost('grounded-translation',{poemNumber:3}); crossOrigin.headers.set('origin','https://evil.test');
     assert.equal((await worker.fetch(crossOrigin,env)).status,403);
   } finally { globalThis.fetch=originalFetch; db.close(); }
@@ -236,7 +280,7 @@ test('complete corpus has 100 unique sourced poems and bilingual readings', asyn
     assert.ok(r.sources.length>=3);
     assert.ok(r.sources.every(s=>['http:','https:'].includes(new URL(s.url).protocol)));
     assert.ok(r.sources.some(s=>s.url===r.source.url));
-    assert.equal(r.verification.evidence_tier,(r.number<=10 || r.number===47)?'official_journal':'secondary_compared');
+    assert.equal(r.verification.evidence_tier,(r.number<=10 || [35,37,46,47].includes(r.number))?'official_journal':'secondary_compared');
     assert.equal(r.verification.temple_endorsement,false);
   }
   assert.deepEqual(data.records.slice(0,10).filter(r=>r.fortune_level===null).map(r=>r.number),[3,7,10]);

@@ -1,0 +1,113 @@
+{
+  "date": "2026-11-29",
+  "scope": "11 previously unresolved text/allusion reviews; no human translation certification",
+  "checks": [
+    {
+      "number": 16,
+      "status": "partial",
+      "finding_zh": "已視覺核對官方季刊38期印刷02–03（PDF4–5頁）。神宗重新起用海瑞與先前獲釋是不同事件。原圖列上上，App保留中上；污／汙字形差異亦明列，不靜默改原文或等第。",
+      "finding_en": "The recall to office is resolved by the temple article. The facsimile gives 上上 whereas the retained catalog gives 中上; the 污/汙 glyph variant is recorded. The catalog grade and original verse have not been silently changed.",
+      "urls": [
+        "https://www.lungshan.org.tw/lungshan/eBooks/038.pdf#page=4",
+        "https://www.lungshan.org.tw/lungshan/eBooks/038.pdf#page=5",
+        "https://zh.wikisource.org/zh/明史/卷226"
+      ]
+    },
+    {
+      "number": 35,
+      "status": "resolved",
+      "finding_zh": "已視覺核對官方季刊57期印刷06–07（PDF5頁）圖版：首句為衣冠重整舊宿風，與App四句相符，非就宿風；上上等第相符。文章以重整舊習、面對新時代及共同協商釋義，不能翻成必須回到舊方式。",
+      "finding_en": "The temple facsimile in issue 57 confirms 舊宿風 and all four catalog lines. The article reads reorganization as reconsidering old habits rather than requiring a return to them. This resolves the previously flagged variant for this edition, not every version of the idiom.",
+      "urls": [
+        "https://www.lungshan.org.tw/lungshan/eBooks/057.pdf#page=5",
+        "https://zh.wikisource.org/wiki/三國演義/第028回"
+      ]
+    },
+    {
+      "number": 37,
+      "status": "partial",
+      "finding_zh": "已視覺核對官方季刊59期印刷06–07（PDF5頁）圖版，末句為庶免光搖靜處期，與App相符；文章行文另引近處期。圖版保留管公明，正文卻以管寧解題；不把管寧字幼安改成公明。",
+      "finding_en": "The issue 59 facsimile confirms 靜處期, matching this catalog; the article’s running text instead prints 近處期. The slip names Guan Gongming, while the article identifies Guan Ning. Their names are not merged and the discrepancy remains explicit.",
+      "urls": [
+        "https://www.lungshan.org.tw/lungshan/eBooks/059.pdf#page=5",
+        "https://zh.wikisource.org/wiki/三國志/卷11"
+      ]
+    },
+    {
+      "number": 46,
+      "status": "resolved",
+      "finding_zh": "已視覺核對官方季刊68期印刷06–07（PDF5頁），四句、題名及上平等第與App相符。文章指主人公為趙普；村教師出身只歸屬廟刊傳述，不冒充獨立史證。",
+      "finding_en": "Issue 68’s facsimile matches the four catalog lines, title and grade. Its article identifies Zhao Pu. The village-teacher episode is attributed to the temple article, not claimed as independently established biography.",
+      "urls": [
+        "https://www.lungshan.org.tw/lungshan/eBooks/068.pdf#page=5",
+        "https://zh.wikisource.org/wiki/宋史/卷256"
+      ]
+    },
+    {
+      "number": 58,
+      "status": "partial",
+      "finding_zh": "全唐詩卷655小傳可核羅隱歸投錢鏐，不支持責怪他人的新增教訓。本廟題名歸咎／歸吳越王與末句除卻有餘仍待原件及古義覆核。",
+      "finding_en": "Quan Tang Shi supports Luo Yin joining Qian Liu, not an invented lesson about blaming others. The temple title’s 歸咎/歸吳 variant and the precise sense of line 4 remain unresolved; that line is a provisional paraphrase of the existing Chinese commentary.",
+      "urls": [
+        "https://zh.wikisource.org/zh/全唐詩/卷655"
+      ]
+    },
+    {
+      "number": 63,
+      "status": "partial",
+      "finding_zh": "曲海總目提要及戲曲研究指出不同黃孝子尋親故事；中大館藏可核黃向堅尋親圖，但不能藉此指定本廟人物。針尚無足夠證據譯成指南針，保留needle。",
+      "finding_en": "Distinct Huang family-search traditions survive. A museum’s Huang Xiangjian painting cannot identify the person intended by this temple title. Needle is retained because the verse’s intended object has not been shown to be a compass.",
+      "urls": [
+        "https://www.ch.ntnu.edu.tw/SIS/downloadfile.php?issue_id=11&paper_id=614",
+        "https://www.artmuseum.cuhk.edu.hk/en/collections/results/detail/12663"
+      ]
+    },
+    {
+      "number": 79,
+      "status": "partial",
+      "finding_zh": "教育部可核得兔忘蹄中的蹄指捕兔網，也可核魏顆結草典故；但本廟原件免／兔尚未核定，不改中文、不在詩譯確加兔子。",
+      "finding_en": "The dictionary explains 蹄 as a rabbit snare in 得兔而忘蹄 and documents the Wei Ke legend. The temple verse’s 免/兔 variant is unresolved; line 3 is a general paraphrase without inserting a definite rabbit.",
+      "urls": [
+        "https://dict.revised.moe.edu.tw/dictView.jsp?ID=41989&la=0&powerMode=0",
+        "https://dict.revised.moe.edu.tw/dictView.jsp?ID=161489&la=0&powerMode=0"
+      ]
+    },
+    {
+      "number": 80,
+      "status": "partial",
+      "finding_zh": "舊唐書卷120明寫郭子儀免冑與回紇會面，再會軍對付吐蕃。保留App題名見吐蕃，並明列題名與原典的會面對象不同；不靜默改題或混成同一對象。",
+      "finding_en": "The Old Book of Tang describes meeting the Huihe and subsequently opposing Tubo. The retained title names Tubo; the mismatch is explicitly recorded rather than silently correcting the title or merging the groups.",
+      "urls": [
+        "https://zh.wikisource.org/wiki/舊唐書/卷120"
+      ]
+    },
+    {
+      "number": 85,
+      "status": "partial",
+      "finding_zh": "戰國策相關篇章可核蘇秦向趙王抵掌而談、於華屋下受知的文學背景；第一句山後句法及萬寶園所指仍未定，保守意譯不得當定本。",
+      "finding_en": "The Strategies of the Warring States supports Su Qin speaking to the king of Zhao in a grand hall. Line 1, especially 山後, and the precise reference of 萬寶園 remain unresolved; the English is a provisional sense-based paraphrase, not a settled textual reading.",
+      "urls": [
+        "https://zh.wikisource.org/zh/蘇秦以連橫說秦"
+      ]
+    },
+    {
+      "number": 86,
+      "status": "resolved",
+      "finding_zh": "路史卷46西王母可核益地圖的名稱，並連到舜將九州廣為十二的神話敘事。改用Yidi tu保留專名，不再翻Beneficial Map；並非史實或本廟英文認證。",
+      "finding_en": "Lushi names the Yidi tu and links it to a mythic expansion from nine provinces to twelve. This resolves the unsupported Beneficial Map gloss, not the historicity of the myth or official authentication of this poem’s entire text.",
+      "urls": [
+        "https://zh.wikisource.org/zh/路史/卷四十六"
+      ]
+    },
+    {
+      "number": 87,
+      "status": "partial",
+      "finding_zh": "曹操苦寒行可核羊腸險路、迷路及薄暮無宿的文學背景；教育部太虛有天空及玄虛義，不能單憑字典定本句。暫採天空義，刪除身體確實懸空的推斷。",
+      "finding_en": "Cao Cao’s Bitter Cold Journey supplies a literary background. 太虛 can mean the sky or a realm of emptiness; line 4 provisionally uses sky. This is not proof of physical suspension or a claim that the traveler has reached safety.",
+      "urls": [
+        "https://zh.wikisource.org/zh-hans/苦寒行_(曹操)",
+        "https://dict.concised.moe.edu.tw/dictView.jsp?ID=10116&la=0&powerMode=0"
+      ]
+    }
+  ]
+}

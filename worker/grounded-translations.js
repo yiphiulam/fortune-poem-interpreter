@@ -10,36 +10,40 @@ async function editorialIdentity(record) {
   if (!revision) return null;
   const anchor = await anchorIdentity(record);
   if (anchor.anchorHash !== revision.expected_anchor_hash) return null;
-  const hash = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(JSON.stringify({ revisionId: editorial.revision_id, revision })));
+  const revisionId = revision.revision_id || editorial.revision_id;
+  const hash = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(JSON.stringify({ revisionId, revision })));
   const revisionHash = [...new Uint8Array(hash)].map(v => v.toString(16).padStart(2,'0')).join('');
-  return { id: record.id + '-' + editorial.revision_id + '-' + revisionHash, anchorHash: anchor.anchorHash, revision };
+  return { id: record.id + '-' + revisionId + '-' + revisionHash, anchorHash: anchor.anchorHash, revision, revisionId };
 }
 async function seedEditorial(db, records) {
   if (!editorialSeeded.has(db)) editorialSeeded.set(db, new Map());
   const promises = editorialSeeded.get(db);
-  for (const record of records) {
-    const identity = await editorialIdentity(record);
-    if (!identity) continue;
-    if (!promises.has(identity.id)) {
-      const pending = (async () => {
-        const revision = identity.revision;
+  const entries = (await Promise.all(records.map(async record => ({ record, identity: await editorialIdentity(record) })))).filter(entry => entry.identity);
+  const missing = entries.filter(({identity}) => !promises.has(identity.id));
+  if (missing.length) {
+    const pending = (async () => {
+      const statements = missing.map(({ record, identity }) => {
+        const revision = identity.revision, date = revision.date || editorial.date;
         const payload = { verse_en: revision.verse_en, allusion_en: revision.allusion_en, core_meaning_en: revision.core_meaning_en,
           line_basis: record.line_meanings_zh.map((basis_zh,i) => ({ line:i+1, basis_zh, rationale_en:revision.line_rationales_en[i] })),
           topics_en: [...new Set([...record.source_topic_labels,'功名','六甲','移居'])].map(topic => ({topic_zh:topic,label_en:glossary.terms[topic] || topic,label_present_in_source:record.source_topic_labels.includes(topic),source_text_zh:null,meaning_en:null,status:'not_available_in_source'})),
-          source_note_en: sourceNote(record) + ' English editorial revision: ' + editorial.date + '; AI editorial review with targeted source checks, not human certification.' + (revision.provisional ? ' ' + revision.uncertainty_note_en : ''),
-          editorial_revision: { id:editorial.revision_id, date:editorial.date, method:editorial.method, provisional:revision.provisional, uncertainty_note_zh:revision.uncertainty_note_zh, uncertainty_note_en:revision.uncertainty_note_en, review_sources:revision.review_sources },
+          source_note_en: sourceNote(record) + ' English editorial revision: ' + date + '; AI editorial review with targeted source checks, not human certification.' + (revision.provisional ? ' ' + revision.uncertainty_note_en : ''),
+          editorial_revision: { id:identity.revisionId, date, method:editorial.method, provisional:revision.provisional, uncertainty_note_zh:revision.uncertainty_note_zh, uncertainty_note_en:revision.uncertainty_note_en, review_sources:revision.review_sources, ...(revision.source_check ? {source_check:revision.source_check} : {}) },
           glossary_version: glossary.version, ...(lexicon[record.number] ? {lexical_notes:lexicon[record.number]} : {}),
         };
         validateDraft(payload,record);
         // Fixed, user-authorized editorial data. No model call and no budget reservation.
-        const result = await db.prepare("INSERT OR IGNORE INTO grounded_translations (id, poem_number, anchor_hash, pipeline_version, status, payload_json, evaluation_json) VALUES (?, ?, ?, ?, 'draft', ?, ?)")
-          .bind(identity.id,record.number,identity.anchorHash,editorial.revision_id,JSON.stringify(payload),JSON.stringify({grounded:true,issues:[],method:editorial.method})).run();
-        if (!result.success) throw new Error('TRANSLATION_DATABASE_UNAVAILABLE');
-      })().catch(error => {promises.delete(identity.id); throw error;});
-      promises.set(identity.id,pending);
-    }
-    await promises.get(identity.id);
+        return db.prepare("INSERT OR IGNORE INTO grounded_translations (id, poem_number, anchor_hash, pipeline_version, status, payload_json, evaluation_json) VALUES (?, ?, ?, ?, 'draft', ?, ?)")
+          .bind(identity.id,record.number,identity.anchorHash,identity.revisionId,JSON.stringify(payload),JSON.stringify({grounded:true,issues:[],method:editorial.method}));
+      });
+      for (let offset=0; offset<statements.length; offset+=40) {
+        const result = await db.batch(statements.slice(offset,offset+40));
+        if (result.some(row=>!row.success)) throw new Error('TRANSLATION_DATABASE_UNAVAILABLE');
+      }
+    })().catch(error => {for(const {identity} of missing) promises.delete(identity.id); throw error;});
+    for(const {identity} of missing) promises.set(identity.id,pending);
   }
+  await Promise.all([...new Set(entries.map(({identity})=>promises.get(identity.id)))]);
 }
 export function chineseAnchor(record) {
   // Never use existing English drafts, other editions, or outside English references as input.
@@ -51,6 +55,7 @@ export function chineseAnchor(record) {
     traditional_explanation: record.traditional_explanation,
     allusion_summary_zh: record.allusion_summary_zh, figures: record.figures,
     related_allusions: record.related_allusions, source_topic_labels: record.source_topic_labels,
+    ...(record.translation_source_check ? { translation_source_check: record.translation_source_check } : {}),
     ...(lexicon[record.number] ? { lexical_notes: lexicon[record.number] } : {}),
     official_commentary_paraphrase_zh: record.temple_commentary_summary_zh || null,
     provenance: { verse: record.verification.evidence_tier,
@@ -200,10 +205,10 @@ export function groundedChunk(translation, record) {
       translation.payload.verse_en.join('\n') + '\n' + translation.payload.allusion_en + '\n' + translation.payload.core_meaning_en + '\n' + translation.payload.source_note_en };
 }
 export function translationsCsv(records, translations) {
-  const header = ['poem_number','title_zh','original_zh','verse_en','allusion_en','core_meaning_en','topics_en','source_note_en','anchor_hash','translation_id','status','human_review','evaluation','chinese_evidence_tier','source_urls','editorial_revision','review_method','provisional','uncertainty_note_en'];
+  const header = ['poem_number','title_zh','original_zh','verse_en','allusion_en','core_meaning_en','topics_en','source_note_en','anchor_hash','translation_id','status','human_review','evaluation','chinese_evidence_tier','source_urls','editorial_revision','review_method','provisional','uncertainty_note_en','fortune_level','line_meanings_zh','plain_meaning_zh','traditional_explanation','allusion_summary_zh','text_notes','uncertainty_note_zh','source_check_json'];
   const rows = records.map(r => {
     const t = translations.find(t => t.poem_number === r.number), p = t?.payload;
-    return [r.number,r.title_zh,r.original_zh.join('\n'),p?.verse_en.join('\n') || '',p?.allusion_en || '',p?.core_meaning_en || '',JSON.stringify(p?.topics_en || []),p?.source_note_en || sourceNote(r),t?.anchor_hash || '',t?.id || '',t?.status || 'not_generated',t?.human_review || 'pending',JSON.stringify(t?.evaluation || null),r.verification.evidence_tier,JSON.stringify([...new Set([...r.sources.filter(s => s.role !== 'archive').map(s => s.url), ...(lexicon[r.number]?.sources || []), ...(p?.editorial_revision?.review_sources || [])])]),p?.editorial_revision?.id || '',p?.editorial_revision?.method || '',p?.editorial_revision?.provisional ?? '',p?.editorial_revision?.uncertainty_note_en || ''];
+    return [r.number,r.title_zh,r.original_zh.join('\n'),p?.verse_en.join('\n') || '',p?.allusion_en || '',p?.core_meaning_en || '',JSON.stringify(p?.topics_en || []),p?.source_note_en || sourceNote(r),t?.anchor_hash || '',t?.id || '',t?.status || 'not_generated',t?.human_review || 'pending',JSON.stringify(t?.evaluation || null),r.verification.evidence_tier,JSON.stringify([...new Set([...r.sources.filter(s => s.role !== 'archive').map(s => s.url), ...(lexicon[r.number]?.sources || []), ...(p?.editorial_revision?.review_sources || [])])]),p?.editorial_revision?.id || '',p?.editorial_revision?.method || '',p?.editorial_revision?.provisional ?? '',p?.editorial_revision?.uncertainty_note_en || '',r.fortune_level || '',r.line_meanings_zh.join('\n'),r.plain_meaning_zh,r.traditional_explanation,r.allusion_summary_zh,r.text_notes || '',p?.editorial_revision?.uncertainty_note_zh || '',JSON.stringify(r.translation_source_check || null)];
   });
   return '\ufeff' + [header,...rows].map(row => row.map(value => '"' + String(value).replaceAll('"','""') + '"').join(',')).join('\r\n') + '\r\n';
 }
