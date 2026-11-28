@@ -69,9 +69,16 @@ function showGuide() {
   setText('text-notes', bilingual(current.text_notes || '', current.text_notes_en || ''));
   el('poem-guide').hidden = false;
   const translation = current.grounded_translation;
+  const edit = translation?.payload.editorial_revision || current.editorial_revision;
   setText('grounded-status', translation
-    ? bilingual('中文錨點轉譯初稿 · 自動檢查通過 · 雙語與解籤者人工覆核待完成', 'Chinese-grounded draft · Automated check passed · Bilingual and practitioner review pending')
+    ? edit
+      ? bilingual('英文編輯修訂稿 · ' + (edit.provisional ? '暫譯，中文原義待核 · ' : '') + '真人雙語與解籤者覆核待完成', 'English editorial revision · ' + (edit.provisional ? 'Provisional; Chinese sense unverified · ' : '') + 'Human bilingual and practitioner review pending')
+      : bilingual('中文錨點轉譯初稿 · 自動檢查通過 · 雙語與解籤者人工覆核待完成', 'Chinese-grounded draft · Automated check passed · Bilingual and practitioner review pending')
     : bilingual('目前顯示原有英文編輯初稿，尚未完成新版中文錨點轉譯。', 'Showing the existing editorial draft; the new Chinese-grounded translation is not yet available.'));
+  setText('translation-uncertainty', edit?.provisional ? bilingual(edit.uncertainty_note_zh, edit.uncertainty_note_en) : '');
+  el('translation-uncertainty').hidden = !edit?.provisional;
+  setText('poem-uncertainty', edit?.provisional ? bilingual(edit.uncertainty_note_zh, edit.uncertainty_note_en) : '');
+  el('poem-uncertainty').hidden = !edit?.provisional;
   setText('grounded-source-note', current.source_note_en || '');
   el('grounded-basis').replaceChildren();
   if (translation) {
@@ -142,6 +149,7 @@ function showPoem(animate = false) {
   setText('translation', current.translation_en.join('\n'));
   setText('meaning-preview', current.plain_meaning_en);
   setText('close-translation', (current.close_translation_en || current.translation_en).join('\n'));
+  el('close-translation').closest('details').hidden = !!current.editorial_revision;
   showGuide();
   showPractitionerQuotes();
   showTranslationReferences();
@@ -486,7 +494,7 @@ async function composeCard(imageBlob, record) {
     }
     context.fillStyle = '#695c4b';
     context.font = '21px "DM Sans", sans-serif';
-    context.fillText('Contextual English draft · AI illustration · ' + (record.source.issue ? 'Journal issue ' + record.source.issue : 'Independent transcription'), 480, 1191, 850);
+    context.fillText((record.editorial_revision?.provisional ? 'Provisional English · ' : record.editorial_revision ? 'Editorial English draft · ' : 'Contextual English draft · ') + 'AI illustration · ' + (record.source.issue ? 'Journal issue ' + record.source.issue : 'Independent transcription'), 480, 1191, 850);
     context.font = '18px "DM Sans", sans-serif';
     context.fillText(record.source.url, 480, 1230, 850);
     return await new Promise((resolve, reject) => canvas.toBlob(blob => {

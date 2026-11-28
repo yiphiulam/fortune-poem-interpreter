@@ -1,5 +1,13 @@
 # Chinese-grounded English translation
 
+## Editorial revision of 15 priority lots, 2026-11-29
+
+The user authorized the reviewed changes for lots 39, 4, 21, 3, 14, 29, 44, 47, 93, 100, 2, 24, 61, 78 and 97. `data/editorial-english-revisions.json` is the source-controlled revision, with the exact pre-existing Chinese anchor hash, revised verse, allusion, core meaning, line rationale and source-check links. These are AI editorial revisions, not human bilingual approval or temple certification. Lots 24 and 78 remain explicitly provisional because their Chinese phrasing is unresolved.
+
+The existing D1 translation table receives immutable, content-addressed editorial rows through `INSERT OR IGNORE`, with human review still pending. A changed Chinese anchor does not silently reuse an old editorial revision, and a withdrawn revision is not overwritten on reads. The other 85 translations retain their existing identities and content. No batch model generation or budget reset is required for these edits. The catalog, RAG chunks, reading prompt, card text and CSV use the selected revision; content-based vector keys invalidate the older English vectors. The original Chinese verse, grades and source verification tiers are unchanged.
+
+The CSV includes the editorial revision, review method, provisional flag and uncertainty note. The provisional warning appears beside the poem and in the source section and follows the passage into RAG generation. Exported rows continue to mark human review as pending. Existing visitor reports retain their old translation IDs; new reports identify the new revision.
+
 The Chinese catalog is the version anchor, not a blanket claim of official authentication. Only lots 1–10 and 47 have official-journal verse checks. The traditional commentary comes from secondary transcription; modern line meanings and allusion summaries are editorial. Each English record carries these separate provenance limits. No English record is an official temple translation.
 
 `worker/grounded-translations.js` constructs a Chinese anchor input, hashes it with the pipeline and locked glossary versions, requests four English verse lines, a two-sentence allusion summary, core meaning and line rationale through strict JSON output, then runs a separate LLM audit. The server attaches the exact Chinese bases, so the model cannot mutate them. An automated pass remains a draft with human review pending. Failed, rejected, stale-hash or human-flagged records do not enter the catalog or RAG.

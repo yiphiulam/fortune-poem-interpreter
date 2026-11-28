@@ -10,6 +10,61 @@ const quoteMigration = readFileSync(new URL('../drizzle/0001_practitioner_quotes
 const translationMigration = readFileSync(new URL('../drizzle/0002_translation_references.sql', import.meta.url), 'utf8');
 const translationPost = (path, body) => new Request(origin + '/api/' + path, { method:'POST', headers:{'content-type':'application/json'}, body:JSON.stringify(body) });
 
+test('all 15 authorized revisions are durable, provisional only where specified, and cost no API budget', async () => {
+  const {db,env}=withBudget(), oldFetch=globalThis.fetch;
+  globalThis.fetch=async()=>{throw new Error('Editorial migration is not paid generation');};
+  try {
+    const revisions=JSON.parse(readFileSync(new URL('../data/editorial-english-revisions.json',import.meta.url),'utf8'));
+    const catalog=await (await worker.fetch(new Request(origin+'/api/catalog'),env)).json();
+    assert.equal(db.prepare('SELECT COUNT(*) n FROM grounded_translations').get().n,15);
+    for(const edit of revisions.records) {
+      const r=catalog.records[edit.number-1],t=r.grounded_translation;
+      assert.ok(t.id.includes(revisions.revision_id)); assert.equal(t.anchor_hash,edit.expected_anchor_hash);
+      assert.deepEqual(r.translation_en,edit.verse_en); assert.equal(r.cultural_note_en,edit.allusion_en); assert.equal(r.plain_meaning_en,edit.core_meaning_en);
+      assert.equal(t.human_review,'pending'); assert.equal(t.payload.editorial_revision.provisional,edit.provisional);
+      assert.match(t.payload.editorial_revision.method,/not human certification/);
+      const hit=await (await worker.fetch(translationPost('grounded-translation',{poemNumber:edit.number}),env)).json();
+      assert.equal(hit.id,t.id);
+    }
+    assert.deepEqual(catalog.records.filter(r=>r.grounded_translation?.payload.editorial_revision.provisional).map(r=>r.number),[24,78]);
+    assert.match(catalog.records[2].cultural_note_en,/general of the state of Yan/);
+    assert.match(catalog.records[28].translation_en[3],/no need for doubt/);
+    assert.match(catalog.records[28].cultural_note_en,/Baili Xi/);
+    assert.match(catalog.records[60].cultural_note_en,/release the king of Zhao/);
+    const csv=await (await worker.fetch(new Request(origin+'/api/grounded-translations.csv'),env)).text();
+    assert.ok(csv.includes('uncertainty_note_en')); assert.ok(csv.includes('Provisional: the syntax'));
+    assert.equal(db.prepare('SELECT COUNT(*) n FROM ai_budget').get().n,0);
+  }finally{globalThis.fetch=oldFetch;db.close();}
+});
+
+test('RAG selects revised English and carries a provisional line limit into generation',async()=>{
+  const {db,env}=withBudget(),oldFetch=globalThis.fetch; let generation;
+  globalThis.fetch=async(url,options)=>{
+    const body=JSON.parse(options.body);
+    if(url.endsWith('/embeddings')) {
+      const input=Array.isArray(body.input)?body.input:[body.input];
+      return Response.json({data:input.map((text,index)=>({index,embedding:Array.isArray(body.input)? text.includes('editorial revision:')?[1,0]:[0,1]:[1,0]}))});
+    }
+    const input=JSON.parse(body.messages[1].content);
+    if(body.response_format.json_schema.name==='evaluate_evidence') {
+      const passage=input.passages.find(p=>p.id.includes('editorial-2026-11-29-r1'));
+      assert.ok(passage); assert.match(passage.text,/Provisional:/);
+      return Response.json({choices:[{finish_reason:'stop',message:{content:JSON.stringify({sufficient:true,missing:[],relevantIds:[passage.id]})}}]});
+    }
+    generation=input;
+    return Response.json({choices:[{finish_reason:'stop',message:{content:JSON.stringify({summary:'A provisional reading.',allusion:'A sourced title story.',story:'The second line remains unresolved.',reflections:['What is known?','What needs checking?']})}}]});
+  };
+  try {
+    const response=await worker.fetch(post({systemId:'lungshan-guanyin-100',poemNumber:24,language:'en'}),env);
+    assert.equal(response.status,200);const result=await response.json();
+    assert.ok(result.usedEvidenceIds.some(id=>id.includes('editorial-2026-11-29-r1')));
+    assert.equal(generation.editorialRevision.provisional,true);
+    assert.match(generation.retrievedPassages,/syntax and classical sense/);
+    assert.equal(result.agentic.maxRetrievalRounds,2);
+    assert.equal(db.prepare('SELECT reserved_cents FROM ai_budget').get().reserved_cents,3);
+  }finally{globalThis.fetch=oldFetch;db.close();}
+});
+
 test('English references persist 102 aligned excerpts, quarantine variants and respect withdrawals', async () => {
   const { db, env } = withBudget();
   try {
@@ -51,37 +106,27 @@ function mockTranslation(check = { grounded: true, issues: [] }) {
   return { calls, fetch };
 }
 
-test('dictionary term locks reject lotus mirrors and leaves even when the LLM evaluator would approve', async () => {
+test('editorial dictionary corrections persist without model spending and cannot be replaced by stale or withdrawn drafts', async () => {
   const { db, env } = withBudget(), originalFetch=globalThis.fetch;
-  const mock=mockTranslation(), attempts=new Map();
-  globalThis.fetch=async(url,options) => {
-    const body=JSON.parse(options.body), response=await mock.fetch(url,options);
-    if (body.response_format.json_schema.name !== 'grounded_translation') return response;
-    const input=JSON.parse(body.messages[1].content), n=input.number;
-    assert.ok(input.lexical_notes.sources.every(url => url.startsWith('https://dict.')));
-    const data=await response.json(), draft=JSON.parse(data.choices[0].message.content), attempt=(attempts.get(n)||0)+1;
-    attempts.set(n,attempt);
-    draft.verse_en[n===4?0:3]=n===4
-      ? attempt===1 ? 'A lotus mirror becomes whole.' : 'A patterned bronze mirror, once broken, becomes whole again.'
-      : attempt===1 ? 'Bears and leaves appear in dreams.' : 'A dream of bears carries an old wish for family joy.';
-    data.choices[0].message.content=JSON.stringify(draft); return Response.json(data);
-  };
+  globalThis.fetch=async()=> { throw new Error('Editorial updates must never call OpenAI'); };
   try {
     for(const n of [4,21]) {
-      const bad=await (await worker.fetch(translationPost('grounded-translation',{poemNumber:n}),env)).json();
-      assert.equal(bad.status,'rejected'); assert.match(bad.evaluation.issues[0],/TERM_LOCK/);
       const good=await (await worker.fetch(translationPost('grounded-translation',{poemNumber:n}),env)).json();
-      assert.equal(good.status,'draft'); assert.ok(good.payload.lexical_notes);
+      assert.equal(good.status,'draft'); assert.ok(good.payload.lexical_notes); assert.ok(good.id.includes('editorial-2026-11-29-r1'));
     }
     const catalog=await (await worker.fetch(new Request(origin+'/api/catalog'),env)).json();
     assert.match(catalog.records[3].translation_en[0],/patterned bronze mirror/);
     assert.ok(!catalog.records[20].translation_en[3].includes('leaves'));
     const csv=await (await worker.fetch(new Request(origin+'/api/grounded-translations.csv'),env)).text();
     assert.ok(csv.includes('ID=65548'));
-    db.exec("UPDATE grounded_translations SET id = id || '-stale' WHERE poem_number = 4");
+    const row=db.prepare("SELECT * FROM grounded_translations WHERE poem_number = 4").get();
+    const corrupted=JSON.parse(row.payload_json); corrupted.verse_en[0]='A lotus mirror is restored.';
+    db.prepare('UPDATE grounded_translations SET payload_json = ? WHERE id = ?').run(JSON.stringify(corrupted),row.id);
     const stale=await (await worker.fetch(new Request(origin+'/api/catalog'),env)).json();
     assert.equal(stale.records[3].grounded_translation,undefined);
-    assert.equal(db.prepare('SELECT reserved_cents FROM ai_budget').get().reserved_cents,12);
+    db.exec("UPDATE grounded_translations SET human_review = 'changes_requested' WHERE poem_number = 21");
+    assert.equal((await (await worker.fetch(translationPost('grounded-translation',{poemNumber:21}),env)).json()).status,'review_withheld');
+    assert.equal(db.prepare('SELECT COUNT(*) n FROM ai_budget').get().n,0);
   } finally { globalThis.fetch=originalFetch; db.close(); }
 });
 
@@ -128,7 +173,7 @@ test('rejected translation gets at most one revision, and a depleted shared budg
     const catalog=await (await worker.fetch(new Request(origin+'/api/catalog'),env)).json();
     assert.equal(catalog.records[0].grounded_translation,undefined);
     db.exec('UPDATE ai_budget SET reserved_cents = 920');
-    assert.equal((await (await worker.fetch(translationPost('grounded-translation',{poemNumber:2}),env)).json()).status,'budget_blocked');
+    assert.equal((await (await worker.fetch(translationPost('grounded-translation',{poemNumber:5}),env)).json()).status,'budget_blocked');
     assert.equal(mock.calls.length,4);
     const crossOrigin=translationPost('grounded-translation',{poemNumber:3}); crossOrigin.headers.set('origin','https://evil.test');
     assert.equal((await worker.fetch(crossOrigin,env)).status,403);
@@ -200,8 +245,8 @@ test('complete corpus has 100 unique sourced poems and bilingual readings', asyn
   const third = data.records[2];
   assert.equal(third.original_zh[0], '衝風冒雨去還歸');
   assert.equal(third.original_zh[1], '役役勞身似燕兒');
-  assert.match(third.translation_en[1], /swallow building its nest/);
-  assert.match(third.translation_en[3], /nest gives way/);
+  assert.match(third.translation_en[1], /like a swallow/);
+  assert.match(third.translation_en[3], /crumble back to mud/);
   assert.match(third.plain_meaning_en, /foundations/);
   assert.match(third.cultural_note_en, /Yan is a state name/);
   assert.equal((await (await worker.fetch(new Request(origin+'/api/health'),{})).json()).indexedPoemCount,100);
@@ -240,7 +285,7 @@ test('RAG ranks only selected-lot chunks, grounds the LLM, and caches only publi
       assert.ok(!JSON.stringify(result).includes('private question sample'));
     }
     const docBatches=calls.filter(c=>c.url.endsWith('/embeddings')&&Array.isArray(c.body.input));
-    assert.equal(docBatches.length,2); assert.ok(docBatches.every(c=>c.body.input.length===9));
+    assert.equal(docBatches.length,2); assert.ok(docBatches.every(c=>c.body.input.length===10));
     assert.ok(docBatches.every(c=>!JSON.stringify(c.body.input).includes('private question sample')));
     const generations=calls.filter(c=>c.body.response_format?.json_schema?.name === 'fortune_reading');
     assert.equal(generations.length,3); assert.ok(generations.every(c=>c.body.store===false));

@@ -1,0 +1,357 @@
+{
+  "revision_id": "editorial-2026-11-29-r1",
+  "date": "2026-11-29",
+  "method": "AI editorial review with targeted source checks; not human certification",
+  "records": [
+    {
+      "number": 39,
+      "verse_en": [
+        "News from far away is hard to obtain;",
+        "Do not force an outcome merely because you desire it.",
+        "Grinding stone in the hope of making a mirror",
+        "Only wastes your strength—pause for now."
+      ],
+      "allusion_en": "The title recalls Mi Heng being sent to Huang Zu, a story involving talent, conflict and difficult circumstances. Separately, the verse's stone-and-mirror image warns against methods that cannot achieve their aim; the historical figure's fate is not a prediction for the visitor.",
+      "core_meaning_en": "Traditionally cautionary, this poem questions whether a method can work, rather than simply asking for more effort. Where information is uncertain or the approach is unsuitable, pause and reassess; a pause does not promise later success, and the caution does not establish inevitable personal failure.",
+      "line_rationales_en": [
+        "Distant information is difficult to obtain, without inventing a message from a deity.",
+        "The warning concerns forcing a result to satisfy one's wishes.",
+        "Grinding ordinary stone into a mirror represents an unsuitable method.",
+        "The unsuccessful effort leads to a pause, not a promise of later success."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [],
+      "expected_anchor_hash": "698bebc75891daf63fe1a0a7dac874f6f9609fd931c90629852e7b3a24c6a3cd"
+    },
+    {
+      "number": 4,
+      "verse_en": [
+        "A patterned bronze mirror, once broken, becomes whole again;",
+        "A woman seeks a husband again; a man enters marriage anew.",
+        "The household enters a changed and renewed chapter,",
+        "With wishes for blessings, prosperity, and generations to come."
+      ],
+      "allusion_en": "The title refers to Feng Dao, known as the Elder of Changle. Separately, the temple journal explains the verse through Wang Shipeng and Qian Yulian's reunion in Jingchai ji (The Thorn Hairpin); these are distinct allusions.",
+      "core_meaning_en": "The repaired mirror suggests restoration and a new beginning that may involve changed circumstances. Read the household's blessings as wishes, while reflecting on mutual willingness, trust and communication; the poem does not guarantee reconciliation, wealth, childbirth or a particular family outcome.",
+      "line_rationales_en": [
+        "The patterned mirror is repaired; the image concerns restoration.",
+        "The historical marriage wording describes entering marriage anew, without identifying a particular present-day couple.",
+        "The household's situation changes; this is more than physically rearranging a threshold.",
+        "Blessings and descendants form a traditional wish, not a personal outcome guarantee."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.lungshan.org.tw/lungshan/eBooks/026.pdf#page=8"
+      ],
+      "expected_anchor_hash": "b12e146bff5c469b4c441879beaaba972eb2901e69be5d2fa0a414204af8de77"
+    },
+    {
+      "number": 21,
+      "verse_en": [
+        "Yin and yang come together within heaven's order;",
+        "Marriage joins two lives, no mere chance meeting.",
+        "Dragon and snake evoke the turning cycles of time;",
+        "Dreams of bears carry an old wish for family joy."
+      ],
+      "allusion_en": "The title recalls Shao Yong's study of yin and yang, while the verse uses images of harmony, marriage and family continuity. In older Chinese tradition, dreams of bears were associated with wishes for a son's birth; this historical symbolism is not a prediction of pregnancy or a child's sex, nor an endorsement of a preference for sons.",
+      "core_meaning_en": "The traditional reading is auspicious about harmony and complementary relationships. It can prompt reflection on cooperation, respect and shared life, without treating marriage as predetermined or using the bear-dream and dragon-and-snake images to predict pregnancy, a child's sex, a zodiac year or a date of fulfillment.",
+      "line_rationales_en": [
+        "Yin and yang express a traditional framework of complementary order.",
+        "The verse values the meeting of two lives without certifying a destined partner.",
+        "Dragon and snake are retained as traditional time-cycle imagery without assigning dates.",
+        "The bear dream is an old family blessing; 叶 is not translated as leaves."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://dict.revised.moe.edu.tw/dictView.jsp?ID=112978&la=0&powerMode=0"
+      ],
+      "expected_anchor_hash": "f2ce57ae2a93ddea4a10079745bccaa2881c52dcaacd0bfcdb92ccd91c12441b"
+    },
+    {
+      "number": 3,
+      "verse_en": [
+        "Back and forth, braving wind and rain;",
+        "Toiling without rest, like a swallow.",
+        "Mud is carried in until a nest takes shape,",
+        "Only for it to crumble back to mud."
+      ],
+      "allusion_en": "The title concerns a general of the state of Yan defending Liaocheng. Separately, the verse compares exhausting, unsuccessful effort to a swallow building a nest that later collapses; Yan is a state name, not a description of a swallow-like general.",
+      "core_meaning_en": "The collapsing nest preserves the poem's difficult warning about exhausting effort that fails to produce lasting results. Examine the method, circumstances and foundations before merely working harder; this is a cultural reflection, not a verdict that every effort or future attempt must fail.",
+      "line_rationales_en": [
+        "Repeated travel through wind and rain conveys hard, recurring effort.",
+        "The swallow is the verse's bird metaphor, distinct from the state of Yan in the title.",
+        "Carried mud gradually forms a nest; no extra rebuilding episode is invented.",
+        "The nest returns to mud, preserving the cycle of effort and collapse."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.lungshan.org.tw/lungshan/eBooks/025.pdf#page=8"
+      ],
+      "expected_anchor_hash": "4d95379af4bd1c061097a9647e9427f3eed04858716d39e958c80240be997826"
+    },
+    {
+      "number": 14,
+      "verse_en": [
+        "Like a crane released from its cage,",
+        "Freed from its bonds, it finds paths opening everywhere.",
+        "North, south, east and west lie open;",
+        "Free to rise into the highest skies."
+      ],
+      "allusion_en": "The title recalls Guan Zhong receiving favorable treatment from Duke Huan of Qi, with the account moving from confinement toward recognition. The crane is a Chinese cultural image of release and possibility; further details of the ceremonial treatment require source checking and should not be invented.",
+      "core_meaning_en": "The traditional commentary describes difficulty followed by more favorable circumstances. The freed crane invites reflection on loosening constraints and how to use greater freedom with direction and preparation; its open skies do not guarantee that all obstacles or personal difficulties will disappear.",
+      "line_rationales_en": [
+        "Release from a cage is the central image, without importing an angelic figure.",
+        "Bonds loosen and routes open; this describes the poem's imagery.",
+        "The four directions expand the sense of freedom.",
+        "High skies express possibility and scope, without adding fulfillment of every aspiration."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [],
+      "expected_anchor_hash": "9706955204b1a538a43c6665bff19476e8c8a2a74a7bce1201fa3d1cff80e606"
+    },
+    {
+      "number": 29,
+      "verse_en": [
+        "When the treasured sword is drawn, its brilliance shines;",
+        "Within its case, dust has not dimmed its worth.",
+        "A patron lifts it up with their own hands;",
+        "It is fit to offer protection; there is no need for doubt."
+      ],
+      "allusion_en": "The title recalls Baili Xi, whose abilities were recognized by Duke Mu of Qin. The treasured sword represents ability brought into use through recognition and support; it does not guarantee that a benefactor will appear.",
+      "core_meaning_en": "The traditional reading is favorable about ability being recognized and put to use. Reflect on preparation, opportunities to show your work and fair support; the sword's protective role is a poetic image, not a recommendation to carry a weapon or resolve a dispute through force, and 勿疑 means do not doubt rather than do not hurry.",
+      "line_rationales_en": [
+        "Drawing the treasured sword makes its brilliance visible.",
+        "Storage and dust have not erased its value.",
+        "A patron's own hands convey recognition and support rather than hereditary nobility.",
+        "The line affirms the sword's protective usefulness and removes doubt; it does not mention haste."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://dict.revised.moe.edu.tw/dictView.jsp?ID=14224&la=0&powerMode=0"
+      ],
+      "expected_anchor_hash": "5fc87885f4eb85f71ac5093bed917ad8167c6c34e81a86d8649c9eb2c2312b8d"
+    },
+    {
+      "number": 44,
+      "verse_en": [
+        "Against an equal opponent, keep your strategy concealed;",
+        "Among the black and white pieces, the game remains undecided.",
+        "To know who will win or lose in the end,",
+        "Look to the timely move that takes the initiative."
+      ],
+      "allusion_en": "The title recalls Zhou Yu at the Battle of Red Cliffs, connecting strategy with timing. The verse uses a board-game image rather than a literal battlefield; the temple journal discusses Go or Chinese chess, and the image does not justify manipulating people.",
+      "core_meaning_en": "The outcome remains open, so judgment, timing and an appropriate initiative matter more than anxious guessing. Concealing a strategy belongs to the poem's competitive image; it does not mean that acting first guarantees victory, that haste is wise, or that relationships must have winners and losers.",
+      "line_rationales_en": [
+        "An evenly matched opponent calls for strategy whose intention is not fully revealed.",
+        "Black and white pieces preserve the board-game image and the undecided outcome.",
+        "The verse asks about the eventual result rather than announcing it.",
+        "The first effective move depends on timing; initiative is not a guarantee of victory."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.lungshan.org.tw/lungshan/eBooks/066.pdf"
+      ],
+      "expected_anchor_hash": "97c03fb10438efdb23972906e3129867f3747daa76f8c85d099ed9229aeaab74"
+    },
+    {
+      "number": 47,
+      "verse_en": [
+        "Flowers added to brocade make its beauty brighter;",
+        "Favorable fortune brings livelihood and advancement together.",
+        "Do not be surprised that public distinction comes late;",
+        "One success in the examinations carries the name far and wide."
+      ],
+      "allusion_en": "The official journal's title names Gao Dafu, referring to the Tang poet Gao Shi, whose courtesy name was Dafu. Its account uses late recognition to discuss preparation and opportunity; the title's age of fifty is not a fixed age at which a visitor will succeed.",
+      "core_meaning_en": "This auspicious poem offers encouragement about late recognition, using the historical language of livelihood, advancement and examination success. Value preparation and accumulated work without treating the image of passing an examination as a guarantee of exam results, career advancement or fame.",
+      "line_rationales_en": [
+        "Flowers enrich existing brocade, preserving the concrete image of added beauty.",
+        "The paired traditional symbols express livelihood and advancement rather than literal horses.",
+        "Late public distinction is not a reason for surprise or dismissal.",
+        "登科 retains the examination background; the line is a poetic image, not an individual result forecast."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.lungshan.org.tw/lungshan/eBooks/069.pdf#page=5"
+      ],
+      "expected_anchor_hash": "9a59980ac4cadea42d4db5a23170ac5bfe122bf2941045ac9ed27ab32e0f128e"
+    },
+    {
+      "number": 93,
+      "verse_en": [
+        "Rain weighs down the feathers of the mythical phoenix birds;",
+        "For now, even sparrows may treat them with contempt.",
+        "Then, one day, the clouds part and the sky clears;",
+        "They can shake out their wings once more."
+      ],
+      "allusion_en": "The title recalls Duke Yi of Wei favoring cranes, a story commonly read as a warning about misplaced favoritism. The verse instead depicts rain-soaked luan and feng, Chinese mythical phoenix birds; these distinct images should not be merged with the cranes or with a Western phoenix's rebirth in fire.",
+      "core_meaning_en": "The traditional commentary describes difficulty before improvement and counsels restraint for the present. Wet feathers suggest a temporary setback rather than erased worth, but the image does not guarantee recovery on a schedule or justify classifying real people as inherently superior, inferior or malicious.",
+      "line_rationales_en": [
+        "Rain temporarily weighs down the mythical birds' feathers.",
+        "The sparrows' contempt belongs to the traditional poetic contrast, not a classification of actual people.",
+        "The sky clearing supplies a change of circumstances in the poem.",
+        "Shaking out wings restores their bearing; a further promise to soar to success is not added."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [],
+      "expected_anchor_hash": "d975e926d6af7012e0b2e99e4571585f8c58293b3311068b776c134a987dde5c"
+    },
+    {
+      "number": 100,
+      "verse_en": [
+        "Now drawn east, now drawn west, unable to settle on a direction;",
+        "Telling the matter to everyone only deepens the confusion.",
+        "Climbing the mountain, yet finding no immortal to consult;",
+        "Better to return and rest, setting the matter aside for now."
+      ],
+      "allusion_en": "The title belongs to the literary tradition of the Chu kings and the goddess of Wushan. In the framing of Gaotang fu, King Xiang hears an account of a former king's dream; this should not be presented as a historical encounter experienced by King Xiang.",
+      "core_meaning_en": "Traditionally cautionary about directionless striving and repeated questioning, this final, hundredth lot in the collection can prompt a pause to clarify facts and uncertainties. It does not say that seeking appropriate help is harmful, that questioning must stop forever, or that all future actions will fail; the source's unlisted grade remains unlisted.",
+      "line_rationales_en": [
+        "Alternating directions conveys indecision rather than a travel instruction.",
+        "Repeatedly telling everyone the matter adds confusion; appropriate help is not ruled out.",
+        "The search for an immortal fails to supply the desired answer.",
+        "Returning to rest is a pause for the present, not a permanent ban on asking questions."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://zh.wikisource.org/wiki/高唐賦"
+      ],
+      "expected_anchor_hash": "cafa9aa5982eba686f998ff36aed0ae93071067e63a0a4d4b9894a6b97ec1404"
+    },
+    {
+      "number": 2,
+      "verse_en": [
+        "The great fish remains in rivers and lakes, not yet transformed;",
+        "Not yet free to rise above the blue waves.",
+        "One day, transformed, it rises in splendor,",
+        "Leaping through the Dragon Gate in a single bound."
+      ],
+      "allusion_en": "In the cited account from Investiture of the Gods, King Wen visits Jiang Ziya while he is fishing. Separately, the verse's great-fish and Dragon Gate imagery expresses waiting for transformation; the original word 鯨魚 is preserved in Chinese and is not silently replaced with carp.",
+      "core_meaning_en": "The traditional commentary emphasizes patience and waiting for suitable conditions. Preparation and learning can accompany waiting; the poem's imagined transformation and leap do not promise that a particular visitor's success will inevitably arrive.",
+      "line_rationales_en": [
+        "Rivers and lakes preserve 江湖; the great fish remains untransformed.",
+        "The fish cannot yet rise beyond the blue waves.",
+        "The poem imagines a later transformation in appearance and stature.",
+        "The Dragon Gate image expresses a dramatic change without guaranteeing a visitor's outcome."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://www.lungshan.org.tw/lungshan/eBooks/024.pdf#page=8"
+      ],
+      "expected_anchor_hash": "1f79ddaf8e5cf1241ac6884e4e98bfd41664d414e0519365e947e3a1eb8a494f"
+    },
+    {
+      "number": 24,
+      "verse_en": [
+        "Neither ties with neighbors nor a settled home take shape;",
+        "Like bubbles and fallen blossoms, hopes fail to hold.",
+        "A ruler's favor offers little support;",
+        "In the end, affairs lie tangled like hemp."
+      ],
+      "allusion_en": "The title recalls Wen Zhong not following Fan Li's advice; Fan Shaobo in the title refers to Fan Li. This account raises questions about power, reliance and room to withdraw, but its historical outcome should not be imposed on a modern employer or relationship.",
+      "core_meaning_en": "The traditional reading is cautionary about unstable support, tangled affairs and waiting rather than forcing progress. Clarify facts, responsibilities and boundaries without assuming that all people are untrustworthy; the second line's wording remains unresolved, so its bubbles-and-blossoms reading is provisional rather than a certified classical gloss.",
+      "line_rationales_en": [
+        "The line depicts difficulty forming settled neighborhood and household relations.",
+        "The present rendering follows the supplied modern explanation of fleeting bubbles and blossoms; the syntax of 水泡痴人 remains unresolved.",
+        "A ruler's favor names a relationship of power and dependence, not help in general.",
+        "Tangled hemp retains the concrete image of difficult, confused affairs."
+      ],
+      "provisional": true,
+      "uncertainty_note_zh": "暫譯：第二句「水泡痴人」的句法與古義仍待核對廟方中文原件或合適的解籤者；此處依現有白話作意譯。",
+      "uncertainty_note_en": "Provisional: the syntax and classical sense of 水泡痴人 in line 2 await checking against the temple's Chinese original or a qualified interpreter. This rendering follows the currently supplied modern Chinese explanation.",
+      "review_sources": [],
+      "expected_anchor_hash": "75b860cb20c0b4a2785d718891218dd8a9454427ea4988b6defd3b06c357378b"
+    },
+    {
+      "number": 61,
+      "verse_en": [
+        "By day, reciting poems; beneath the moon, singing;",
+        "At each gathering, sharing laughter and play.",
+        "When people meet, their delight is hard to hide;",
+        "Cheers and lilting refrains rise together."
+      ],
+      "allusion_en": "The title recalls an army attendant who persuaded the Yan commander to release the king of Zhao and brought the king home. This account of persuasion and return is distinct from the poem's festive gathering.",
+      "core_meaning_en": "The traditional reading is auspicious about shared enjoyment and gathering. The verse can invite participation, expression and room for others' feelings; its festive setting is not a guarantee that every matter will go well, nor a demand to conceal distress behind cheerfulness.",
+      "line_rationales_en": [
+        "Reciting poems does not necessarily mean composing new poetry.",
+        "Participation in laughter and play conveys a festive occasion without inventing a spree.",
+        "Delight becomes visible when people gather; the verse does not specify that all are friends.",
+        "The final vocables are rendered as communal cheers and refrains, without inventing a field or location."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [
+        "https://zh.wikisource.org/wiki/史記/卷089"
+      ],
+      "expected_anchor_hash": "13cef595a1627986f740fec2b7318ed65840fb43776b785d0b54ccd98022589e"
+    },
+    {
+      "number": 78,
+      "verse_en": [
+        "Cold water is poured over a white expanse of snow;",
+        "Neither cold nor hot, a temperate coolness remains.",
+        "To make one's way in the world, little else is needed:",
+        "A single well-honed skill held within."
+      ],
+      "allusion_en": "The title recalls Qin Mi answering Zhang Wen's challenging questions with learning and quick wit, as told in the Three Kingdoms literary tradition. In this reading, the encounter illustrates knowledge put to use rather than a promise of personal victory; the literary account is not presented as a fully authenticated historical record.",
+      "core_meaning_en": "The supplied Chinese explanation links a measured attitude with a practiced skill, while the traditional commentary describes steady, favorable conditions. The precise first-line image remains uncertain: do not invent a physical explanation of cold water melting snow, add tricks or schemes to line 3, or treat the verse as proof of guaranteed success.",
+      "line_rationales_en": [
+        "The water-and-snow image is retained conservatively; the precise sense of 白雪洋 remains unverified.",
+        "The line describes a temperate state; a modern lesson about balance belongs in commentary.",
+        "The line leads toward having a dependable skill, without introducing tricks or schemes.",
+        "An inwardly held, well-practiced skill supplies the poem's concrete resource."
+      ],
+      "provisional": true,
+      "uncertainty_note_zh": "暫譯：第一句「白雪洋」的具體意象仍待核對廟方中文原件與解說來源；目前保留水與雪的表面意象，不補寫物理機制。",
+      "uncertainty_note_en": "Provisional: the precise image of 白雪洋 in line 1 awaits verification against the temple's Chinese original and an appropriate explanatory source. The rendering retains water and snow without inventing a physical mechanism.",
+      "review_sources": [
+        "https://zh.wikisource.org/wiki/三國演義/第086回"
+      ],
+      "expected_anchor_hash": "19b343d32e8d4096454fe7311a622fb2655a0badbda7a8d3733192f83f760626"
+    },
+    {
+      "number": 97,
+      "verse_en": [
+        "Moonlight in the garden sets sparse shadows trembling;",
+        "It seems as though fine jade covers the ground.",
+        "Again and again, children try to gather it,",
+        "Not knowing that no gathering can make it theirs."
+      ],
+      "allusion_en": "The title recalls Deng Tong's wealth under a ruler's favor and its loss after his position changed. Alongside the moonlight mistaken for jade, this account raises questions about unstable outward abundance; it does not prove that poverty and wealth are wholly predetermined.",
+      "core_meaning_en": "The poem distinguishes what looks valuable from what can actually be possessed. It invites reflection on whether effort is being spent pursuing an appearance rather than a realizable goal, without claiming that effort is useless or wealth is entirely predetermined; the traditional caution against grasping is preserved.",
+      "line_rationales_en": [
+        "Moonlight and sparse moving shadows establish the visual scene.",
+        "The ground only appears to be covered with precious jade.",
+        "幾度 preserves the children's repeated attempts to collect what they see.",
+        "Light and shadow cannot be gathered as jade; failure is specific to this mistaken object, not all effort."
+      ],
+      "provisional": false,
+      "uncertainty_note_zh": "",
+      "uncertainty_note_en": "",
+      "review_sources": [],
+      "expected_anchor_hash": "8a3845c370ce2b8af3d79d797af15fc0c2abe48cdfdff2f2586c0ad730af76bc"
+    }
+  ]
+}

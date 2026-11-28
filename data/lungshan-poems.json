@@ -143,12 +143,12 @@
         "從教一躍禹門過"
       ],
       "translation_en": [
-        "A mighty fish waits in the waters, its transformation still to come.",
-        "For now, it cannot rise above the waves.",
-        "In time, its hidden strength may take a new form.",
-        "Then comes the imagined leap through the Dragon Gate."
+        "The great fish remains in rivers and lakes, not yet transformed;",
+        "Not yet free to rise above the blue waves.",
+        "One day, transformed, it rises in splendor,",
+        "Leaping through the Dragon Gate in a single bound."
       ],
-      "translation_status": "Context-informed editorial English draft, revised 2026-11-22; bilingual and temple-practitioner review pending",
+      "translation_status": "AI editorial English revision, 2026-11-29; bilingual and temple-practitioner review pending",
       "figures": [
         "姜尚",
         "周文王"
@@ -156,7 +156,7 @@
       "related_allusions": [],
       "allusion_summary_zh": "文章採《封神榜》的文王訪姜子牙故事；垂釣與魚躍禹門呈現等待時機。",
       "temple_commentary_summary_zh": "眼前停滯未必是終局；可把等待當作培養能力的時期。",
-      "cultural_note_en": "The journal uses a literary story of King Wen meeting Jiang Ziya. The fish and Dragon Gate imagery expresses readiness and change.",
+      "cultural_note_en": "In the cited account from Investiture of the Gods, King Wen visits Jiang Ziya while he is fishing. Separately, the verse's great-fish and Dragon Gate imagery expresses waiting for transformation; the original word 鯨魚 is preserved in Chinese and is not silently replaced with carp.",
       "topic_tags": [
         "career",
         "study"
@@ -198,7 +198,7 @@
         "跨過禹門的形象，表達等待後的轉化。"
       ],
       "plain_meaning_zh": "大魚與禹門把「尚未成熟」和「可能轉變」放在一起。傳統籤解強調忍耐，白話可理解為先蓄積能力、觀察條件，而不是一再催促結果。等待也可以包含學習與準備；詩中的日後躍升不等於確定會發生的承諾。",
-      "plain_meaning_en": "The fish has potential but has not reached the moment of transformation. Traditional commentary emphasizes patience. This can mean developing skills and observing conditions while waiting, rather than repeatedly forcing an outcome. The imagined leap expresses possibility, not a guaranteed future promotion or breakthrough.",
+      "plain_meaning_en": "The traditional commentary emphasizes patience and waiting for suitable conditions. Preparation and learning can accompany waiting; the poem's imagined transformation and leap do not promise that a particular visitor's success will inevitably arrive.",
       "reflections_zh": [
         "哪些條件尚未具備？",
         "等待期間，我能累積哪一項能力？"
@@ -242,11 +242,18 @@
       "text_notes_en": "",
       "text_variants": [],
       "close_translation_en": [
-        "The great fish, not yet transformed, stays in the waters.",
-        "It cannot yet rise above the blue waves.",
-        "Another day may reveal a striking change.",
-        "Then it may leap beyond the Dragon Gate."
-      ]
+        "The great fish remains in rivers and lakes, not yet transformed;",
+        "Not yet free to rise above the blue waves.",
+        "One day, transformed, it rises in splendor,",
+        "Leaping through the Dragon Gate in a single bound."
+      ],
+      "editorial_revision": {
+        "id": "editorial-2026-11-29-r1",
+        "method": "AI editorial review with targeted source checks; not human certification",
+        "provisional": false,
+        "uncertainty_note_zh": "",
+        "uncertainty_note_en": ""
+      }
     },
     {
       "id": "lungshan-guanyin-100-003",
@@ -263,12 +270,12 @@
         "到頭疊壞復成泥"
       ],
       "translation_en": [
-        "Through wind and rain, you hurry out and back again.",
-        "Like a swallow building its nest, you tire yourself with ceaseless work.",
-        "Bit by bit, the mud you carry becomes a home.",
-        "Yet the nest gives way, and all is mud once more."
+        "Back and forth, braving wind and rain;",
+        "Toiling without rest, like a swallow.",
+        "Mud is carried in until a nest takes shape,",
+        "Only for it to crumble back to mud."
       ],
-      "translation_status": "Context-informed editorial English draft, revised 2026-11-22; bilingual and temple-practitioner review pending",
+      "translation_status": "AI editorial English revision, 2026-11-29; bilingual and temple-practitioner review pending",
       "figures": [
         "燕將（未具名）",
         "魯仲連",
@@ -277,7 +284,7 @@
       "related_allusions": [],
       "allusion_summary_zh": "文章引《資治通鑑》說燕將困守聊城、猶豫不決，並以燕子築巢比喻徒勞。",
       "temple_commentary_summary_zh": "官方季刊以燕子築巢後又毀壞說明徒勞之感，並借聊城燕將的猶疑，提醒看清局勢、及時調整，避免困在反覆耗力的處境。",
-      "cultural_note_en": "The swallow is a nest-builder whose repeated trips make tireless work visible. Here its mud nest collapses, so the image concerns effort without a secure foundation. The title separately concerns an unnamed commander from the ancient state of Yan at Liaocheng. Yan is a state name in the title; the swallow is the bird in the verse. The temple journal draws a lesson about recognizing circumstances and responding in time.",
+      "cultural_note_en": "The title concerns a general of the state of Yan defending Liaocheng. Separately, the verse compares exhausting, unsuccessful effort to a swallow building a nest that later collapses; Yan is a state name, not a description of a swallow-like general.",
       "topic_tags": [
         "general",
         "career"
@@ -319,7 +326,7 @@
         "巢最後卻崩塌為泥，呈現基礎不穩、努力難成持久成果的挫折。"
       ],
       "plain_meaning_zh": "燕子築巢又崩塌，呈現努力與成果不相稱的挫折。這不是斷定努力全無價值，而是提醒檢查方法、環境與基礎。若一直重做同一件事，值得先找出容易失敗的環節，再決定如何調整，避免只用更辛苦來回應問題。",
-      "plain_meaning_en": "The poem follows a swallow working through wind and rain to build a nest, only to see it collapse. It gives words to the frustration of working hard without a lasting result. Its useful invitation is to pause and check the foundations, the method, and the surrounding conditions before repeating the effort. A different approach or timely help may make that effort more sustainable.",
+      "plain_meaning_en": "The collapsing nest preserves the poem's difficult warning about exhausting effort that fails to produce lasting results. Examine the method, circumstances and foundations before merely working harder; this is a cultural reflection, not a verdict that every effort or future attempt must fail.",
       "reflections_zh": [
         "哪個環節讓成果反覆流失？",
         "我需要改變方法，還是尋求新的支持？"
@@ -370,11 +377,18 @@
         }
       ],
       "close_translation_en": [
-        "Through wind and rain, one goes and returns.",
-        "The weary body labors like a swallow.",
-        "Mud is carried until a nest takes shape.",
-        "At last the nest collapses back to earth."
-      ]
+        "Back and forth, braving wind and rain;",
+        "Toiling without rest, like a swallow.",
+        "Mud is carried in until a nest takes shape,",
+        "Only for it to crumble back to mud."
+      ],
+      "editorial_revision": {
+        "id": "editorial-2026-11-29-r1",
+        "method": "AI editorial review with targeted source checks; not human certification",
+        "provisional": false,
+        "uncertainty_note_zh": "",
+        "uncertainty_note_en": ""
+      }
     },
     {
       "id": "lungshan-guanyin-100-004",
@@ -391,12 +405,12 @@
         "更添福祿與兒孫"
       ],
       "translation_en": [
-        "A broken mirror is made whole again.",
-        "Partners find their way into married life anew.",
-        "The household enters a different chapter.",
-        "The closing wish is for a flourishing family and generations to come."
+        "A patterned bronze mirror, once broken, becomes whole again;",
+        "A woman seeks a husband again; a man enters marriage anew.",
+        "The household enters a changed and renewed chapter,",
+        "With wishes for blessings, prosperity, and generations to come."
       ],
-      "translation_status": "Context-informed editorial English draft, revised 2026-11-22; bilingual and temple-practitioner review pending",
+      "translation_status": "AI editorial English revision, 2026-11-29; bilingual and temple-practitioner review pending",
       "figures": [
         "馮道"
       ],
@@ -405,7 +419,7 @@
       ],
       "allusion_summary_zh": "籤題指馮道；文章明說詩意另借《荊釵記》中王十朋、錢玉蓮重聚的故事。",
       "temple_commentary_summary_zh": "破鏡重圓表達修復與更新；籤題與詩意典故不同，不能混為一談。",
-      "cultural_note_en": "The title concerns Feng Dao, while the journal explains the verse through the reunion in The Thorn Hairpin. These are distinct allusions.",
+      "cultural_note_en": "The title refers to Feng Dao, known as the Elder of Changle. Separately, the temple journal explains the verse through Wang Shipeng and Qian Yulian's reunion in Jingchai ji (The Thorn Hairpin); these are distinct allusions.",
       "topic_tags": [
         "relationship",
         "general"
@@ -447,7 +461,7 @@
         "後兩句以福祿子孫寄託重建後的希望。"
       ],
       "plain_meaning_zh": "破鏡重圓的意象指向修復與重新開始，也承認重建往往伴隨改變。讀到婚姻文字時，可以思考關係是否具備互信、溝通與雙方意願，不能據此推定某人一定回頭。詩末的祝願表達對新生活的期望，而非生育或家庭結果的預告。",
-      "plain_meaning_en": "The repaired mirror suggests renewal that may require a changed arrangement, not a simple return to the past. In relationships, consider mutual willingness, trust, and communication. The hopeful household imagery does not establish that a particular person will return or that any family outcome is assured.",
+      "plain_meaning_en": "The repaired mirror suggests restoration and a new beginning that may involve changed circumstances. Read the household's blessings as wishes, while reflecting on mutual willingness, trust and communication; the poem does not guarantee reconciliation, wealth, childbirth or a particular family outcome.",
       "reflections_zh": [
         "我希望修復的是關係，還是過去的樣子？",
         "雙方願意為新的相處方式做什麼？"
@@ -491,11 +505,18 @@
       "text_notes_en": "",
       "text_variants": [],
       "close_translation_en": [
-        "The broken patterned mirror becomes whole again.",
-        "Woman and man each enter marriage anew.",
-        "From this point, the household takes a different shape.",
-        "The poem imagines renewed blessings across generations."
-      ]
+        "A patterned bronze mirror, once broken, becomes whole again;",
+        "A woman seeks a husband again; a man enters marriage anew.",
+        "The household enters a changed and renewed chapter,",
+        "With wishes for blessings, prosperity, and generations to come."
+      ],
+      "editorial_revision": {
+        "id": "editorial-2026-11-29-r1",
+        "method": "AI editorial review with targeted source checks; not human certification",
+        "provisional": false,
+        "uncertainty_note_zh": "",
+        "uncertainty_note_en": ""
+      }
     },
     {
       "id": "lungshan-guanyin-100-005",
@@ -1603,15 +1624,15 @@
         "直上高空，寄託開展與自主的願望。"
       ],
       "translation_en": [
-        "Like a crane released from its cage, you find room to move.",
-        "The bonds that held you loosen.",
-        "Paths open in every direction.",
-        "And the sky invites you to spread your wings."
+        "Like a crane released from its cage,",
+        "Freed from its bonds, it finds paths opening everywhere.",
+        "North, south, east and west lie open;",
+        "Free to rise into the highest skies."
       ],
       "plain_meaning_zh": "出籠的鶴讓人看見限制之外的可能。這首適合思考哪些障礙正在鬆動，以及自己如何使用增加的空間。自由仍需要方向與準備；解除一項限制，也不等於所有事情都沒有阻力。把願望轉成可行選擇，比只等待「飛升」更踏實。",
-      "plain_meaning_en": "The freed crane reveals possibilities beyond a former restriction. Notice which barriers are changing and how you might use greater room to act. Freedom still needs direction and preparation. The release of one constraint does not erase every difficulty; translate the expansive image into realistic choices.",
+      "plain_meaning_en": "The traditional commentary describes difficulty followed by more favorable circumstances. The freed crane invites reflection on loosening constraints and how to use greater freedom with direction and preparation; its open skies do not guarantee that all obstacles or personal difficulties will disappear.",
       "allusion_summary_zh": "籤題以管仲獲齊桓公禮遇的敘事，呼應身分由受困到受重用的變化。三熏三沐是隆重禮遇的傳述，不能據此推斷個人必有同樣的戲劇性際遇。",
-      "cultural_note_en": "The title links Guan Zhong's reception by Duke Huan to a shift from constraint to recognition. The repeated ceremonial preparation belongs to the received tale. It frames the theme of release without predicting a similarly dramatic reversal in the reader's life.",
+      "cultural_note_en": "The title recalls Guan Zhong receiving favorable treatment from Duke Huan of Qi, with the account moving from confinement toward recognition. The crane is a Chinese cultural image of release and possibility; further details of the ceremonial treatment require source checking and should not be invented.",
       "reflections_zh": [
         "哪一項限制已經改變？",
         "如果多了選擇空間，我最想朝哪裡走？"
@@ -1625,7 +1646,7 @@
         "career"
       ],
       "topic_tag_status": "Editorial reflection themes, not temple predictions",
-      "translation_status": "Context-informed editorial English draft, revised 2026-11-22; bilingual and temple-practitioner review pending",
+      "translation_status": "AI editorial English revision, 2026-11-29; bilingual and temple-practitioner review pending",
       "traditional_explanation": "從心無慮，遠達亨衢，道心自在，任意所如。\n此籤白鶴沖霄之象，凡事先憂後吉。",
       "traditional_explanation_provenance": {
         "url": "https://www.pdways.com/qian/guanyin/14/",
@@ -1690,10 +1711,17 @@
       ],
       "close_translation_en": [
         "Like a crane released from its cage,",
-        "It sheds its bonds and finds open paths.",
-        "North, south, east, and west no longer bar the way.",
-        "It may rise toward the highest reaches of the sky."
-      ]
+        "Freed from its bonds, it finds paths opening everywhere.",
+        "North, south, east and west lie open;",
+        "Free to rise into the highest skies."
+      ],
+      "editorial_revision": {
+        "id": "editorial-2026-11-29-r1",
+        "method": "AI editorial review with targeted source checks; not human certification",
+        "provisional": false,
+        "uncertainty_note_zh": "",
+        "uncertainty_note_en": ""
+      }
     },
     {
       "id": "lungshan-guanyin-100-015",
@@ -2361,15 +2389,15 @@
         "夢熊羆借古代祝頌語描寫團圓。"
       ],
       "translation_en": [
-        "Heaven's order brings complementary forces into harmony.",
-        "Marriage becomes an image of a meaningful joining.",
-        "Dragon and snake evoke the right season for change.",
-        "A dream of bears adds an ancient wish for family joy."
+        "Yin and yang come together within heaven's order;",
+        "Marriage joins two lives, no mere chance meeting.",
+        "Dragon and snake evoke the turning cycles of time;",
+        "Dreams of bears carry an old wish for family joy."
       ],
       "plain_meaning_zh": "陰陽道合的主題是關係與條件之間的協調。可用它思考合作是否互補、彼此需求能否被尊重，以及怎樣建立共同生活的秩序。「熊羆叶夢」是古代生育祝頌，龍蛇也是傳統時序意象，都不能用來預測懷孕、性別或應驗日期。",
-      "plain_meaning_en": "The central theme is harmony between complementary conditions and people. Consider whether cooperation respects different needs and creates a workable shared rhythm. The bear dream belongs to ancient family blessing, while dragon and snake evoke traditional timing. Neither supplies evidence for pregnancy, a child's sex, or a promised date.",
+      "plain_meaning_en": "The traditional reading is auspicious about harmony and complementary relationships. It can prompt reflection on cooperation, respect and shared life, without treating marriage as predetermined or using the bear-dream and dragon-and-snake images to predict pregnancy, a child's sex, a zodiac year or a date of fulfillment.",
       "allusion_summary_zh": "籤題借邵雍研究陰陽的形象談秩序與配合。「熊羆叶夢」連結古代夢兆與家族延續的文化；今日閱讀宜理解其時代背景，不沿用其中的性別偏好與預測。",
-      "cultural_note_en": "The title invokes Shao Yong's association with yin-yang thought. The bear dream carries older ideas about dreams and family continuity. Understanding that cultural setting need not mean adopting its gender preferences or treating it as a method for predicting births.",
+      "cultural_note_en": "The title recalls Shao Yong's study of yin and yang, while the verse uses images of harmony, marriage and family continuity. In older Chinese tradition, dreams of bears were associated with wishes for a son's birth; this historical symbolism is not a prediction of pregnancy or a child's sex, nor an endorsement of a preference for sons.",
       "reflections_zh": [
         "我們各自的需求有被看見嗎？",
         "怎樣的分工能讓合作更協調？"
@@ -2383,7 +2411,7 @@
         "general"
       ],
       "topic_tag_status": "Editorial reflection themes, not temple predictions",
-      "translation_status": "Context-informed editorial English draft, revised 2026-11-22; bilingual and temple-practitioner review pending",
+      "translation_status": "AI editorial English revision, 2026-11-29; bilingual and temple-practitioner review pending",
       "traditional_explanation": "營謀皆遂，婚姻孕男，資財積聚，更吉田蠶。\n此籤陰陽道合之象，凡事和合大吉。",
       "traditional_explanation_provenance": {
         "url": "https://www.pdways.com/qian/guanyin/21/",
@@ -2422,11 +2450,18 @@
       "text_notes_en": "",
       "text_variants": [],
       "close_translation_en": [
-        "The ways of yin and yang meet within heaven's order.",
-        "Marriage is pictured as more than a passing encounter.",
-        "Dragon and snake suggest a turning season.",
-        "The dream of bears completes a wish for reunion."
-      ]
+        "Yin and yang come together within heaven's order;",
+        "Marriage joins two lives, no mere chance meeting.",
+        "Dragon and snake evoke the turning cycles of time;",
+        "Dreams of bears carry an old wish for family joy."
+      ],
+      "editorial_revision": {
+        "id": "editorial-2026-11-29-r1",
+        "method": "AI editorial review with targeted source checks; not human certification",
+        "provisional": false,
+        "uncertainty_note_zh": "",
+        "uncertainty_note_en": ""
+      }
     },
     {
       "id": "lungshan-guanyin-100-022",
@@ -2680,15 +2715,15 @@
         "結果像亂麻，難以理清。"
       ],
       "translation_en": [
-        "Neither your surroundings nor your household feels settled.",
-        "Bubbles vanish, and blossoms drift away.",
-        "Support from someone powerful may be hard to secure.",
-        "The matter remains tangled, like a skein of hemp."
+        "Neither ties with neighbors nor a settled home take shape;",
+        "Like bubbles and fallen blossoms, hopes fail to hold.",
+        "A ruler's favor offers little support;",
+        "In the end, affairs lie tangled like hemp."
       ],
       "plain_meaning_zh": "亂麻與易逝的水泡提醒人檢查依靠是否穩固。若把希望全寄託在他人的好感或承諾，處境可能更難掌握。可先釐清事實、責任與界線，減少無益的爭論，再處理最需要整理的一件事；這不是要求疏遠所有人或猜疑別人的動機。",
-      "plain_meaning_en": "Tangled hemp and fleeting bubbles question the stability of one's supports. Relying entirely on another person's favor can leave needs and responsibilities unclear. Clarify facts and boundaries, reduce unproductive argument, and address one concrete issue. The verse does not require distrust of everyone or speculation about hidden motives.",
+      "plain_meaning_en": "The traditional reading is cautionary about unstable support, tangled affairs and waiting rather than forcing progress. Clarify facts, responsibilities and boundaries without assuming that all people are untrustworthy; the second line's wording remains unresolved, so its bubbles-and-blossoms reading is provisional rather than a certified classical gloss.",
       "allusion_summary_zh": "籤題借文種未採納范蠡提醒的故事，呈現功業、權力與退路之間的問題。它提供對依賴與忠告的反思，不宜將君臣間的歷史結局直接套用到現代職場或關係。",
-      "cultural_note_en": "The title recalls Wen Zhong and Fan Li to raise questions about achievement, power, and alternatives. It offers a frame for examining reliance and advice. The outcome of an ancient ruler-minister relationship should not be imposed on a contemporary workplace or personal bond.",
+      "cultural_note_en": "The title recalls Wen Zhong not following Fan Li's advice; Fan Shaobo in the title refers to Fan Li. This account raises questions about power, reliance and room to withdraw, but its historical outcome should not be imposed on a modern employer or relationship.",
       "reflections_zh": [
         "我把哪些希望放在無法掌控的承諾上？",
         "哪一件事可以先釐清責任與界線？"
@@ -2702,7 +2737,7 @@
         "relationship"
       ],
       "topic_tag_status": "Editorial reflection themes, not temple predictions",
-      "translation_status": "Context-informed editorial English draft, revised 2026-11-22; bilingual and temple-practitioner review pending",
+      "translation_status": "AI editorial English revision, 2026-11-29; bilingual and temple-practitioner review pending",
       "traditional_explanation": "是非莫說，事須仔細，正理存心，不傷於己。\n此籤痴人喪德之象，凡事守舊待時。",
       "traditional_explanation_provenance": {
         "url": "https://www.pdways.com/qian/guanyin/24/",
@@ -2754,11 +2789,18 @@
         }
       ],
       "close_translation_en": [
-        "Neither neighborhood nor home feels settled.",
-        "Fleeting bubbles and fallen blossoms mirror confusion.",
-        "Favor from those above offers uncertain support.",
-        "In the end, affairs remain tangled like hemp."
-      ]
+        "Neither ties with neighbors nor a settled home take shape;",
+        "Like bubbles and fallen blossoms, hopes fail to hold.",
+        "A ruler's favor offers little support;",
+        "In the end, affairs lie tangled like hemp."
+      ],
+      "editorial_revision": {
+        "id": "editorial-2026-11-29-r1",
+        "method": "AI editorial review with targeted source checks; not human certification",
+        "provisional": true,
+        "uncertainty_note_zh": "暫譯：第二句「水泡痴人」的句法與古義仍待核對廟方中文原件或合適的解籤者；此處依現有白話作意譯。",
+        "uncertainty_note_en": "Provisional: the syntax and classical sense of 水泡痴人 in line 2 await checking against the temple's Chinese original or a qualified interpreter. This rendering follows the currently supplied modern Chinese explanation."
+      }
     },
     {
       "id": "lungshan-guanyin-100-025",
@@ -3205,15 +3247,15 @@
         "詩以防身寫出工具終能發揮用途。"
       ],
       "translation_en": [
-        "A treasured sword shines as it is drawn from its case.",
-        "The dust of waiting has not diminished its worth.",
-        "A discerning person lifts it into view.",
-        "Its strength can now be put to its intended use."
+        "When the treasured sword is drawn, its brilliance shines;",
+        "Within its case, dust has not dimmed its worth.",
+        "A patron lifts it up with their own hands;",
+        "It is fit to offer protection; there is no need for doubt."
       ],
       "plain_meaning_zh": "寶劍出匣呈現能力被看見與適當運用。可思考自己準備了什麼、需要怎樣的展示機會，以及誰能給出具體而公允的評價。這首的力量在於讓積累找到用途，並非等待他人全權安排；「防身」也不應轉化為以武力處理衝突。",
-      "plain_meaning_en": "The sword emerging from its case represents ability becoming visible and useful. Consider your preparation, suitable opportunities to demonstrate it, and people who can offer fair evaluation. The emphasis is on giving accumulated capacity a purpose, not surrendering agency to a patron or resolving conflict through force.",
+      "plain_meaning_en": "The traditional reading is favorable about ability being recognized and put to use. Reflect on preparation, opportunities to show your work and fair support; the sword's protective role is a poetic image, not a recommendation to carry a weapon or resolve a dispute through force, and 勿疑 means do not doubt rather than do not hurry.",
       "allusion_summary_zh": "百里奚由困頓中獲秦穆公任用的故事，呼應人才被辨認。寶劍是價值與能力的比喻；故事與詩意能提示賞識的重要，卻不保證必有人前來提拔。",
-      "cultural_note_en": "The title recalls Baili Xi being recognized by Duke Mu of Qin after hardship. The sword stands for capacity and value. Together, they highlight the importance of recognition without promising that someone will inevitably arrive to confer advancement.",
+      "cultural_note_en": "The title recalls Baili Xi, whose abilities were recognized by Duke Mu of Qin. The treasured sword represents ability brought into use through recognition and support; it does not guarantee that a benefactor will appear.",
       "reflections_zh": [
         "如何讓我的能力透過作品或行動被看見？",
         "我希望得到什麼具體回饋？"
@@ -3227,7 +3269,7 @@
         "study"
       ],
       "topic_tag_status": "Editorial reflection themes, not temple predictions",
-      "translation_status": "Context-informed editorial English draft, revised 2026-11-22; bilingual and temple-practitioner review pending",
+      "translation_status": "AI editorial English revision, 2026-11-29; bilingual and temple-practitioner review pending",
       "traditional_explanation": "寶劍出匣，光輝萬里，貴人指出，無不讚美。\n此籤寶劍出匣之象，凡事高人指出。",
       "traditional_explanation_provenance": {
         "url": "https://www.pdways.com/qian/guanyin/29/",
@@ -3273,11 +3315,18 @@
         }
       ],
       "close_translation_en": [
-        "A treasured sword shines as it leaves its case.",
-        "Dust within has not erased its worth.",
-        "A discerning hand lifts it into view.",
-        "Its purpose can now be served without hesitation."
-      ]
+        "When the treasured sword is drawn, its brilliance shines;",
+        "Within its case, dust has not dimmed its worth.",
+        "A patron lifts it up with their own hands;",
+        "It is fit to offer protection; there is no need for doubt."
+      ],
+      "editorial_revision": {
+        "id": "editorial-2026-11-29-r1",
+        "method": "AI editorial review with targeted source checks; not human certification",
+        "provisional": false,
+        "uncertainty_note_zh": "",
+        "uncertainty_note_en": ""
+      }
     },
     {
       "id": "lungshan-guanyin-100-030",
@@ -4263,15 +4312,15 @@
         "若只是徒耗精神，不如暫時停下來。"
       ],
       "translation_en": [
-        "An answer from far away is difficult to obtain.",
-        "Do not force events to fit the answer you desire.",
-        "Grinding an ordinary stone cannot make it a mirror.",
-        "Pause before spending more strength on an unsuitable method."
+        "News from far away is hard to obtain;",
+        "Do not force an outcome merely because you desire it.",
+        "Grinding stone in the hope of making a mirror",
+        "Only wastes your strength—pause for now."
       ],
       "plain_meaning_zh": "這首詩把重點放在方法是否有效，而不只是努力是否足夠。若目標依賴無法確認的消息，或做法根本不適合，增加投入也可能無益。可以先停下來檢查假設、接受資訊的限制，再決定什麼值得繼續。",
-      "plain_meaning_en": "Effort alone cannot make every method suitable. The impossible mirror asks whether the approach can actually produce the desired result. If your hope depends on inaccessible information or an untested assumption, pause to reassess it. The poem encourages recognizing limits rather than interpreting every setback as personal failure.",
+      "plain_meaning_en": "Traditionally cautionary, this poem questions whether a method can work, rather than simply asking for more effort. Where information is uncertain or the approach is unsuitable, pause and reassess; a pause does not promise later success, and the caution does not establish inevitable personal failure.",
       "allusion_summary_zh": "籤題借禰衡被轉送至黃祖處的三國敘事，牽涉才氣、人際衝突與處境。本站不把人物遭遇當成警告必然發生；詩中「磨石作鏡」更直接提示方法與目的的落差。",
-      "cultural_note_en": "The title invokes Mi Heng's passage between powerful patrons in Three Kingdoms narratives. His story concerns talent and conflict, but it does not determine a reader's fate. The clearest lesson comes from the poem's image of attempting an unsuitable transformation.",
+      "cultural_note_en": "The title recalls Mi Heng being sent to Huang Zu, a story involving talent, conflict and difficult circumstances. Separately, the verse's stone-and-mirror image warns against methods that cannot achieve their aim; the historical figure's fate is not a prediction for the visitor.",
       "reflections_zh": [
         "你目前的做法，為什麼應該能帶來想要的結果？",
         "有哪些無法確認的消息，正在佔用過多心力？"
@@ -4285,7 +4334,7 @@
         "study"
       ],
       "topic_tag_status": "Editorial reflection themes, not temple predictions",
-      "translation_status": "Context-informed editorial English draft, revised 2026-11-22; bilingual and temple-practitioner review pending",
+      "translation_status": "AI editorial English revision, 2026-11-29; bilingual and temple-practitioner review pending",
       "traditional_explanation": "千般用計，一旦皆空，心守舊，不必強求。\n此籤安靜守舊之象。",
       "traditional_explanation_provenance": {
         "url": "https://www.pdways.com/qian/guanyin/39/",
@@ -4324,11 +4373,18 @@
       "text_notes_en": "Title witnesses differ: Pdways 曹操遺禰衡投黃祖; Chance 姜女尋夫／曹操遣禰衡投黃祖. The archive mixes story traditions, which are not treated as interchangeable.",
       "text_variants": [],
       "close_translation_en": [
-        "News from the distant horizon is hard to obtain.",
-        "Do not force an answer to satisfy a private wish.",
-        "To grind a stone into a mirror",
-        "May spend your strength in vain; pause for a while."
-      ]
+        "News from far away is hard to obtain;",
+        "Do not force an outcome merely because you desire it.",
+        "Grinding stone in the hope of making a mirror",
+        "Only wastes your strength—pause for now."
+      ],
+      "editorial_revision": {
+        "id": "editorial-2026-11-29-r1",
+        "method": "AI editorial review with targeted source checks; not human certification",
+        "provisional": false,
+        "uncertainty_note_zh": "",
+        "uncertainty_note_en": ""
+      }
     },
     {
       "id": "lungshan-guanyin-100-040",
@@ -4776,15 +4832,15 @@
         "就要看能否掌握合適的先手與時機。"
       ],
       "translation_en": [
-        "You face a worthy opponent across the game board.",
-        "Among the black and white stones, the outcome is still open.",
-        "To understand how the game may unfold,",
-        "Attend to the move that fits this moment."
+        "Against an equal opponent, keep your strategy concealed;",
+        "Among the black and white pieces, the game remains undecided.",
+        "To know who will win or lose in the end,",
+        "Look to the timely move that takes the initiative."
       ],
       "plain_meaning_zh": "棋局提醒人：結果未定時，判斷與節奏比焦急猜測更重要。先看清規則、雙方條件及可選的下一步，再考慮如何主動回應。傳統籤解重視先手，但不等於鼓勵倉促出招，更不表示人際關係只能分輸贏。",
-      "plain_meaning_en": "An unfinished game calls for attention to the position rather than anxious certainty about the result. Understand the rules, the available options, and the consequences of a move. Initiative can matter, but acting first is not the same as acting hastily, and not every relationship needs a winner and loser.",
+      "plain_meaning_en": "The outcome remains open, so judgment, timing and an appropriate initiative matter more than anxious guessing. Concealing a strategy belongs to the poem's competitive image; it does not mean that acting first guarantees victory, that haste is wise, or that relationships must have winners and losers.",
       "allusion_summary_zh": "籤題以周瑜在赤壁作戰的三國故事連結謀略與時機。詩改用棋局呈現勢均力敵的局面。這些軍事及競技意象可幫助理解判斷，卻不應變成操控他人的理由。",
-      "cultural_note_en": "The title invokes Zhou Yu at the Battle of Red Cliffs, linking strategy with timing. The poem expresses a similar concern through a board game. These are cultural images for considered action, not reasons to treat ordinary cooperation as warfare.",
+      "cultural_note_en": "The title recalls Zhou Yu at the Battle of Red Cliffs, connecting strategy with timing. The verse uses a board-game image rather than a literal battlefield; the temple journal discusses Go or Chinese chess, and the image does not justify manipulating people.",
       "reflections_zh": [
         "你已經掌握哪些規則，還有哪些重要條件不清楚？",
         "什麼樣的下一步既主動，又能保留調整空間？"
@@ -4798,7 +4854,7 @@
         "study"
       ],
       "topic_tag_status": "Editorial reflection themes, not temple predictions",
-      "translation_status": "Context-informed editorial English draft, revised 2026-11-22; bilingual and temple-practitioner review pending",
+      "translation_status": "AI editorial English revision, 2026-11-29; bilingual and temple-practitioner review pending",
       "traditional_explanation": "欲求心事，如同著棋，要知勝負，先著莫疑。\n此籤棋逢敵手之象，凡事先吉。",
       "traditional_explanation_provenance": {
         "url": "https://www.pdways.com/qian/guanyin/44/",
@@ -4850,11 +4906,18 @@
         }
       ],
       "close_translation_en": [
-        "Against a worthy opponent, keep your strategy considered.",
-        "Among black and white stones, the result is still unsettled.",
-        "To learn who will prevail in the end,",
+        "Against an equal opponent, keep your strategy concealed;",
+        "Among the black and white pieces, the game remains undecided.",
+        "To know who will win or lose in the end,",
         "Look to the timely move that takes the initiative."
-      ]
+      ],
+      "editorial_revision": {
+        "id": "editorial-2026-11-29-r1",
+        "method": "AI editorial review with targeted source checks; not human certification",
+        "provisional": false,
+        "uncertainty_note_zh": "",
+        "uncertainty_note_en": ""
+      }
     },
     {
       "id": "lungshan-guanyin-100-045",
@@ -5102,15 +5165,15 @@
         "一朝獲得認可，名聲便可能傳開。"
       ],
       "translation_en": [
-        "Flowers woven into brocade make its beauty richer.",
-        "The verse brings together opportunity and material support.",
-        "Recognition need not lose its value because it comes late.",
-        "A single achievement may bring long-prepared ability into view."
+        "Flowers added to brocade make its beauty brighter;",
+        "Favorable fortune brings livelihood and advancement together.",
+        "Do not be surprised that public distinction comes late;",
+        "One success in the examinations carries the name far and wide."
       ],
       "plain_meaning_zh": "這首詩以晚來的肯定安慰等待中的人。成長不必按同一張時間表進行，過去的累積也可能在新的場合被看見。可以把焦點放在準備、作品與支持，而非與別人的成就速度比較；登科的祝願並不是考試或職涯結果保證。",
-      "plain_meaning_en": "The verse offers an image of recognition arriving later than expected. Development need not follow one timetable, and earlier preparation may become visible in a new setting. Focus on the work and support you can cultivate, rather than comparing schedules. The examination imagery is a hopeful convention, not a promised result.",
+      "plain_meaning_en": "This auspicious poem offers encouragement about late recognition, using the historical language of livelihood, advancement and examination success. Value preparation and accumulated work without treating the image of passing an examination as a guarantee of exam results, career advancement or fame.",
       "allusion_summary_zh": "官方季刊籤題作「高達夫五十得名」，所指為唐代高適、字達夫。文章藉其晚成談磨練與把握機會；本站以晚來的認可理解此意象，不把「五十」套成讀者成功的固定年齡。",
-      "cultural_note_en": "The official journal identifies the title as Gao Dafu, the Tang poet Gao Shi. It uses later recognition to discuss preparation and opportunity. The age in the title belongs to that narrative, not a timetable for when a reader must succeed.",
+      "cultural_note_en": "The official journal's title names Gao Dafu, referring to the Tang poet Gao Shi, whose courtesy name was Dafu. Its account uses late recognition to discuss preparation and opportunity; the title's age of fifty is not a fixed age at which a visitor will succeed.",
       "reflections_zh": [
         "如果不拿別人的時間表比較，你會如何評估自己的進步？",
         "有哪些成果值得整理出來，讓適合的人看見？"
@@ -5124,7 +5187,7 @@
         "study"
       ],
       "topic_tag_status": "Editorial reflection themes, not temple predictions",
-      "translation_status": "Context-informed editorial English draft, revised 2026-11-22; bilingual and temple-practitioner review pending",
+      "translation_status": "AI editorial English revision, 2026-11-29; bilingual and temple-practitioner review pending",
       "traditional_explanation": "兒有雙親，守時待慶，遂平生志，都來自命。\n此籤福祿雙全之象，凡事興隆大吉。",
       "traditional_explanation_provenance": {
         "url": "https://www.pdways.com/qian/guanyin/47/",
@@ -5183,11 +5246,18 @@
       "text_notes_en": "Title witnesses differ: Pdways 高遠夫五十得名; Chance 梁灝登科／高達夫五十得名. The archive mixes story traditions, which are not treated as interchangeable.\nThe displayed title follows Lungshan Temple Journal 69 (September 2025), PDF page 5 / printed pages 06–07: Gao Dafu gains fame at fifty. Pdways transcribes Gao Yuanfu. Both the official article and reproduced slip read Gao Dafu, the courtesy name of Gao Shi. Visual inspection also confirms all four poem lines and the Shangshang grade match the Pdways transcription.",
       "text_variants": [],
       "close_translation_en": [
-        "Flowers added to brocade make its colors brighter.",
-        "Provision and movement arrive as a welcome pair.",
-        "Do not wonder that recognition has come late.",
-        "A single success may carry a name far and wide."
-      ]
+        "Flowers added to brocade make its beauty brighter;",
+        "Favorable fortune brings livelihood and advancement together.",
+        "Do not be surprised that public distinction comes late;",
+        "One success in the examinations carries the name far and wide."
+      ],
+      "editorial_revision": {
+        "id": "editorial-2026-11-29-r1",
+        "method": "AI editorial review with targeted source checks; not human certification",
+        "provisional": false,
+        "uncertainty_note_zh": "",
+        "uncertainty_note_en": ""
+      }
     },
     {
       "id": "lungshan-guanyin-100-048",
@@ -6592,15 +6662,15 @@
         "眾人一起喝采、應和，形成熱鬧的氣氛。"
       ],
       "translation_en": [
-        "Recite a poem by day and sing beneath the moon.",
-        "Join the occasion with laughter.",
-        "When people gather, their joy spills out.",
-        "Their voices rise together in a lively refrain."
+        "By day, reciting poems; beneath the moon, singing;",
+        "At each gathering, sharing laughter and play.",
+        "When people meet, their delight is hard to hide;",
+        "Cheers and lilting refrains rise together."
       ],
       "plain_meaning_zh": "詩的核心是相聚、表達與共同歡樂，而不只是個人得到好處。可留意生活中哪些互動讓人放鬆，以及如何讓較少被聽見的人也能參與。熱鬧不必等於假裝沒事；真正的愉快仍容得下每個人不同的心情與需要。",
-      "plain_meaning_en": "The poem celebrates shared expression and enjoyment rather than private gain alone. Notice which encounters make room for ease and how less-heard people can participate. A lively gathering need not require everyone to hide difficulty. Genuine enjoyment can coexist with attention to different feelings and needs.",
+      "plain_meaning_en": "The traditional reading is auspicious about shared enjoyment and gathering. The verse can invite participation, expression and room for others' feelings; its festive setting is not a guarantee that every matter will go well, nor a demand to conceal distress behind cheerfulness.",
       "allusion_summary_zh": "籤題借一名廝養卒到燕軍遊說、迎回趙王的故事，重點在低微身分者也能發揮口才。籤題的交涉敘事與詩中的歡聚意象不同，可理解為由溝通走向相會，而不混成同一場景。",
-      "cultural_note_en": "The title names a low-ranking camp servant who persuaded the forces of Yan to release the king of Zhao. It highlights a voice overlooked by rank. That negotiation story differs from the verse's festive scene, though both concern human connection through expression.",
+      "cultural_note_en": "The title recalls an army attendant who persuaded the Yan commander to release the king of Zhao and brought the king home. This account of persuasion and return is distinct from the poem's festive gathering.",
       "reflections_zh": [
         "什麼樣的相聚會讓你感到自在，而不是必須表演快樂？",
         "在團體裡，還有誰的想法值得被邀請進來？"
@@ -6614,7 +6684,7 @@
         "general"
       ],
       "topic_tag_status": "Editorial reflection themes, not temple predictions",
-      "translation_status": "Context-informed editorial English draft, revised 2026-11-22; bilingual and temple-practitioner review pending",
+      "translation_status": "AI editorial English revision, 2026-11-29; bilingual and temple-practitioner review pending",
       "traditional_explanation": "佳人在屋，唱吟詩曲，一片歡嘉，取樂且足。\n此籤佳人歡樂之象，凡事大吉如意。",
       "traditional_explanation_provenance": {
         "url": "https://www.pdways.com/qian/guanyin/61/",
@@ -6653,11 +6723,18 @@
       "text_notes_en": "",
       "text_variants": [],
       "close_translation_en": [
-        "Recite poems by day and sing beneath the moon.",
-        "Join the play of the occasion with easy laughter.",
-        "When people meet, their delight cannot stay hidden.",
-        "Cheers rise together in a lively, answering refrain."
-      ]
+        "By day, reciting poems; beneath the moon, singing;",
+        "At each gathering, sharing laughter and play.",
+        "When people meet, their delight is hard to hide;",
+        "Cheers and lilting refrains rise together."
+      ],
+      "editorial_revision": {
+        "id": "editorial-2026-11-29-r1",
+        "method": "AI editorial review with targeted source checks; not human certification",
+        "provisional": false,
+        "uncertainty_note_zh": "",
+        "uncertainty_note_en": ""
+      }
     },
     {
       "id": "lungshan-guanyin-100-062",
@@ -8358,15 +8435,15 @@
         "胸中有一項扎實本領，才是可以帶著走的依靠。"
       ],
       "translation_en": [
-        "Cold water mingles with the snowy scene.",
-        "The verse turns toward a balanced, temperate state.",
-        "To make your way in the world,",
-        "Rely on a skill you have truly made your own."
+        "Cold water is poured over a white expanse of snow;",
+        "Neither cold nor hot, a temperate coolness remains.",
+        "To make one's way in the world, little else is needed:",
+        "A single well-honed skill held within."
       ],
       "plain_meaning_zh": "全詩由溫涼適中走向「一藝強」，把安定的態度與實在的能力放在一起。可用來思考自己真正熟練的是什麼，以及如何在需要時清楚表達。並不必事事爭強；把本領練深、把分寸拿穩，才是可持續的依靠。",
-      "plain_meaning_en": "The poem joins a balanced temper with a well-developed skill. It invites consideration of what you genuinely know and how to express it when needed. Strength need not mean constant competition; competence and a measured response can offer a more sustainable foundation.",
+      "plain_meaning_en": "The supplied Chinese explanation links a measured attitude with a practiced skill, while the traditional commentary describes steady, favorable conditions. The precise first-line image remains uncertain: do not invent a physical explanation of cold water melting snow, add tricks or schemes to line 3, or treat the verse as proof of guaranteed success.",
       "allusion_summary_zh": "籤題「秦宓屈張溫」取三國人物以問答展現學識的故事。詩中的「一藝」可連結知識、技術或表達能力；重點在有實質準備，不只是言語上使人折服。",
-      "cultural_note_en": "The title invokes Qin Mi and Zhang Wen’s exchange of questions in the Three Kingdoms tradition. Its emphasis can be placed on learning and articulate understanding, rather than treating verbal victory over another person as the goal.",
+      "cultural_note_en": "The title recalls Qin Mi answering Zhang Wen's challenging questions with learning and quick wit, as told in the Three Kingdoms literary tradition. In this reading, the encounter illustrates knowledge put to use rather than a promise of personal victory; the literary account is not presented as a fully authenticated historical record.",
       "reflections_zh": [
         "哪一項本領最值得你持續深化？",
         "面對挑戰時，你如何兼顧自信與分寸？"
@@ -8380,7 +8457,7 @@
         "career"
       ],
       "topic_tag_status": "Editorial reflection themes, not temple predictions",
-      "translation_status": "Context-informed editorial English draft, revised 2026-11-22; bilingual and temple-practitioner review pending",
+      "translation_status": "AI editorial English revision, 2026-11-29; bilingual and temple-practitioner review pending",
       "traditional_explanation": "囚徒得赦，病遇良醫，求財謀望，貴人指迷。\n此籤平穩用事，凡事大吉利也。",
       "traditional_explanation_provenance": {
         "url": "https://www.pdways.com/qian/guanyin/78/",
@@ -8419,11 +8496,18 @@
       "text_notes_en": "",
       "text_variants": [],
       "close_translation_en": [
-        "Cool water falls across a field of white snow.",
-        "Neither harshly cold nor hot, a measured coolness remains.",
-        "To make your way through the world requires no strange device.",
-        "One well-grounded skill within can be your strength."
-      ]
+        "Cold water is poured over a white expanse of snow;",
+        "Neither cold nor hot, a temperate coolness remains.",
+        "To make one's way in the world, little else is needed:",
+        "A single well-honed skill held within."
+      ],
+      "editorial_revision": {
+        "id": "editorial-2026-11-29-r1",
+        "method": "AI editorial review with targeted source checks; not human certification",
+        "provisional": true,
+        "uncertainty_note_zh": "暫譯：第一句「白雪洋」的具體意象仍待核對廟方中文原件與解說來源；目前保留水與雪的表面意象，不補寫物理機制。",
+        "uncertainty_note_en": "Provisional: the precise image of 白雪洋 in line 1 awaits verification against the temple's Chinese original and an appropriate explanatory source. The rendering retains water and snow without inventing a physical mechanism."
+      }
     },
     {
       "id": "lungshan-guanyin-100-079",
@@ -9924,15 +10008,15 @@
         "它又能整理羽翼，恢復原有姿態。"
       ],
       "translation_en": [
-        "Rain weighs down the feathers of magnificent birds.",
-        "For a while, even the sparrows seem to look down on them.",
-        "Then the sky clears.",
-        "And the birds can spread their wings again."
+        "Rain weighs down the feathers of the mythical phoenix birds;",
+        "For now, even sparrows may treat them with contempt.",
+        "Then, one day, the clouds part and the sky clears;",
+        "They can shake out their wings once more."
       ],
       "plain_meaning_zh": "淋濕的羽翼不等於失去飛翔能力。這首可幫助區分暫時的表現、他人的評價與較長久的自我價值；低潮時也可以照顧能力與支持關係。鸞鳳、麻雀是傳統比喻，不宜據此把現實中的人固定分成高低貴賤。",
-      "plain_meaning_en": "Wet feathers are not the same as lost ability. The poem can help separate a temporary difficulty, other people’s judgments, and a more lasting sense of worth. Its bird hierarchy is a traditional metaphor, not a reason to classify real people as inherently superior or inferior.",
+      "plain_meaning_en": "The traditional commentary describes difficulty before improvement and counsels restraint for the present. Wet feathers suggest a temporary setback rather than erased worth, but the image does not guarantee recovery on a schedule or justify classifying real people as inherently superior, inferior or malicious.",
       "allusion_summary_zh": "籤題「衛懿公賜鶴乘軒」取君主寵鶴的故事，常被用來討論失當的偏愛。籤題的警世意味與詩中鸞鳳受抑並非完全相同，閱讀時不宜強迫兩者逐句對應。",
-      "cultural_note_en": "The title invokes Duke Yi of Wei’s lavish favor toward cranes, often used as a warning about misplaced preference. That moral is not identical to the verse’s image of temporarily hindered birds; the two should not be forced into a line-by-line match.",
+      "cultural_note_en": "The title recalls Duke Yi of Wei favoring cranes, a story commonly read as a warning about misplaced favoritism. The verse instead depicts rain-soaked luan and feng, Chinese mythical phoenix birds; these distinct images should not be merged with the cranes or with a Western phoenix's rebirth in fire.",
       "reflections_zh": [
         "他人的哪一種評價正在影響你對自己的看法？",
         "在尚未得到肯定時，你仍想維持什麼？"
@@ -9946,7 +10030,7 @@
         "career"
       ],
       "topic_tag_status": "Editorial reflection themes, not temple predictions",
-      "translation_status": "Context-informed editorial English draft, revised 2026-11-22; bilingual and temple-practitioner review pending",
+      "translation_status": "AI editorial English revision, 2026-11-29; bilingual and temple-practitioner review pending",
       "traditional_explanation": "小人正盛，君子莫為，暫時守己，自有亨通。\n此籤未用君子象，凡事先難後易。",
       "traditional_explanation_provenance": {
         "url": "https://www.pdways.com/qian/guanyin/93/",
@@ -9985,11 +10069,18 @@
       "text_notes_en": "",
       "text_variants": [],
       "close_translation_en": [
-        "Rain weighs down the feathers of the noble birds.",
-        "For a time, even sparrows seem to slight them.",
-        "One morning, the clouds clear from the sky.",
-        "They can shake out their plumage once again."
-      ]
+        "Rain weighs down the feathers of the mythical phoenix birds;",
+        "For now, even sparrows may treat them with contempt.",
+        "Then, one day, the clouds part and the sky clears;",
+        "They can shake out their wings once more."
+      ],
+      "editorial_revision": {
+        "id": "editorial-2026-11-29-r1",
+        "method": "AI editorial review with targeted source checks; not human certification",
+        "provisional": false,
+        "uncertainty_note_zh": "",
+        "uncertainty_note_en": ""
+      }
     },
     {
       "id": "lungshan-guanyin-100-094",
@@ -10348,15 +10439,15 @@
         "其實只是光影，因此始終無法收進手裡。"
       ],
       "translation_en": [
-        "Moonlight casts delicate shadows across the garden.",
-        "The ground seems scattered with precious jade.",
-        "Children try again and again to gather it.",
-        "But beauty made of light cannot be collected in their hands."
+        "Moonlight in the garden sets sparse shadows trembling;",
+        "It seems as though fine jade covers the ground.",
+        "Again and again, children try to gather it,",
+        "Not knowing that no gathering can make it theirs."
       ],
       "plain_meaning_zh": "月光像玉，卻不是可以佔有的玉。這首提醒分清美好的形象、名聲與實際能取得的資源，也思考自己是否正在為一個無法落實的目標耗力。欣賞美好與一定要擁有它可以分開，放下不等於否認自己的需要。",
-      "plain_meaning_en": "Moonlight resembles jade without becoming a possession. The poem invites distinction between appealing images, reputation, and resources that can actually be obtained. It can help examine effort spent on an unrealizable goal while allowing appreciation to remain separate from the need to own.",
+      "plain_meaning_en": "The poem distinguishes what looks valuable from what can actually be possessed. It invites reflection on whether effort is being spent pursuing an appearance rather than a realizable goal, without claiming that effort is useless or wealth is entirely predetermined; the traditional caution against grasping is preserved.",
       "allusion_summary_zh": "籤題「鄧通銅鑄錢」借鄧通受寵得財、後來失勢的敘事，提醒財勢依附條件。這與月影難收一起呈現外在富足的不穩定，而不是宣稱貧富全由命定、努力毫無作用。",
-      "cultural_note_en": "The title recalls Deng Tong’s wealth under imperial favor and later loss of position. Together with uncollectable moonlight, it highlights dependence on changing conditions. It need not be read as proof that effort is useless or poverty and wealth are fixed by fate.",
+      "cultural_note_en": "The title recalls Deng Tong's wealth under a ruler's favor and its loss after his position changed. Alongside the moonlight mistaken for jade, this account raises questions about unstable outward abundance; it does not prove that poverty and wealth are wholly predetermined.",
       "reflections_zh": [
         "你正在追求的是實際需要，還是某種令人羨慕的形象？",
         "什麼成果能讓你確認投入確實有意義？"
@@ -10371,7 +10462,7 @@
         "general"
       ],
       "topic_tag_status": "Editorial reflection themes, not temple predictions",
-      "translation_status": "Context-informed editorial English draft, revised 2026-11-22; bilingual and temple-practitioner review pending",
+      "translation_status": "AI editorial English revision, 2026-11-29; bilingual and temple-practitioner review pending",
       "traditional_explanation": "富貴在天，貧窮由命，不用機謀，皆有分定。\n此籤虛名薄利之象，凡事不宜貪求。",
       "traditional_explanation_provenance": {
         "url": "https://www.pdways.com/qian/guanyin/97/",
@@ -10410,11 +10501,18 @@
       "text_notes_en": "",
       "text_variants": [],
       "close_translation_en": [
-        "Moonlight enters the garden, stirring sparse shadows.",
-        "It seems to spread fine jade across the ground.",
-        "Children return again and again to gather it.",
-        "They do not realize that light cannot be collected in their hands."
-      ]
+        "Moonlight in the garden sets sparse shadows trembling;",
+        "It seems as though fine jade covers the ground.",
+        "Again and again, children try to gather it,",
+        "Not knowing that no gathering can make it theirs."
+      ],
+      "editorial_revision": {
+        "id": "editorial-2026-11-29-r1",
+        "method": "AI editorial review with targeted source checks; not human certification",
+        "provisional": false,
+        "uncertainty_note_zh": "",
+        "uncertainty_note_en": ""
+      }
     },
     {
       "id": "lungshan-guanyin-100-098",
@@ -10661,15 +10759,15 @@
         "不如暫時回到日常，停止反覆追問同一件事。"
       ],
       "translation_en": [
-        "You turn first east, then west, looking for an answer.",
-        "Telling the matter to everyone only deepens your confusion.",
-        "You climb the mountain, but find no immortal to consult.",
-        "The verse invites you to go home, rest, and let the question settle for now."
+        "Now drawn east, now drawn west, unable to settle on a direction;",
+        "Telling the matter to everyone only deepens the confusion.",
+        "Climbing the mountain, yet finding no immortal to consult;",
+        "Better to return and rest, setting the matter aside for now."
       ],
       "plain_meaning_zh": "這首用東西奔走與尋仙不得，描繪反覆求答案卻更混亂的處境。可先整理已知事實、真正的疑問與暫時無法確定的部分，再決定是否需要具體協助。「滿籤」是百首的收束，不表示人生已被判定沒有希望。",
-      "plain_meaning_en": "Repeated searching produces more confusion rather than certainty. The poem can invite a pause to separate known facts, the real question, and what remains unknowable for now. As the collection’s closing lot, it does not pronounce a hopeless future or make further practical help pointless.",
+      "plain_meaning_en": "Traditionally cautionary about directionless striving and repeated questioning, this final, hundredth lot in the collection can prompt a pause to clarify facts and uncertainties. It does not say that seeking appropriate help is harmful, that questioning must stop forever, or that all future actions will fail; the source's unlisted grade remains unlisted.",
       "allusion_summary_zh": "籤題「楚襄王陽臺夢醒」屬楚王與巫山神女的文學傳統。〈高唐賦〉的襄王敘事框架與其中所述先王夢境須區分，不宜把題名簡化為楚襄王夢遇神女的歷史事實。",
-      "cultural_note_en": "The title belongs to the literary tradition of a Chu king and the goddess of Wushan. Gaotang fu distinguishes its King Xiang narrative frame from the earlier king’s dream. The title should not be flattened into a verified biographical event.",
+      "cultural_note_en": "The title belongs to the literary tradition of the Chu kings and the goddess of Wushan. In the framing of Gaotang fu, King Xiang hears an account of a former king's dream; this should not be presented as a historical encounter experienced by King Xiang.",
       "reflections_zh": [
         "你真正需要釐清的是哪一個問題？",
         "哪些反覆詢問可以先放下，換成整理事實或休息？"
@@ -10682,7 +10780,7 @@
         "general"
       ],
       "topic_tag_status": "Editorial reflection themes, not temple predictions",
-      "translation_status": "Context-informed editorial English draft, revised 2026-11-22; bilingual and temple-practitioner review pending",
+      "translation_status": "AI editorial English revision, 2026-11-29; bilingual and temple-practitioner review pending",
       "traditional_explanation": "此是滿籤，諸事不利。\n大作福力，可保平安。\n此籤及百祈之未然，營謀用事，費力流連。\n此籤無定之象，外虛少實。",
       "traditional_explanation_provenance": {
         "url": "https://www.pdways.com/qian/guanyin/100/",
@@ -10721,11 +10819,18 @@
       "text_notes_en": "",
       "text_variants": [],
       "close_translation_en": [
-        "You turn toward the east, then toward the west.",
-        "Telling the matter to everyone only deepens confusion.",
-        "You climb the mountain but do not meet an immortal.",
-        "Better to return and rest, leaving the repeated question for now."
-      ]
+        "Now drawn east, now drawn west, unable to settle on a direction;",
+        "Telling the matter to everyone only deepens the confusion.",
+        "Climbing the mountain, yet finding no immortal to consult;",
+        "Better to return and rest, setting the matter aside for now."
+      ],
+      "editorial_revision": {
+        "id": "editorial-2026-11-29-r1",
+        "method": "AI editorial review with targeted source checks; not human certification",
+        "provisional": false,
+        "uncertainty_note_zh": "",
+        "uncertainty_note_en": ""
+      }
     }
   ],
   "translation_policy": {
