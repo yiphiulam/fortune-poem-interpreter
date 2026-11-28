@@ -1,6 +1,7 @@
-import { copyFile, mkdir, rm, readFile, writeFile } from "node:fs/promises";
+import { copyFile, mkdir, rm, readFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { dirname, resolve } from "node:path";
+import { build } from "esbuild";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const dist = resolve(root, "dist");
@@ -31,7 +32,12 @@ for (const [marker, name, value] of bindings) {
   bundled = bundled.replace(marker, () => 'const ' + name + ' = ' + JSON.stringify(value) + ';');
 }
 await Promise.all([
-  writeFile(resolve(dist, 'server/index.js'), bundled),
+  build({
+    stdin: { contents: bundled, resolveDir: resolve(root, 'worker'), sourcefile: 'index.js', loader: 'js' },
+    bundle: true, format: 'esm', platform: 'browser', target: 'es2022',
+    outfile: resolve(dist, 'server/index.js'),
+    define: { 'process.env.LANGCHAIN_TRACING_V2': '""', 'process.env.LANGSMITH_TRACING': '""' },
+  }),
   copyFile(resolve(root, ".openai/hosting.json"), resolve(dist, ".openai/hosting.json")),
 ]);
 console.log(`Built ${dist}`);

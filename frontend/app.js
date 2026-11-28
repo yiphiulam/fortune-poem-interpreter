@@ -194,6 +194,39 @@ function displayReading(data) {
     return link;
   });
   el('sources').replaceChildren(...sources);
+  const agent = data.agentic;
+  const limited = agent?.status === 'insufficient_evidence';
+  el('evidence-status').hidden = !limited;
+  setText('evidence-status', limited ? bilingual(
+    '兩輪檢索後依據仍不足，以下說明資料限制。',
+    'Two searches did not find enough evidence. This response explains the limits.',
+  ) : '');
+  el('retrieval-details').hidden = !agent;
+  el('retrieval-details').open = limited;
+  if (agent) {
+    setText('retrieval-overview', bilingual(
+      '已完成 ' + agent.retrievalRounds + ' 輪檢索與評估，最多兩輪。',
+      'Completed ' + agent.retrievalRounds + ' retrieval and evaluation round(s), with a maximum of two.',
+    ));
+    const missingLabels = {
+      meaning: bilingual('詩意脈絡', 'meaning in context'),
+      allusion: bilingual('典故依據', 'allusion evidence'),
+      translation: bilingual('翻譯依據', 'translation evidence'),
+      source: bilingual('來源確認', 'source verification'),
+      practitioner: bilingual('解籤者訪談', 'practitioner interviews'),
+      outside_scope: bilingual('超出籤詩可支持的資料', 'evidence beyond the poem'),
+    };
+    el('retrieval-rounds').replaceChildren(...agent.rounds.map(round => {
+      const item = document.createElement('li');
+      const decision = round.sufficient
+        ? bilingual('資料足夠，可進行解讀。', 'Enough evidence to prepare the reading.')
+        : bilingual('需要補充', 'Missing evidence') + ' (' +
+          round.missing.map(value => missingLabels[value] || value).join(', ') + ')' +
+          (round.round < 2 ? bilingual('，已改寫查詢再檢索。', '; query rewritten for a second search.') : '.');
+      item.textContent = bilingual('第 ' + round.round + ' 輪：', 'Round ' + round.round + ': ') + decision;
+      return item;
+    }));
+  }
   el('result').hidden = false;
   el('result-title').focus({ preventScroll: true });
   el('result').scrollIntoView({ block: 'start' });
@@ -205,7 +238,7 @@ el('reading-form').onsubmit = async event => {
   resetReading();
   const requestedRevision = revision;
   el('interpret').disabled = true;
-  setText('status', bilingual('正在檢索資料並整理解讀…', 'Retrieving sources and preparing your reading…'));
+  setText('status', bilingual('正在檢索並評估資料，必要時會再查一次…', 'Retrieving and evaluating sources; a second search may be needed…'));
   try {
     const response = await fetch('/api/interpret', {
       method: 'POST',
@@ -224,6 +257,10 @@ el('reading-form').onsubmit = async event => {
     if (requestedRevision === revision) {
       if (error.message === 'DEMO_BUDGET_REACHED') {
         setText('status', budgetMessage());
+        return;
+      }
+      if (error.message === 'EVIDENCE_CHECK_UNAVAILABLE') {
+        setText('status', bilingual('資料評估暫時無法完成，請稍後再試。', 'The evidence check could not finish. Please try again later.'));
         return;
       }
       const unavailable = error.message === 'MODEL_NOT_CONFIGURED';

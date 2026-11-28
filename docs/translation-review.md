@@ -6,7 +6,7 @@ All 100 English verse renderings were revised as AI-assisted editorial drafts us
 
 The interface places natural English beside the Chinese poem, follows it with a whole-poem explanation of its imagery, and offers closer wording in a disclosure. The downloadable PNG uses the new English with wrapping. Image generation receives the poem's meaning and cultural context as well as the verse.
 
-RAG still hard-filters by the selected lot, then ranks eight candidate chunks and supplies the top three to the LLM. The verse chunks now include Chinese line explanations and contextual English. The generation prompt also includes the whole poem's Chinese meanings, English version, cultural context, evidence status and traditional commentary, so a single retrieved line is read in context. Responses must preserve cautionary meanings, offer constructive reflection, and avoid invented practitioner testimony.
+RAG hard-filters by the selected lot, then ranks eight candidate chunks and retrieves the top three per round. The verse chunks include Chinese line explanations and contextual English. The Agentic RAG upgrade evaluates the retrieved evidence, rewrites the query when needed, and permits at most two rounds. The final generation receives relevant evaluated passages with the original verse, English rendering and evidence status. If evidence is still insufficient, a fixed bilingual response explains that limitation instead of generating an unsupported interpretation. Responses must preserve cautionary meanings, offer constructive reflection, and avoid invented practitioner testimony.
 
 ## Lot 3 worked example
 
