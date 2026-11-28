@@ -10,6 +10,7 @@ let mode = 'local';
 let revision = 0;
 let previewUrl = null;
 const quoteRequests = new Map(); // Public quotations only; private questions never enter this cache.
+const translationRequests = new Map();
 const normalizeSearch = value => value.normalize('NFKC').toLowerCase().replace(/[\s，。、；：！？]/g, '');
 
 function renderLots() {
@@ -67,7 +68,39 @@ function showGuide() {
   }));
   setText('text-notes', bilingual(current.text_notes || '', current.text_notes_en || ''));
   el('poem-guide').hidden = false;
+  const translation = current.grounded_translation;
+  setText('grounded-status', translation
+    ? bilingual('中文錨點轉譯初稿 · 自動檢查通過 · 雙語與解籤者人工覆核待完成', 'Chinese-grounded draft · Automated check passed · Bilingual and practitioner review pending')
+    : bilingual('目前顯示原有英文編輯初稿，尚未完成新版中文錨點轉譯。', 'Showing the existing editorial draft; the new Chinese-grounded translation is not yet available.'));
+  setText('grounded-source-note', current.source_note_en || '');
+  el('grounded-basis').replaceChildren();
+  if (translation) {
+    const items = translation.payload.line_basis.map(basis => {
+      const p = document.createElement('p'); p.textContent = basis.line + '. ' + basis.basis_zh + ' — ' + basis.rationale_en; return p;
+    });
+    for (const topic of translation.payload.topics_en) {
+      const p = document.createElement('p'); p.textContent = topic.topic_zh + ' · ' + topic.label_en + bilingual('：原資料無此項的個別吉凶說明，不推測。', ': no topic-specific verdict in the source; none inferred.'); items.push(p);
+    }
+    const hash = document.createElement('p'); hash.className = 'hint quote-id'; hash.textContent = 'Chinese anchor SHA-256: ' + translation.anchor_hash;
+    el('grounded-basis').append(...items, hash);
+  }
+  el('translation-feedback-submit').disabled = !translation;
+  setText('translation-feedback-status', '');
 }
+
+el('translation-feedback-form').onsubmit = async event => {
+  event.preventDefault();
+  const translation = current?.grounded_translation, number = current?.number;
+  if (!translation || el('translation-feedback-submit').disabled) return;
+  el('translation-feedback-submit').disabled = true;
+  try {
+    const response = await fetch('/api/translation-feedback', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ poemNumber: number, translationId: translation.id, category: el('translation-feedback-category').value }) });
+    if (!response.ok) throw new Error();
+    if (current.number === number) setText('translation-feedback-status', bilingual('已記錄這個版本的問題分類，供後續審核。', 'This version’s issue category has been recorded for review.'));
+  } catch {
+    if (current.number === number) setText('translation-feedback-status', bilingual('回報未送出，請稍後再試。', 'The report could not be saved. Please try again.'));
+  } finally { el('translation-feedback-submit').disabled = !current?.grounded_translation; }
+};
 
 function resetCard() {
   if (previewUrl) URL.revokeObjectURL(previewUrl);
@@ -97,17 +130,72 @@ function showPoem(animate = false) {
   setText('lot-label', numberLabel(current.number));
   setText('poem-title', current.title_zh);
   setText('grade', bilingual('傳統等級：', 'Traditional grade: ') +
-    (current.fortune_level || bilingual('來源未列等級', 'No grade listed in source')));
+    (bilingual(current.fortune_level, current.fortune_level_en || current.fortune_level) || bilingual('來源未列等級', 'No grade listed in source')));
   setText('poem-text', current.original_zh.join('\n'));
   setText('translation', current.translation_en.join('\n'));
   setText('meaning-preview', current.plain_meaning_en);
   setText('close-translation', (current.close_translation_en || current.translation_en).join('\n'));
   showGuide();
   showPractitionerQuotes();
+  showTranslationReferences();
   if (animate) {
     const label = el('lot-label');
     if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
       label.animate([{ transform: 'translateY(-5px)' }, { transform: 'translateY(0)' }], 260);
+    }
+  }
+}
+
+async function showTranslationReferences() {
+  const number = current.number;
+  el('translation-references').replaceChildren();
+  el('translation-audit').replaceChildren();
+  setText('translation-status', bilingual('正在讀取英文參考資料…', 'Loading English references…'));
+  try {
+    if (!translationRequests.has(number)) {
+      translationRequests.set(number, fetch('/api/translation-references?poemNumber=' + number).then(async response => {
+        if (!response.ok) throw new Error();
+        return response.json();
+      }).catch(error => { translationRequests.delete(number); throw error; }));
+    }
+    const data = await translationRequests.get(number);
+    if (current.number !== number) return;
+    setText('translation-coverage', bilingual(
+      '查核 ' + data.checkedAt + '：知籤意 100/100 首四句相符；吉祥寶聚寺 1/100 首正簡轉換後相符；另收錄第 14 首學術註解。',
+      'Checked ' + data.checkedAt + ': Pdways 100/100 four-line matches; BW Monastery 1/100 after script conversion; plus an academic note for lot 14.',
+    ));
+    setText('translation-status', bilingual('第 ' + number + ' 首 · ' + data.references.length + ' 則可追溯短摘錄', 'Lot ' + number + ' · ' + data.references.length + ' attributable excerpt(s)'));
+    el('translation-references').replaceChildren(...data.references.map(row => {
+      const article = document.createElement('article'); article.className = 'practitioner-quote';
+      const label = document.createElement('p'); label.className = 'evidence-label';
+      const kinds = {
+        independent_translation: bilingual('民間英譯參考 · 專業雙語審校未確認', 'Independent translation · Professional bilingual review unverified'),
+        monastery_translation: bilingual('他寺出版的英文解說 · 非龍山寺審定', 'Monastery-published explanation · Not Lungshan-approved'),
+        academic_translation_note: bilingual('學術建議英譯註解 · 非廟方定譯', 'Proposed academic translation note · Not an official temple rendering'),
+      };
+      label.textContent = kinds[row.source_kind];
+      const quote = document.createElement('blockquote'); quote.lang = 'en'; quote.textContent = row.excerpt_en;
+      const scope = document.createElement('p'); scope.textContent = bilingual(row.note_zh, row.note_en);
+      const excerptScope = document.createElement('p'); excerptScope.className = 'hint'; excerptScope.textContent = row.excerpt_scope;
+      const link = document.createElement('a'); link.href = row.source_url; link.target = '_blank'; link.rel = 'noopener noreferrer'; link.textContent = row.source_title;
+      const match = document.createElement('p'); match.className = 'hint'; match.textContent = row.publisher + ' · ' + (row.match_status === 'exact'
+        ? bilingual('四句逐字相符', 'Four-line character match') : bilingual('明列字形轉換後四句相符', 'Four-line match after documented glyph conversion'));
+      article.append(label, quote, scope, excerptScope, link, match); return article;
+    }));
+    const audit = data.audit;
+    const pd = document.createElement('p'); pd.textContent = audit.pdways.title_matches
+      ? bilingual('知籤意：四句與籤題相符；典故故事未作獨立核證，未匯入。', 'Pdways: all four lines and heading match; historical stories were not independently verified or imported.')
+      : bilingual('知籤意：四句相符，籤題「' + audit.pdways.source_title_zh + '」與 App「' + audit.app_title_zh + '」不同；只採詩句短摘錄。', 'Pdways: four lines match, but the heading differs. Only a scoped line excerpt is admitted.');
+    const bw = document.createElement('p'); bw.textContent = audit.bw_monastery.four_lines_match_after_script_conversion
+      ? bilingual('吉祥寶聚寺：正簡轉換後四句相符；僅採意象說明。', 'BW Monastery: four lines match after script conversion; only an imagery explanation is admitted.')
+      : bilingual('吉祥寶聚寺：同號四句有異文，英文未加入本籤 RAG。', 'BW Monastery: the same-number verse differs; its English is excluded from this lot’s RAG.');
+    const sourceVerse = document.createElement('p'); sourceVerse.className = 'translation'; sourceVerse.lang = 'zh-Hant'; sourceVerse.textContent = audit.bw_monastery.source_original_zh.join('\n');
+    const source = document.createElement('a'); source.href = audit.bw_monastery.chinese_url; source.target = '_blank'; source.rel = 'noopener noreferrer'; source.textContent = bilingual('查看該寺原文', 'View the monastery’s Chinese source');
+    el('translation-audit').append(pd, bw, sourceVerse, source);
+  } catch {
+    if (current.number === number) {
+      setText('translation-status', bilingual('英文參考資料庫暫時無法讀取，請重新整理。', 'The English reference database is unavailable. Refresh to retry.'));
+      setText('translation-coverage', '');
     }
   }
 }

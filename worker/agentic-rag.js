@@ -66,6 +66,7 @@ export async function runReadingGraph(initialQuery, actions) {
   return {
     ...state.result,
     retrieval: state.passages.map(({ id, score }) => ({ id, score: Number(score.toFixed(3)) })),
+    usedEvidenceIds: state.evaluation.sufficient ? state.evaluation.relevantIds : [],
     agentic: {
       engine: 'langgraph',
       maxRetrievalRounds: 2,

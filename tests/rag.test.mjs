@@ -7,11 +7,106 @@ const origin = 'https://example.test';
 const post = body => new Request(origin + '/api/interpret', { method:'POST', headers:{'content-type':'application/json'}, body:JSON.stringify(body) });
 const migration = readFileSync(new URL('../drizzle/0000_ai_budget.sql', import.meta.url), 'utf8');
 const quoteMigration = readFileSync(new URL('../drizzle/0001_practitioner_quotes.sql', import.meta.url), 'utf8');
+const translationMigration = readFileSync(new URL('../drizzle/0002_translation_references.sql', import.meta.url), 'utf8');
+const translationPost = (path, body) => new Request(origin + '/api/' + path, { method:'POST', headers:{'content-type':'application/json'}, body:JSON.stringify(body) });
+
+test('English references persist 102 aligned excerpts, quarantine variants and respect withdrawals', async () => {
+  const { db, env } = withBudget();
+  try {
+    const get = async n => (await worker.fetch(new Request(origin + '/api/translation-references?poemNumber=' + n), env)).json();
+    assert.equal((await get(4)).references.length, 1);
+    assert.equal((await get(14)).references.length, 2);
+    assert.equal((await get(93)).references.length, 2);
+    assert.equal((await get(29)).references.length, 1);
+    assert.equal(db.prepare('SELECT COUNT(*) n FROM translation_references').get().n, 102);
+    assert.equal((await get(47)).audit.pdways.title_matches, false);
+    const audit = await (await worker.fetch(new Request(origin + '/api/translation-audit'), env)).json();
+    assert.equal(audit.rows.length, 100);
+    assert.equal(audit.rows.filter(r => r.pdways.four_lines_match).length, 100);
+    assert.equal(audit.rows.filter(r => r.bw_monastery.four_lines_match_after_script_conversion).length, 1);
+    for (const row of db.prepare('SELECT * FROM translation_references').all()) assert.ok(row.excerpt_en.split(/\s+/).length <= 25);
+    db.exec("UPDATE translation_references SET verification_status = 'withdrawn' WHERE poem_number = 4");
+    assert.equal((await get(4)).references.length, 0);
+    db.exec("UPDATE translation_references SET source_original_json = '[\"錯\",\"錯\",\"錯\",\"錯\"]' WHERE poem_number = 93");
+    assert.equal((await get(93)).references.length, 0);
+    assert.equal(db.prepare('SELECT COUNT(*) n FROM ai_budget').get().n, 0);
+    assert.equal((await worker.fetch(new Request(origin + '/api/translation-references?poemNumber=4'), {})).status, 503);
+  } finally { db.close(); }
+});
+
+function mockTranslation(check = { grounded: true, issues: [] }) {
+  const calls = [];
+  const fetch = async (url, options) => {
+    const body = JSON.parse(options.body), name = body.response_format.json_schema.name;
+    calls.push(body);
+    const input = JSON.parse(body.messages[1].content);
+    const result = name === 'grounded_translation' ? {
+      verse_en: ['A beginning unfolds.','Conditions align.','Take the opening seriously.','Proceed with integrity.'],
+      allusion_en: 'The Chinese summary describes the title story. It emphasizes readiness.',
+      core_meaning_en: 'Read the opening through preparation and integrity.',
+      line_basis: input.line_meanings_zh.map((basis_zh,i) => ({ line:i+1, basis_zh, rationale_en:'Anchored in the supplied Chinese line.' })),
+    } : check;
+    return Response.json({ choices:[{ finish_reason:'stop', message:{ content:JSON.stringify(result) } }] });
+  };
+  return { calls, fetch };
+}
+
+test('grounded translation uses Chinese only, deduplicates generation, exports drafts and records versioned private feedback', async () => {
+  const { db, env } = withBudget(), originalFetch = globalThis.fetch;
+  const mock = mockTranslation(); globalThis.fetch = mock.fetch;
+  try {
+    const responses = await Promise.all([1,2].map(() => worker.fetch(translationPost('grounded-translation', { poemNumber:1, question:'must never reach model' }), env)));
+    assert.ok(responses.every(r => r.status === 200));
+    const cached = await (await worker.fetch(translationPost('grounded-translation', { poemNumber:1 }), env)).json();
+    assert.equal(cached.status, 'draft'); assert.equal(cached.human_review, 'pending');
+    assert.equal(mock.calls.length, 2); assert.equal(mock.calls[0].store, false);
+    assert.ok(!JSON.stringify(mock.calls).includes('must never reach model'));
+    const anchor = JSON.parse(mock.calls[0].messages[1].content);
+    assert.equal(anchor.translation_en, undefined); assert.equal(anchor.cultural_note_en, undefined);
+    assert.match(mock.calls[0].messages[0].content, /Supreme Luck/);
+    assert.equal(cached.payload.topics_en[0].meaning_en, null);
+    assert.equal(cached.payload.topics_en[0].label_en, 'Wealth & Finances');
+    const catalog = await (await worker.fetch(new Request(origin + '/api/catalog'), env)).json();
+    assert.deepEqual(catalog.records[0].translation_en, cached.payload.verse_en);
+    assert.match(catalog.records[0].source_note_en, /verse was checked/);
+    assert.match(catalog.records[13].source_note_en, /verification against the temple original is pending/);
+    const feedback = { poemNumber:1, translationId:cached.id, category:'meaning', question:'private text' };
+    for (let i=0;i<2;i++) assert.equal((await worker.fetch(translationPost('translation-feedback',feedback),env)).status, 200);
+    assert.equal(db.prepare('SELECT COUNT(*) n FROM translation_feedback').get().n, 1);
+    assert.ok(!JSON.stringify(db.prepare('SELECT * FROM translation_feedback').all()).includes('private text'));
+    assert.equal((await worker.fetch(translationPost('translation-feedback',{ ...feedback,translationId:'stale' }),env)).status,409);
+    const csv = await worker.fetch(new Request(origin+'/api/grounded-translations.csv'),env);
+    const bytes = new Uint8Array(await csv.arrayBuffer()); assert.deepEqual([...bytes.slice(0,3)],[239,187,191]);
+    assert.match(new TextDecoder().decode(bytes), /not_generated/);
+    db.exec("UPDATE grounded_translations SET human_review = 'changes_requested' WHERE poem_number = 1");
+    const flagged = await (await worker.fetch(new Request(origin+'/api/catalog'),env)).json();
+    assert.equal(flagged.records[0].grounded_translation, undefined);
+    assert.equal(db.prepare('SELECT reserved_cents FROM ai_budget').get().reserved_cents,3);
+  } finally { globalThis.fetch=originalFetch; db.close(); }
+});
+
+test('rejected translation gets at most one revision, and a depleted shared budget never calls the model', async () => {
+  const { db, env } = withBudget(), originalFetch=globalThis.fetch;
+  const mock=mockTranslation({ grounded:false, issues:['Unsupported allusion detail.'] }); globalThis.fetch=mock.fetch;
+  try {
+    for(let i=0;i<3;i++) assert.equal((await (await worker.fetch(translationPost('grounded-translation',{poemNumber:1}),env)).json()).status,'rejected');
+    assert.equal(mock.calls.length,4); assert.equal(db.prepare('SELECT reserved_cents FROM ai_budget').get().reserved_cents,6);
+    const catalog=await (await worker.fetch(new Request(origin+'/api/catalog'),env)).json();
+    assert.equal(catalog.records[0].grounded_translation,undefined);
+    db.exec('UPDATE ai_budget SET reserved_cents = 920');
+    assert.equal((await (await worker.fetch(translationPost('grounded-translation',{poemNumber:2}),env)).json()).status,'budget_blocked');
+    assert.equal(mock.calls.length,4);
+    const crossOrigin=translationPost('grounded-translation',{poemNumber:3}); crossOrigin.headers.set('origin','https://evil.test');
+    assert.equal((await worker.fetch(crossOrigin,env)).status,403);
+  } finally { globalThis.fetch=originalFetch; db.close(); }
+});
 
 function withBudget() {
   const db = new DatabaseSync(':memory:');
   db.exec(migration);
   db.exec(quoteMigration);
+  db.exec(translationMigration);
+  db.exec(readFileSync(new URL('../drizzle/0003_grounded_translations.sql', import.meta.url), 'utf8'));
   return {
     db,
     env: {
@@ -111,7 +206,7 @@ test('RAG ranks only selected-lot chunks, grounds the LLM, and caches only publi
       assert.ok(!JSON.stringify(result).includes('private question sample'));
     }
     const docBatches=calls.filter(c=>c.url.endsWith('/embeddings')&&Array.isArray(c.body.input));
-    assert.equal(docBatches.length,2); assert.ok(docBatches.every(c=>c.body.input.length===8));
+    assert.equal(docBatches.length,2); assert.ok(docBatches.every(c=>c.body.input.length===9));
     assert.ok(docBatches.every(c=>!JSON.stringify(c.body.input).includes('private question sample')));
     const generations=calls.filter(c=>c.body.response_format?.json_schema?.name === 'fortune_reading');
     assert.equal(generations.length,3); assert.ok(generations.every(c=>c.body.store===false));

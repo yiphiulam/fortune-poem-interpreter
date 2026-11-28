@@ -1,5 +1,7 @@
 import { runReadingGraph } from './agentic-rag.js';
 import { readPractitionerQuotes, readQuoteCoverage, quoteChunk } from './practitioner-quotes.js';
+import { readTranslationReferences, translationChunk, translationAudit } from './translation-references.js';
+import { buildTranslation, readGroundedTranslations, mergeTranslation, groundedChunk, translationsCsv } from './grounded-translations.js';
 
 const page = ''; // BUILD_PAGE
 const artwork = {}; // BUILD_ARTWORK
@@ -56,7 +58,7 @@ async function agentJson(env, name, schema, instructions, input, maxTokens) {
       { role: 'system', content: instructions },
       { role: 'user', content: JSON.stringify(input) },
     ],
-  }, 15000);
+  }, name === 'grounded_translation' ? 45000 : 15000);
   if (completion.choices?.[0]?.finish_reason !== 'stop' || completion.choices?.[0]?.message?.refusal) {
     throw new Error('EVIDENCE_CHECK_UNAVAILABLE');
   }
@@ -82,6 +84,8 @@ async function evaluateEvidence(record, question, topic, passages, env) {
     'Practitioner evidence exists ONLY in passages with kind practitioner_quote. Such a passage supports only its exact Chinese excerpt, author, source kind and selected lot. published_authored_excerpt is authored writing, never a team interview or spoken transcript. English is an editorial translation, not the author’s original words. Other passages cannot establish a practitioner quote. Missing practitioner evidence requires practitioner in missing.',
     'No personal facts, future outcomes, diagnoses or advice on major decisions are supported. Use outside_scope as appropriate.',
     'A secondary source can support a clearly qualified cultural reading, but never official endorsement. Preserve the supplied evidence tier.',
+    'translation_reference passages contain only the stated short excerpt. Exact Chinese alignment is not certification of English accuracy. Independent translations are secondary, with professional review pending. Monastery or academic material is not Lungshan endorsement. These references cannot establish an allusion unless explicitly supplied; never use a differing heading as the selected poem’s story.',
+    'grounded_translation passages are AI-assisted renderings anchored to the selected Chinese record, with human review pending. They are not independent evidence, official translations or practitioner words.',
   ].join('\n'), {
     question: question || 'Explain the meaning and cultural context of this poem.',
     topic, lot: record.number, original: record.original_zh,
@@ -145,9 +149,9 @@ function chunksFor(record) {
     { ...base, id: record.id + '-traditional', text: 'Traditional commentary, secondary transcription via Pdways; not a prediction or practical instruction: ' + record.traditional_explanation }
   ];
 }
-async function retrieve(record, query, env, quotes) {
+async function retrieve(record, query, env, quotes, translations, grounded) {
   // Hard filtering by temple/system/lot comes before semantic ranking. No other lot enters the candidate set.
-  const docs = [...chunksFor(record), ...quotes.map(row => quoteChunk(row, record))], model = embeddingModel;
+  const docs = [...chunksFor(mergeTranslation(record, grounded[0])), ...quotes.map(row => quoteChunk(row, record)), ...translations.map(row => translationChunk(row, record)), ...grounded.map(row => groundedChunk(row, record))], model = embeddingModel;
   // Public document content is part of the key: changed/withdrawn DB quotes cannot reuse stale vectors.
   const cacheKey = model + ':' + record.id + ':' + JSON.stringify(docs);
   if (!publicVectors.has(cacheKey)) {
@@ -177,23 +181,28 @@ async function interpret(request, env) {
   const denied = await reserveBudget(env, readingCents);
   if (denied) return denied;
   const quotes = await readPractitionerQuotes(env, record);
+  const translations = await readTranslationReferences(env, record);
+  const grounded = await readGroundedTranslations(env, [record]);
   const initialQuery = (CORPUS.topic_catalog[topic] || 'General meaning and cultural context') + '\n' + question;
   const result = await runReadingGraph(initialQuery, {
-    retrieve: query => retrieve(record, query, env, quotes),
+    retrieve: query => retrieve(record, query, env, quotes, translations, grounded),
     evaluate: passages => evaluateEvidence(record, question, topic, passages, env),
     rewrite: (query, missing) => rewriteQuery(record, question, query, missing, env),
-    generate: passages => generateReading(record, question, topic, language, input.visitorType, passages, env),
+    generate: passages => generateReading(mergeTranslation(record, grounded[0]), question, topic, language, input.visitorType, passages, env),
     uncertain: () => evidenceLimitedReading(language),
   });
   return json({
-    ...result, record,
+    ...result, record: mergeTranslation(record, grounded[0]),
     practitionerQuotes: quotes.filter(row => result.retrieval.some(passage => passage.id === row.id)),
+    translationReferences: translations.filter(row => result.usedEvidenceIds.includes(row.id)),
     sources: [...record.sources.filter(source => source.role !== 'archive').map(source => ({
       title: source.title_zh, title_en: source.title_en, url: source.url,
     })), ...quotes.filter(row => result.retrieval.some(passage => passage.id === row.id)).map(row => ({
       title: row.source_title + ' · ' + row.author_zh + ' · p.' + row.printed_page,
       title_en: 'Practitioner authored excerpt · issue ' + row.source_issue + ', p.' + row.printed_page,
       url: row.source_url,
+    })), ...translations.filter(row => result.usedEvidenceIds.includes(row.id)).map(row => ({
+      title: row.source_title + ' · 英文短摘錄', title_en: row.source_title + ' · English excerpt', url: row.source_url,
     }))],
   });
 }
@@ -211,6 +220,7 @@ async function generateReading(record, question, topic, language, visitorType, r
     'Explain how a concrete image supports the reading (for example, a collapsing swallow nest suggests unstable foundations and repeated effort). The visitor question may shape reflection, but must not rewrite the source poem or create historical facts.',
     'The contextual English, modern readings and cultural notes are editorial drafts awaiting bilingual review. Traditional commentary is a cited secondary transcription. No practitioner interviews have been collected. Verified practitioner authored excerpts may be supplied in retrieved passages; quote their Chinese exactly and attribute the named author and publication. Never present authored writing as an interview. English translations are editorial, not the practitioner’s own wording. Never invent a practitioner quote, consensus, review, or temple endorsement.',
     'Evidence tiers differ: official_journal means the verse was checked against a temple publication; secondary_compared means multiple transcriptions were compared, with temple-original review pending. Never call secondary text an official temple interpretation. Respect supplied text variants.',
+    'English reference passages are short scoped excerpts, not complete approved translations. Attribute their publisher when used. Pdways is an independent translation with professional bilingual review unverified. BW Monastery publishes its own edition; only the aligned lot and admitted imagery are usable. Shih (2011) offers proposed academic annotations, not an authoritative temple translation. Preserve each scope and review status; do not import unquoted stories, grades, predictions or other lines from those sources. Never describe alignment as proof of translation accuracy.',
     'Return a JSON object with summary, allusion, story (nonempty short strings) and reflections (2–3 open questions). Keep these exact English field names even when writing Chinese values. If a story is undocumented, state that in the story field. No markdown, no fabricated URLs.',
     'For tourist mode, explain unfamiliar cultural concepts from the supplied notes. For local mode, emphasize concise plain-language reflection.'
   ].join('\n');
@@ -283,7 +293,57 @@ export default {
       });
     }
     if (url.pathname === '/api/health') return json({ ok: true, llm: env.OPENAI_API_KEY ? 'configured' : 'configuration required', indexedPoemCount: CORPUS.records.length, systemId: SYSTEM_ID });
-    if (url.pathname === '/api/catalog' && request.method === 'GET') return json({ systemId: SYSTEM_ID, records: CORPUS.records });
+    if (url.pathname === '/api/catalog' && request.method === 'GET') {
+      try {
+        const translations = await readGroundedTranslations(env, CORPUS.records);
+        return json({ systemId: SYSTEM_ID, records: CORPUS.records.map(record => mergeTranslation(record, translations.find(t => t.poem_number === record.number))) });
+      } catch { return json({ error: 'TRANSLATION_DATABASE_UNAVAILABLE' }, 503); }
+    }
+    if (url.pathname === '/api/grounded-translations.csv' && request.method === 'GET') {
+      try {
+        const translations = await readGroundedTranslations(env, CORPUS.records);
+        return new Response(translationsCsv(CORPUS.records, translations), { headers: {
+          'content-type': 'text/csv; charset=utf-8', 'content-disposition': 'attachment; filename="lungshan_grounded_english_utf8.csv"', 'cache-control': 'no-store',
+        } });
+      } catch { return json({ error: 'TRANSLATION_DATABASE_UNAVAILABLE' }, 503); }
+    }
+    if (url.pathname === '/api/grounded-translation' || url.pathname === '/api/translation-feedback') {
+      if (request.method !== 'POST') return json({ error: 'Use POST' }, 405);
+      if (request.headers.get('origin') && request.headers.get('origin') !== url.origin) return json({ error: 'Origin not allowed' }, 403);
+      const raw = await request.text();
+      if (raw.length > 1500) return json({ error: 'Request too large' }, 413);
+      let input; try { input = JSON.parse(raw); } catch { return json({ error: 'Invalid JSON' }, 400); }
+      if (!input || typeof input !== 'object') return json({ error: 'Invalid request' }, 400);
+      const record = CORPUS.records.find(r => r.number === input.poemNumber);
+      if (!record) return json({ error: 'Invalid lot' }, 400);
+      try {
+        if (url.pathname === '/api/grounded-translation') {
+          if (!env.OPENAI_API_KEY) return json({ error: 'MODEL_NOT_CONFIGURED' }, 503);
+          return json(await buildTranslation(record, env, { reserve: reserveBudget, ask: agentJson }));
+        }
+        const categories = ['unclear','meaning','allusion','tone','terminology'];
+        if (!categories.includes(input.category)) return json({ error: 'Invalid category' }, 400);
+        const translations = await readGroundedTranslations(env, [record]);
+        if (!translations[0] || translations[0].id !== input.translationId) return json({ error: 'Translation changed; refresh first' }, 409);
+        // No questions, free text, names, IPs or contact details are collected. Duplicate reports coalesce.
+        const result = await env.DB.prepare('INSERT OR IGNORE INTO translation_feedback (id, translation_id, poem_number, category) VALUES (?, ?, ?, ?)')
+          .bind(crypto.randomUUID(), input.translationId, record.number, input.category).run();
+        if (!result.success) throw new Error();
+        return json({ recorded: true });
+      } catch (error) { return json({ error: error.message || 'TRANSLATION_DATABASE_UNAVAILABLE' }, 503); }
+    }
+    if (url.pathname === '/api/translation-audit' && request.method === 'GET') return json(translationAudit);
+    if (url.pathname === '/api/translation-references') {
+      if (request.method !== 'GET') return json({ error: 'Use GET' }, 405);
+      const number = Number(url.searchParams.get('poemNumber'));
+      const record = CORPUS.records.find(item => item.number === number);
+      if (!record) return json({ error: 'Choose a lot number from 1 to 100.' }, 400);
+      try {
+        const references = await readTranslationReferences(env, record);
+        return json({ storage: 'D1', poemNumber: number, references, summary: translationAudit.summary,
+          audit: translationAudit.rows.find(row => row.number === number), checkedAt: translationAudit.checked_at });
+      } catch { return json({ error: 'TRANSLATION_DATABASE_UNAVAILABLE' }, 503); }
+    }
     if (url.pathname === '/api/practitioner-quotes') {
       if (request.method !== 'GET') return json({ error: 'Use GET' }, 405);
       const number = Number(url.searchParams.get('poemNumber'));
