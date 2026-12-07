@@ -17,8 +17,8 @@
 
 | 面向 / Area | 原版（`main`） / Original | 改版（`redesign`） / Redesign |
 |---|---|---|
-| **介面架構 / UI Flow** | 單頁長版表單，資訊一次全部展開。<br>Single long scrolling page with all sections shown at once. | **分階段單頁應用（Hash Routing）**：首頁 → 文化探索 → 選籤 → 讀籤 → AI 反思 → 結果 → 免費籤詩卡，支援瀏覽器返回鍵並保留所選籤號。<br>**Staged SPA with hash routes** (`#/`, `#/culture`, `#/select`, `#/poem/N`, `#/reflect/N`, `#/result/N`, `#/card/N`) supporting browser Back and keeping the chosen lot. |
-| **首頁入口 / Entry Paths** | 直接進入選籤與解讀。<br>Direct entry into selection/reading. | 依目的分流：**「我已有籤詩」**與**「探索籤詩文化」**（附籤筒、破鏡重圓、筊杯互動卡片）。<br>Two purpose-driven entries: **Interpret my fortune poem** and **Explore Taiwanese temple culture** (interactive primer cards). |
+| **介面架構 / UI Flow** | 單頁長版表單，資訊一次全部展開。<br>Single long scrolling page with all sections shown at once. | **分階段單頁應用（Hash Routing）**：極簡首頁四入口 → 線上求籤小遊戲 / 文化探索 / 關於我們 / 選籤 → 讀籤 → AI 反思 → 解讀結果 → 免費籤詩卡，支援瀏覽器返回鍵並保留所選籤號。<br>**Staged SPA with hash routes** (`#/`, `#/draw`, `#/culture`, `#/about`, `#/select`, `#/poem/N`, `#/reflect/N`, `#/result/N`, `#/card/N`) supporting browser Back and keeping the chosen lot. |
+| **首頁與互動體驗 / Entry & Culture UX** | 直接進入選籤與解讀。<br>Direct entry into selection/reading. | 極簡 2×2 四入口首頁：**「線上求籤小遊戲」**（默念→擲筊→搖籤後自動跳轉解籤頁）、**「已有籤詩」**、**「關於籤詩文化」**（附**龍山寺求籤六步驟視覺圖解**、**試擲筊杯體驗**與**中英籤詩知識小遊戲**）以及**「關於我們」**。<br>Minimalist 2×2 landing with **Online Drawing Game** (auto-opens the drawn poem), **I already have a poem**, **Culture** (6-step Lungshan Temple infographic, interactive moon-block demo & bilingual poem quiz), and **About us**. |
 | **讀籤體驗 / Reading UX** | 靜態顯示原文與註解。<br>Static verse and commentary display. | **互動式逐句展開**（點選任一句即展開白話與英文依據，附展開箭頭指示）、**可點擊籤題／人物／詞義晶片**，以及 **6 個分類分頁**（白話含義、逐句解釋、典故意象、英文轉譯、傳統籤解、來源審核）。<br>**Interactive verse lines** (click any line to expand plain-language notes), **clickable title/figure/lexical chips**, and **6 WAI-ARIA tabs** with mobile scroll indicators. |
 | **AI 反思情境 / Reflection Context** | 僅選擇主題與輸入自由文字。<br>Topic + free-text question only. | 新增**具體情境晶片**（如工作→求職／轉職／升遷／壓力）與**此刻心情晶片**（白名單代碼，不存資料庫）、明確的**隱私同意勾選**與一鍵清除；並校準 RAG 評估與生成提示，讓回答**緊扣提問本身與情境輕重**（日常小選擇不再套用「面臨困難」模板）。<br>Adds **allowlisted situation & feeling chips** (never stored), explicit **privacy consent**, and calibrated RAG prompts that **focus directly on the visitor's actual question and scale**. |
 | **數位籤詩卡 / Poem Card** | 呼叫付費 OpenAI 圖片生成（每次預留 US\$0.08）。<br>Paid OpenAI image generation (US\$0.08 reserved per card). | 改為**瀏覽器 Canvas 免費即時合成**（水墨、木刻、復古籤紙三款風格），零 API 費用、支援中英雙語底註與中文避孤字排版，並**可選擇性納入本次 AI 反思摘要**打造個人化籤詩卡（絕不含原始提問）；舊 `/api/card-art` 預設停用（回傳 `410`）。<br>**Free browser Canvas composition** (Ink wash, Woodcut, Vintage slip) with zero API cost, bilingual footers, CJK widow prevention, and an **opt-in personalized AI reflection summary** (never includes the raw question); paid `/api/card-art` disabled by default (`410`). |
@@ -32,13 +32,15 @@
 
 | 頁面 / Page | 路由 / Route | 功能說明（中文） | What Happens (English) | 呼叫 OpenAI？ |
 |---|---|---|---|---|
-| **01 首頁 Landing** | `#/` | 中英切換、專案說明，依目的分為「我已有籤詩」或「探索籤詩文化」。 | Bilingual toggle, overview, and two entries: *Interpret my fortune poem* or *Explore Taiwanese temple culture*. | 否 / No |
-| **文化探索 Explore** | `#/culture` | 認識籤筒、破鏡重圓典故與筊杯，再進入瀏覽或隨機探索。 | Interactive cards for bamboo lots, the mended mirror, and moon blocks before browsing or random exploration. | 否 / No |
-| **02 選籤 Selection** | `#/select` | 支援籤號／籤題／詩句搜尋與區間瀏覽，不預設選中，需按**確認**才進入；CSS 竹籤隨機抽籤標明僅供文化學習。 | Search by number/title/verse or browse by range; nothing preselected until **Confirm**; CSS bamboo-tube draw is labelled cultural learning only. | 否 / No |
-| **03 文化解讀 Reading** | `#/poem/N` | 純資料庫閱讀：逐句點選看白話、典故與詞義晶片，以及 6 個分頁（白話、逐句、典故、英文、傳統、來源）。 | Database-only reading: clickable verse lines, title/figure/lexical chips, and 6 tabs (Meaning, Line by line, Story & imagery, English, Traditional, Sources). | 否 / No |
-| **04 AI 反思 Reflect** | `#/reflect/N` | 6 大主題、具體情境與心情晶片、深度選擇、500 字選填問題。必須勾選同意並按送出才會呼叫 `/api/interpret`。 | 6 topics, optional situation/feeling chips, depth toggle, optional 500-char question. Requires consent checkbox + explicit submit to call `/api/interpret`. | 僅送出時 / Only on submit |
-| **05 解讀結果 Result** | `#/result/N` | 顯示白話主旨、文化典故與情境、2–3 個反思問題、引用來源、依據限制提醒與可展開的 Agentic RAG 檢索紀錄。 | Shows plain summary, cultural context, 2–3 reflection prompts, sources, evidence-limit notice, and collapsible Agentic RAG log. | 否 / No |
-| **數位籤詩卡 Card** | `#/card/N` | 瀏覽器 Canvas 合成三款風格 PNG 下載，可選是否納入本次 AI 反思摘要（不含原始提問）。 | Free browser Canvas PNG card in 3 styles, with optional AI reflection summary (never includes raw question). | 否 / No |
+| **首頁 Landing** | `#/` | 極簡一屏設計、中英切換，提供 2×2 四入口：線上求籤小遊戲、已有籤詩、關於籤詩文化、關於我們。 | Minimalist one-screen landing with EN/中文 toggle and 4 entries: Draw online, Already have a poem, Culture, About us. | 否 / No |
+| **壹 · 線上求籤 Draw** | `#/draw` | 三步驟文化模擬（默念問題 → 擲筊請示 → 搖籤抽籤），抽出籤號後自動直接跳轉至該首解籤頁。 | 3-step cultural simulation (think → toss blocks → shake tube) that opens the drawn poem page automatically. | 否 / No |
+| **參 · 文化探索 Culture** | `#/culture` | 文化卡片、**龍山寺求籤六步驟視覺圖解（含聖／笑／陰筊圖示）**、**互動試擲筊杯**與**中英籤詩知識小遊戲**。 | Culture cards, **6-step Lungshan Temple ritual infographic**, **interactive moon-block demo**, and **bilingual fortune poem quiz**. | 否 / No |
+| **肆 · 關於我們 About** | `#/about` | 專題理念、隱私保護說明、資料審核狀態與百首 JSON／CSV 查核連結。 | Project overview, privacy policy, source review status, and 100-poem JSON/CSV audit links. | 否 / No |
+| **步驟 1 · 選籤 Selection** | `#/select` | 支援籤號／籤題／詩句搜尋（含零結果提示與 `Enter` 快選）與區間瀏覽，需按**確認**才進入。 | Search by number/title/verse (with empty-state clear & `Enter`-to-select) or browse by range; confirms before reading. | 否 / No |
+| **步驟 2 · 文化解讀 Reading** | `#/poem/N` | 純資料庫閱讀：逐句點選看白話／英文依據、典故與詞義晶片，以及 6 個分頁（白話、逐句、典故、英文、傳統、來源）。 | Database-only reading: clickable verse lines, title/figure/lexical chips, and 6 tabs (Meaning, Line by line, Story & imagery, English, Traditional, Sources). | 否 / No |
+| **步驟 3 · AI 反思 Reflect** | `#/reflect/N` | 6 大主題、具體情境與心情晶片、深度選擇、500 字選填問題。必須勾選同意並按送出才會呼叫 `/api/interpret`。 | 6 topics, optional situation/feeling chips, depth toggle, optional 500-char question. Requires consent checkbox + explicit submit to call `/api/interpret`. | 僅送出時 / Only on submit |
+| **步驟 4 · 解讀結果 Result** | `#/result/N` | 顯示緊扣提問的白話主旨、文化典故與情境、2–3 個反思問題、引用來源與可展開的 Agentic RAG 檢索紀錄。 | Shows question-focused plain summary, cultural context, 2–3 reflection prompts, sources, and collapsible Agentic RAG log. | 否 / No |
+| **數位籤詩卡 Card** | `#/card/N` | 瀏覽器 Canvas 合成三款風格 PNG 下載，可勾選納入本次 AI 反思摘要打造個人化籤詩卡（不含原始提問）。 | Free browser Canvas PNG card in 3 styles, with opt-in personal AI reflection summary (never includes raw question). | 否 / No |
 
 ---
 
