@@ -956,7 +956,13 @@ function drawFrame(context, style, palette, random) {
     }
   }
 }
-async function drawCard(record, style, language) {
+function personalAiFor(record) {
+  const reading = state.reading;
+  if (!reading || reading.poemNumber !== record.number) return null;
+  if (!reading.data?.summary || reading.data.contentOrigin === 'fixed_evidence_limit_notice') return null;
+  return reading;
+}
+async function drawCard(record, style, language, aiReading = null) {
   const palette = CARD_STYLES[style];
   const canvas = document.createElement('canvas');
   canvas.width = CARD.width; canvas.height = CARD.height;
@@ -964,8 +970,12 @@ async function drawCard(record, style, language) {
   const serifZh = '"Noto Serif TC", "Songti TC", "PMingLiU", serif';
   const latin = 'Lora, Georgia, serif';
   const sans = '"DM Sans", system-ui, "PingFang TC", "Microsoft JhengHei", sans-serif';
+  const noteLang = aiReading ? aiReading.language : language;
+  const summary = aiReading
+    ? aiReading.data.summary.trim()
+    : (language === 'en' ? record.cultural_note_en : record.allusion_summary_zh);
   await Promise.all([
-    document.fonts.load('600 52px "Noto Serif TC"', record.title_zh + record.original_zh.join('') + record.allusion_summary_zh + '艋舺龍山寺觀音一百籤第首'),
+    document.fonts.load('600 52px "Noto Serif TC"', record.title_zh + record.original_zh.join('') + summary + '艋舺龍山寺觀音一百籤第首反思摘要'),
     document.fonts.load('italic 500 28px Lora'), document.fonts.load('500 24px "DM Sans"'),
   ]).catch(() => {});
   const image = await loadImage(palette.art);
@@ -1000,26 +1010,38 @@ async function drawCard(record, style, language) {
   context.strokeStyle = palette.accent; context.lineWidth = 1.5;
   context.beginPath(); context.moveTo(center - 60, y); context.lineTo(center + 60, y); context.stroke();
   y += 42;
-  const summary = language === 'en' ? record.cultural_note_en : record.allusion_summary_zh;
-  const bottom = 1470;
-  let size = language === 'en' ? 24 : 27, lines;
-  for (; size >= 18; size--) {
-    context.font = (language === 'en' ? '500 ' + size + 'px ' + latin : '500 ' + size + 'px ' + serifZh);
+  const bottom = 1465;
+  const noteFont = noteLang === 'en' ? latin : serifZh;
+  let size = noteLang === 'en' ? 24 : 26, lines;
+  for (; size >= 16; size--) {
+    context.font = '500 ' + size + 'px ' + noteFont;
     lines = wrapText(context, summary, 860);
-    if (y + lines.length * size * 1.55 <= bottom) break;
+    if (y + size * 1.4 + lines.length * size * 1.5 <= bottom) break;
   }
-  context.fillStyle = palette.muted;
-  context.fillText(language === 'en' ? 'CULTURAL NOTE' : '典故摘要', center, y - 4);
+  const maxLines = Math.max(1, Math.floor((bottom - (y + size * 1.4)) / (size * 1.5)));
+  if (lines.length > maxLines) {
+    lines = lines.slice(0, maxLines);
+    lines[lines.length - 1] = lines[lines.length - 1].replace(/[，。、；：,. ]+$/, '') + '…';
+  }
+  context.fillStyle = aiReading ? palette.accent : palette.muted;
+  context.font = '600 20px ' + (language === 'en' ? sans : serifZh);
+  context.fillText(aiReading
+    ? (language === 'en' ? 'PERSONAL AI REFLECTION' : '個人 AI 反思摘要')
+    : (language === 'en' ? 'CULTURAL NOTE' : '典故摘要'), center, y - 4);
   y += size * 1.4;
   context.fillStyle = palette.ink;
-  context.font = (language === 'en' ? '500 ' + size + 'px ' + latin : '500 ' + size + 'px ' + serifZh);
-  for (const line of lines) { context.fillText(line, center, y, 900); y += size * 1.55; }
+  context.font = '500 ' + size + 'px ' + noteFont;
+  for (const line of lines) { context.fillText(line, center, y, 900); y += size * 1.5; }
   const edit = record.grounded_translation?.payload.editorial_revision || record.editorial_revision;
   context.fillStyle = palette.muted;
   context.font = '500 19px ' + sans;
-  const footerLine1 = language === 'en'
-    ? (edit?.provisional ? 'Provisional English · ' : 'Editorial English draft · ') + 'Not an official temple translation · For cultural learning, not prediction'
-    : (edit?.provisional ? '英文暫譯 · ' : '英文編輯初稿 · ') + '非廟方官方英譯 · 僅供文化學習與反思，非未來預測';
+  const footerLine1 = aiReading
+    ? (language === 'en'
+      ? 'Includes personal AI reflection · Composed locally in your browser · For reflection, not prediction'
+      : '含個人 AI 反思摘要 · 僅於本機瀏覽器合成 · 僅供個人反思，非未來預測')
+    : (language === 'en'
+      ? (edit?.provisional ? 'Provisional English · ' : 'Editorial English draft · ') + 'Not an official temple translation · For cultural learning, not prediction'
+      : (edit?.provisional ? '英文暫譯 · ' : '英文編輯初稿 · ') + '非廟方官方英譯 · 僅供文化學習與反思，非未來預測');
   const footerLine2 = language === 'en'
     ? (record.verification.evidence_tier === 'official_journal'
       ? 'Verse checked against Lungshan Temple journal' + (record.source.issue ? ', issue ' + record.source.issue : '')
@@ -1031,9 +1053,26 @@ async function drawCard(record, style, language) {
   context.fillText(footerLine2, center, 1540, 920);
   return new Promise((resolve, reject) => canvas.toBlob(blob => blob ? resolve(blob) : reject(new Error('png')), 'image/png'));
 }
+let lastCardAutoKey = null;
 async function renderCard() {
   const record = state.current;
   if (!record) return;
+  const aiAvailable = personalAiFor(record);
+  const toggle = el('card-include-ai');
+  toggle.disabled = !aiAvailable;
+  if (!aiAvailable) {
+    toggle.checked = false;
+  } else if (state.previousStage === 'result' && lastCardAutoKey !== aiAvailable.key) {
+    toggle.checked = true;
+    lastCardAutoKey = aiAvailable.key;
+  }
+  el('card-go-reflect').hidden = !!aiAvailable;
+  setText('card-ai-hint', aiAvailable
+    ? bilingual('勾選後會將本次 AI 反思主旨印在卡片下方（僅在本機合成，不含原始提問，不額外呼叫 AI）。',
+      'When checked, your AI reflection summary appears on the card (composed locally, no raw question, no extra AI call).')
+    : bilingual('本籤尚未產生 AI 反思。若想製作個人化籤詩卡，可先進行 AI 反思。',
+      'No AI reflection for this lot yet. Generate one first to personalize your card.'));
+  const aiReading = aiAvailable && toggle.checked ? aiAvailable : null;
   const style = formValue('card-style') || 'ink';
   const language = isEn() ? 'en' : 'zh';
   const token = ++state.cardToken;
@@ -1042,19 +1081,21 @@ async function renderCard() {
   el('download-card').hidden = true;
   setText('card-status', bilingual('正在合成籤卡…', 'Composing your card…'));
   try {
-    const blob = await drawCard(record, style, language);
+    const blob = await drawCard(record, style, language, aiReading);
     if (token !== state.cardToken) return;
     if (state.cardUrl) URL.revokeObjectURL(state.cardUrl);
     state.cardUrl = URL.createObjectURL(blob);
     const preview = el('card-preview');
     preview.src = state.cardUrl;
-    preview.alt = bilingual('第 ' + record.number + ' 首「' + record.title_zh + '」籤詩卡，' + { ink: '水墨', woodcut: '木刻', vintage: '復古籤紙' }[style] + '風格',
-      'Poem card for lot ' + record.number + ', ' + record.title_zh + ', in ' + { ink: 'ink wash', woodcut: 'woodcut', vintage: 'vintage slip' }[style] + ' style');
+    preview.alt = bilingual('第 ' + record.number + ' 首「' + record.title_zh + '」' + (aiReading ? '個人化' : '') + '籤詩卡，' + { ink: '水墨', woodcut: '木刻', vintage: '復古籤紙' }[style] + '風格',
+      (aiReading ? 'Personalized poem card' : 'Poem card') + ' for lot ' + record.number + ', ' + record.title_zh + ', in ' + { ink: 'ink wash', woodcut: 'woodcut', vintage: 'vintage slip' }[style] + ' style');
     const download = el('download-card');
     download.href = state.cardUrl;
-    download.download = 'lungshan-lot-' + numberLabel(record.number) + '-' + style + '.png';
+    download.download = 'lungshan-lot-' + numberLabel(record.number) + '-' + style + (aiReading ? '-personal' : '') + '.png';
     download.hidden = false;
-    setText('card-status', bilingual('籤卡完成。未呼叫任何 AI 服務。', 'Card ready. No AI service was used.'));
+    setText('card-status', aiReading
+      ? bilingual('個人化籤卡完成（僅於本機合成，未額外呼叫 AI）。', 'Personalized card ready (composed locally, no extra AI call).')
+      : bilingual('籤卡完成。未呼叫任何 AI 服務。', 'Card ready. No AI service was used.'));
   } catch {
     if (token === state.cardToken) setText('card-status', bilingual('籤卡合成失敗，請重新整理後再試。', 'The card could not be composed. Refresh and try again.'));
   } finally {

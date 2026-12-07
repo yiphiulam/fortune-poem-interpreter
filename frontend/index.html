@@ -390,8 +390,8 @@
         <button type="button" class="back" id="card-back">← <span class="zh">返回</span><span class="en">Back</span></button>
         <p class="eyebrow"><span class="zh">文化紀念 · 免費</span><span class="en">Cultural keepsake · free</span></p>
         <h2 id="card-title" tabindex="-1"><span class="zh">數位籤詩卡</span><span class="en">Digital poem card</span></h2>
-        <p class="stage-intro zh">在你的瀏覽器內以固定版型合成，不呼叫 AI 圖片生成，也不包含你的個人問題或 AI 結果。</p>
-        <p class="stage-intro en">Composed in your browser from a fixed layout. No AI image generation, and it never includes your question or AI result.</p>
+        <p class="stage-intro zh">在你的瀏覽器內以固定版型合成，不呼叫 AI 圖片生成；可選擇是否納入本次 AI 反思摘要，絕不包含你的原始提問。</p>
+        <p class="stage-intro en">Composed in your browser from a fixed layout with no AI image generation. You can optionally include your AI reflection summary; your raw question is never included.</p>
       </div>
       <div class="card-layout">
         <form class="panel" id="card-form">
@@ -403,8 +403,13 @@
               <label class="chip"><input type="radio" name="card-style" value="vintage"><span>復古籤紙 <i>Vintage slip</i></span></label>
             </div>
           </fieldset>
-          <p class="hint zh">卡片包含：廟宇名稱、籤號、籤題、原始籤文、英文語境轉譯與文化摘要（依目前介面語言）。</p>
-          <p class="hint en">The card shows the temple, lot number, title, original verse, English translation and a cultural summary in the current interface language.</p>
+          <div class="card-personal">
+            <label class="consent"><input type="checkbox" id="card-include-ai"> <span class="zh">納入本次 AI 反思摘要（個人化版本）</span><span class="en">Include my AI reflection summary (personalized)</span></label>
+            <p id="card-ai-hint" class="hint"></p>
+            <button type="button" class="text-button" id="card-go-reflect" data-go="reflect" hidden><span class="zh">前往產生 AI 反思 →</span><span class="en">Generate an AI reflection first →</span></button>
+          </div>
+          <p class="hint zh">卡片包含：廟宇名稱、籤號、籤題、原始籤文、英文語境轉譯，以及文化典故摘要（或你勾選的 AI 反思摘要）。</p>
+          <p class="hint en">The card shows the temple, lot number, title, original verse, English translation, and either the cultural note or your AI reflection summary.</p>
           <div class="card-actions">
             <a id="download-card" class="primary" hidden><span class="zh">下載 PNG</span><span class="en">Download PNG</span> <span aria-hidden="true">↓</span></a>
           </div>

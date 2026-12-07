@@ -276,6 +276,9 @@ html[lang="en"] .landing h1 { font-size: clamp(1.85rem, 3.6vw, 3rem); }
 
 /* Card */
 .card-layout { display: grid; gap: 16px; align-items: start; }
+.card-personal { margin: 16px 0 10px; padding: 12px 14px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper); }
+.card-personal .consent { margin-top: 0; font-size: .9rem; }
+.card-personal .hint { margin-bottom: 0; }
 .card-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 14px; }
 .card-preview { background: var(--wash); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px; display: grid; place-items: center; }
 .card-preview img { width: auto; max-width: min(100%, 420px); max-height: 70vh; margin-inline: auto; aspect-ratio: 2 / 3; object-fit: contain; background: var(--paper); box-shadow: 0 4px 14px #24372D1C; transition: opacity .2s var(--ease); }
