@@ -110,8 +110,15 @@ The knowledge base combines multiple provenance-labelled layers backed by `data/
 
 - **隱私（Privacy）：** 個人問題、情境與心情選項、AI 解讀結果只存在瀏覽器當前分頁的記憶體中（不使用 `localStorage` / `sessionStorage`，不寫入 D1），關閉或重新整理即消失；OpenAI API 呼叫皆設定 `store: false`。  
   Questions, context chips, and AI results live only in page memory (no browser storage, no DB writes) and vanish on reload. All OpenAI chat requests set `store: false`.
-- **預算上限（Shared Budget Cap）：** 伺服器端透過 D1 `ai_budget` 單筆原子寫入強制控管 **US\$9.20（920 cents）** 的總額度，每次 `/api/interpret` 預留 `3` cents（含最多兩輪檢索、評估、改寫與生成），失敗嘗試亦計入，無法由前端繞過。  
-  Server-side D1 atomically enforces a shared **US\$9.20 (`920` cents)** cap, reserving `3` cents per `/api/interpret` request before any OpenAI call.
+- **預算上限（Shared Budget Cap）：** 伺服器端透過 D1 `ai_budget` 單筆原子寫入強制控管 **US\$9.20（920 cents）** 的總額度，每次 `/api/interpret` 預留 `3` cents（最多約 **306 次** AI 反思；含最多兩輪檢索、評估、改寫與生成），失敗嘗試亦計入，無法由前端繞過。  
+  Server-side D1 atomically enforces a shared **US\$9.20 (`920` cents)** cap, reserving `3` cents per `/api/interpret` request (up to **306 readings**) before any OpenAI call.
+- **單次提問 Token 用量與實際成本（Per-Request Tokens & Real Cost）：**
+  - 瀏覽 100 首籤詩、逐句註解、切換中英與製作免費數位籤詩卡皆為 **0 token / \$0**。
+  - 單次 AI 反思使用 `gpt-4o-mini`（`evaluate_evidence` 上限 350 output tokens、`rewrite_query` 上限 180 output tokens、`fortune_reading` 上限 1,500 output tokens）與 `text-embedding-3-small`（公開片段向量依籤快取）：
+    - **一般 1 輪完成：** 約 **3,500–5,500 tokens**，OpenAI 實際計費約 **US\$0.0008–US\$0.0015**（約 0.1 美分）。
+    - **觸發第 2 輪查詢改寫：** 約 **5,500–8,000 tokens**，OpenAI 實際計費約 **US\$0.0015–US\$0.0025**（約 0.2 美分）。
+    - 應用程式的 US\$0.03 D1 預留額度為保守安全緩衝（約為實際 API 費用的 15 倍），即使 306 次額度全數用完，OpenAI 實際帳單通常仍低於 US\$0.50。  
+  - Browsing all 100 poems, interactive notes, language switching, and free Canvas cards use **0 tokens / \$0**. A typical 1-round `/api/interpret` call uses **~3,500–5,500 tokens** (~**US\$0.0008–\$0.0015** real OpenAI cost); a 2-round call with 1 rewrite uses **~5,500–8,000 tokens** (~**US\$0.0015–\$0.0025**). The US\$0.03 D1 reservation is a conservative ~15× buffer, so even all 306 reserved readings typically cost under US\$0.50 on OpenAI.
 - **頻率與防重複（Rate & Duplicate Guard）：** 以 `cf-connecting-ip` 的 SHA-256 雜湊值於 Worker 記憶體內實作（不寫入 D1）：同請求並發回傳 `409 DUPLICATE_REQUEST`，每 4 秒最多 1 次、每 10 分鐘最多 8 次，超限回傳 `429 RATE_LIMITED`。  
   In-memory per-isolate guard keyed by SHA-256 of `cf-connecting-ip`: concurrent identical requests return `409 DUPLICATE_REQUEST`; clients are limited to 1 request per 4 s and 8 per 10 min (`429 RATE_LIMITED`).
 
