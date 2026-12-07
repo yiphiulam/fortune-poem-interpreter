@@ -152,7 +152,7 @@ function renderStage() {
   document.title = state.stage === 'landing'
     ? '籤詩白話解讀 · Fortune Poem Interpreter'
     : titles[state.stage] + ' · ' + siteName;
-  ({ select: renderSelect, poem: renderPoem, reflect: renderReflect, result: renderResult, card: renderCard })[state.stage]?.();
+  ({ culture: renderTossResult, select: renderSelect, poem: renderPoem, reflect: renderReflect, result: renderResult, card: renderCard })[state.stage]?.();
 }
 function updateSteps() {
   const reachable = {
@@ -182,6 +182,57 @@ el('mirror-lot').addEventListener('click', async () => {
 el('culture-random').addEventListener('click', async () => {
   go('select');
   if (await catalogReady) drawRandom();
+});
+
+/* ---------- Culture · Interactive moon-block demo (no AI, educational only) ---------- */
+let lastToss = null;
+function renderTossResult() {
+  if (!lastToss) return;
+  const info = {
+    divine: {
+      title: bilingual('聖筊（一平一凸）', 'Divine Sign (Flat + Convex)'),
+      desc: bilingual('在廟裡代表「允許賜籤」或「確認為此籤號」（確認籤號需連擲三次聖筊）。',
+        'At the temple, this means permission is granted—or a lot is confirmed (three in a row confirm a lot number).'),
+    },
+    smile: {
+      title: bilingual('笑筊（兩平面）', 'Smile Sign (Two Flat Sides)'),
+      desc: bilingual('在廟裡代表尚未決定或問題不夠明確，通常會重新稟告問題或重抽籤枝。',
+        'At the temple, this means undecided or unclear—visitors usually restate their question or draw again.'),
+    },
+    negative: {
+      title: bilingual('陰筊（兩凸面）', 'Negative Sign (Two Convex Sides)'),
+      desc: bilingual('在廟裡代表今日不允求籤，或抽到的籤號並非所賜（需放回重抽）。',
+        'At the temple, this means not granted today, or that the drawn lot is not the right one.'),
+    },
+  }[lastToss];
+  el('jiaobei-result').replaceChildren(
+    make('strong', { text: info.title }),
+    make('p', { text: info.desc }),
+  );
+}
+let tossing = false;
+el('toss-blocks')?.addEventListener('click', async () => {
+  if (tossing) return;
+  tossing = true;
+  const button = el('toss-blocks');
+  const pair = el('jiaobei-pair');
+  button.disabled = true;
+  if (!reduceMotion()) {
+    pair.classList.remove('tossing');
+    void pair.offsetWidth;
+    pair.classList.add('tossing');
+    await new Promise(resolve => setTimeout(resolve, 500));
+    pair.classList.remove('tossing');
+  }
+  const a = Math.random() < 0.5 ? 'flat' : 'convex';
+  const b = Math.random() < 0.5 ? 'flat' : 'convex';
+  const [first, second] = pair.querySelectorAll('.block');
+  first.className = 'block ' + a;
+  second.className = 'block ' + b;
+  lastToss = a !== b ? 'divine' : a === 'flat' ? 'smile' : 'negative';
+  renderTossResult();
+  button.disabled = false;
+  tossing = false;
 });
 
 /* ---------- Language ---------- */

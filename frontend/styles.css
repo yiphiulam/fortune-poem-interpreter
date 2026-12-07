@@ -116,7 +116,16 @@ html[lang="en"] .landing h1 { font-size: clamp(1.85rem, 3.6vw, 3rem); }
 .landing-art { position: relative; overflow: hidden; border-radius: 80px var(--radius) var(--radius) var(--radius); border: 1px solid var(--line); background: #E5D2B4; }
 .landing-art img { width: 100%; aspect-ratio: 3/2; object-fit: cover; }
 .landing-art figcaption { position: absolute; right: 10px; bottom: 10px; color: #FFF9E9; border-radius: 4px; padding: 3px 8px; font-size: .72rem; background: #1A2F25E0; }
-.facts { display: grid; gap: 10px; margin-top: 34px; padding-top: 22px; border-top: 1px solid var(--line); }
+.quick-guide { margin-top: 34px; padding-top: 24px; border-top: 1px solid var(--line); }
+.quick-guide-head { margin-bottom: 14px; }
+.quick-guide-head h2 { font-size: clamp(1.25rem, 3.2vw, 1.55rem); margin-top: 2px; }
+.guide-steps { display: grid; gap: 12px; list-style: none; margin: 0; padding: 0; }
+.guide-steps li { position: relative; display: grid; grid-template-columns: 36px 1fr; gap: 12px; align-items: start; padding: 14px 16px; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); }
+.guide-num { position: absolute; right: 12px; top: 10px; font: 600 .78rem var(--latin-serif); color: var(--gold); }
+.guide-icon { width: 34px; height: 34px; color: var(--green); flex: none; }
+.guide-steps strong { display: block; font-size: .95rem; font-family: var(--serif); margin-bottom: 2px; padding-right: 22px; }
+.guide-steps p { font-size: .84rem; color: var(--muted); line-height: 1.5; }
+.facts { display: grid; gap: 10px; margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line); }
 .facts p { display: flex; gap: 12px; align-items: baseline; color: var(--muted); font-size: .9rem; }
 .facts b { font: 600 1.6rem var(--latin-serif); color: var(--rust); min-width: 2ch; }
 
@@ -132,6 +141,33 @@ html[lang="en"] .landing h1 { font-size: clamp(1.85rem, 3.6vw, 3rem); }
 .culture-card[open] .culture-label::after { content: '−'; }
 .culture-card p, .culture-card > a, .culture-card .text-button { margin: 0 15px 13px; }
 .culture-card > a { display: inline-block; padding-block: 8px; }
+.ritual-guide { margin-top: 20px; }
+.ritual-guide h3 { font-size: clamp(1.3rem, 3.6vw, 1.65rem); margin: 4px 0 16px; }
+.ritual-steps { display: grid; gap: 12px; list-style: none; margin: 0; padding: 0; }
+.ritual-steps li { position: relative; padding: 14px 16px 14px 50px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper); }
+.ritual-steps li.ritual-highlight { border-color: var(--green); background: #EDF3EE; }
+.ritual-badge { position: absolute; left: 14px; top: 14px; display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--rust); color: #FFF5DF; font: 700 .82rem var(--latin-serif); }
+.ritual-highlight .ritual-badge { background: var(--green); }
+.ritual-steps strong { display: block; font-family: var(--serif); font-size: 1rem; margin-bottom: 4px; }
+.ritual-steps p { font-size: .86rem; color: var(--muted); line-height: 1.55; }
+.ritual-steps b { color: var(--ink); }
+.jiaobei-legend { display: grid; gap: 10px; margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--line); }
+.legend-item { display: grid; grid-template-columns: 76px 1fr; gap: 12px; align-items: center; padding: 10px 12px; border: 1px solid var(--line); border-radius: var(--radius); background: #FFFDF8; }
+.legend-item svg { width: 76px; height: 40px; }
+.legend-item strong { display: block; font-size: .9rem; }
+.legend-item p { font-size: .82rem; color: var(--muted); }
+.jiaobei-demo { margin-top: 18px; display: grid; gap: 18px; align-items: center; background: #F1E6CF; border-color: var(--line-strong); }
+.jiaobei-demo h3 { font-size: 1.3rem; margin: 4px 0 8px; }
+.jiaobei-stage { display: grid; gap: 12px; justify-items: center; text-align: center; padding: 18px 16px; border: 1px dashed var(--line-strong); border-radius: var(--radius); background: var(--panel); }
+.jiaobei-pair { display: flex; gap: 18px; align-items: center; justify-content: center; min-height: 62px; }
+.jiaobei-pair .block { width: 58px; height: 28px; border-radius: 50% 50% 14px 14px / 100% 100% 10px 10px; border: 2.5px solid #6E3322; transition: transform .35s var(--ease), background-color .25s; }
+.jiaobei-pair .block.flat { background: #F6F0E3; border-color: var(--rust); transform: rotate(-10deg) scaleY(-1); }
+.jiaobei-pair .block.convex { background: linear-gradient(180deg, #A95338, #7A3521); transform: rotate(10deg); }
+.jiaobei-pair.tossing .block { animation: block-toss .48s ease-in-out; }
+.jiaobei-pair.tossing .block:last-child { animation-delay: .06s; }
+@keyframes block-toss { 0% { transform: translateY(0) rotate(0); } 45% { transform: translateY(-20px) rotate(160deg); } 100% { transform: translateY(0) rotate(360deg); } }
+.jiaobei-result strong { display: block; font-family: var(--serif); font-size: 1.08rem; color: var(--rust); margin-bottom: 4px; }
+.jiaobei-result p { font-size: .88rem; color: var(--ink); max-width: 44ch; }
 
 /* Selection */
 .select-grid { display: grid; gap: 16px; }
@@ -290,8 +326,11 @@ html[lang="en"] .landing h1 { font-size: clamp(1.85rem, 3.6vw, 3rem); }
 @media (min-width: 560px) {
   .brand-text { display: block; }
   .step-label { display: inline; }
+  .guide-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .facts { grid-template-columns: repeat(3, 1fr); }
   .culture-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .ritual-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .jiaobei-legend { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .lots { grid-template-columns: repeat(10, minmax(0, 1fr)); }
   .translation-pair { grid-template-columns: 1fr 1fr; }
 }
@@ -315,6 +354,9 @@ html[lang="en"] .landing h1 { font-size: clamp(1.85rem, 3.6vw, 3rem); }
 }
 @media (min-width: 920px) {
   .landing { grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: clamp(32px, 4vw, 56px); padding-top: 8px; }
+  .guide-steps { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .ritual-steps { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .jiaobei-demo { grid-template-columns: minmax(0, 1.1fr) minmax(280px, .9fr); }
 }
 @media (min-width: 1000px) {
   .lots { grid-template-columns: repeat(10, minmax(0, 1fr)); }
