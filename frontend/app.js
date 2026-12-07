@@ -699,7 +699,7 @@ function renderGroundedTranslation(record) {
 }
 
 /* Tabs: WAI-ARIA tabs with arrow-key navigation */
-const tabs = () => [...document.querySelectorAll('#poem-tabs [role="tab"]')];
+const tabs = () => [...document.querySelectorAll('#poem-tabs [role="tab"]:not([hidden])')];
 function selectTab(name, focus = true) {
   state.tab = name;
   for (const tab of tabs()) {
