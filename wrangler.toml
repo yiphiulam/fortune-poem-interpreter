@@ -1,0 +1,13 @@
+name = "fortune-poem-interpreter-redesign"
+main = "dist/server/index.js"
+compatibility_date = "2025-10-01"
+compatibility_flags = ["nodejs_compat"]
+
+[build]
+command = "npm run build"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "fortune-poem-interpreter-redesign"
+database_id = "c10cce3a-880e-401c-9ada-3a3f45e1b3e1"
+migrations_dir = "drizzle"
