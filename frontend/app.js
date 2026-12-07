@@ -245,6 +245,7 @@ function renderPick() {
     make('p', { class: 'pick-number', text: numberLabel(pick.number) }),
     make('p', { class: 'pick-title', lang: 'zh-Hant', text: pick.title_zh }),
     make('p', { class: 'pick-line', lang: 'zh-Hant', text: pick.original_zh[0] + '……' }),
+    isEn() ? make('p', { class: 'hint', lang: 'en', text: pick.translation_en[0] }) : null,
   );
   confirm.disabled = false;
   confirm.textContent = bilingual('確認第 ' + pick.number + ' 首，開始閱讀 →', 'Confirm lot ' + pick.number + ' and read →');
@@ -334,9 +335,11 @@ function renderVerse(record) {
     isEn() ? make('span', { class: 'verse-en', lang: 'en', text: record.translation_en[index] }) : null);
     const basis = record.grounded_translation?.payload.line_basis?.[index];
     const detail = open ? make('div', { class: 'verse-detail', id: detailId },
-      make('p', { lang: 'zh-Hant', text: (isEn() ? 'Chinese note: ' : '白話：') + record.line_meanings_zh[index] }),
-      isEn() && basis?.rationale_en ? make('p', { text: 'Translation basis: ' + basis.rationale_en }) : null,
+      isEn()
+        ? make('p', { lang: 'en', text: basis?.rationale_en ? basis.rationale_en : record.translation_en[index] })
+        : make('p', { lang: 'zh-Hant', text: '白話：' + record.line_meanings_zh[index] }),
       isEn() ? make('p', { lang: 'en', text: 'Closer wording: ' + (record.close_translation_en || record.translation_en)[index] }) : null,
+      isEn() ? make('p', { class: 'hint', lang: 'zh-Hant', text: 'Chinese reference: ' + record.line_meanings_zh[index] }) : null,
       make('p', { class: 'hint', text: bilingual('本站編輯整理，非廟方解釋。', 'Editorial note, not the temple’s interpretation.') }),
     ) : null;
     return make('li', {}, button, detail);
@@ -384,17 +387,27 @@ function renderPanels(record) {
   setText('plain-meaning', en ? record.plain_meaning_en : record.plain_meaning_zh);
   el('guide-reflections').replaceChildren(...(en ? record.reflections_en : record.reflections_zh).map(text => make('li', { text })));
   // Lines
-  el('line-meanings').replaceChildren(...record.original_zh.map((line, index) => make('div', {},
-    make('dt', { lang: 'zh-Hant', text: line }),
-    make('dd', { lang: 'zh-Hant', text: record.line_meanings_zh[index] }),
-    make('dd', { class: 'line-en', lang: 'en', text: record.translation_en[index] }),
-  )));
+  const lineBases = record.grounded_translation?.payload?.line_basis || [];
+  el('line-meanings').replaceChildren(...record.original_zh.map((line, index) => {
+    const rationale = lineBases[index]?.rationale_en;
+    return en
+      ? make('div', {},
+        make('dt', { lang: 'zh-Hant', text: line }),
+        make('dd', { class: 'line-en', lang: 'en', text: record.translation_en[index] }),
+        rationale ? make('dd', { lang: 'en', text: rationale }) : null,
+      )
+      : make('div', {},
+        make('dt', { lang: 'zh-Hant', text: line }),
+        make('dd', { lang: 'zh-Hant', text: record.line_meanings_zh[index] }),
+        make('dd', { class: 'line-en', lang: 'en', text: record.translation_en[index] }),
+      );
+  }));
   // Story and imagery
   setText('guide-allusion', en ? record.cultural_note_en : record.allusion_summary_zh);
   el('guide-allusion').lang = en ? 'en' : 'zh-Hant';
-  setText('guide-allusion-alt', en ? '中文註解：' + record.allusion_summary_zh : '');
+  setText('guide-allusion-alt', '');
   setText('official-commentary', record.temple_commentary_summary_zh
-    ? bilingual('官方季刊摘要：' + record.temple_commentary_summary_zh, 'Official journal summary (Chinese): ' + record.temple_commentary_summary_zh) : '');
+    ? bilingual('官方季刊摘要：' + record.temple_commentary_summary_zh, 'Official journal note (original Chinese): ' + record.temple_commentary_summary_zh) : '');
   // English
   setText('translation', record.translation_en.join('\n'));
   const close = record.close_translation_en || record.translation_en;
@@ -443,9 +456,15 @@ function renderGroundedTranslation(record) {
   setText('grounded-source-note', record.source_note_en || '');
   const items = [];
   if (translation) {
-    for (const basis of translation.payload.line_basis) items.push(make('p', { text: basis.line + '. ' + basis.basis_zh + ' — ' + basis.rationale_en }));
+    for (const basis of translation.payload.line_basis) {
+      items.push(make('p', { text: isEn()
+        ? basis.line + '. ' + basis.rationale_en + ' (' + basis.basis_zh + ')'
+        : basis.line + '. ' + basis.basis_zh + ' — ' + basis.rationale_en }));
+    }
     for (const topic of translation.payload.topics_en) {
-      items.push(make('p', { text: topic.topic_zh + ' · ' + topic.label_en + bilingual('：原資料無此項的個別吉凶說明，不推測。', ': no topic-specific verdict in the source; none inferred.') }));
+      items.push(make('p', { text: isEn()
+        ? topic.label_en + ': no topic-specific verdict in the source; none inferred.'
+        : topic.topic_zh + ' · ' + topic.label_en + '：原資料無此項的個別吉凶說明，不推測。' }));
     }
     const sourceCheck = edit?.source_check || record.translation_source_check;
     if (sourceCheck) {
@@ -615,7 +634,7 @@ const FEELINGS = [['calm', '平靜', 'Calm'], ['anxious', '不安', 'Anxious'], 
 const formValue = name => document.querySelector('input[name="' + name + '"]:checked')?.value || '';
 function chip(name, value, zh, en, checked) {
   return make('label', { class: 'chip' }, make('input', { type: 'radio', name, value, checked }),
-    make('span', {}, zh, en ? make('i', { lang: 'en', text: en }) : null));
+    make('span', {}, isEn() ? (en || zh) : zh));
 }
 function renderSituations(keep = true) {
   const topic = formValue('topic') || 'general';
