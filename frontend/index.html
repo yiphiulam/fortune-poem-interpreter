@@ -35,106 +35,40 @@
 <main id="main">
   <p id="app-status" class="app-status" role="status" aria-live="polite"></p>
 
-  <!-- Page 01 · Landing -->
+  <!-- Page 01 · Landing (clean v2 design) -->
   <section id="stage-landing" class="stage" data-stage="landing" aria-labelledby="landing-title">
     <div class="wrap landing">
       <div class="landing-copy">
-        <p class="eyebrow"><span class="zh">艋舺龍山寺 · 觀音一百籤</span><span class="en">Bangka Lungshan Temple · Guanyin 100 Fortune Poems</span></p>
-        <h1 id="landing-title" tabindex="-1"><span class="zh">讀懂一首籤詩，<br>也讀懂它背後的文化。</span><span class="en">Understand a fortune poem, and the culture behind it.</span></h1>
-        <p class="lede zh">把籤紙上的文言詩句，轉成白話、典故與英文語境。AI 在這裡是文化導覽與反思夥伴：不預測未來，也不代表神明指示。</p>
-        <p class="lede en">Turn the classical verse on a temple slip into plain language, its cultural story and English context. AI acts as a cultural guide and reflection partner here. It does not predict the future or speak for the deity.</p>
+        <p class="eyebrow"><span class="zh">AI 解籤與反思小助手</span><span class="en">AI fortune poem &amp; reflection companion</span></p>
+        <h1 id="landing-title" tabindex="-1"><span class="zh">解籤</span><span class="en">Reading Fortune Poems</span></h1>
+        <p class="lede"><span class="zh">讀懂一首籤詩，也讀懂它背後的文化。</span><span class="en">Understand a fortune poem, and the culture behind it.</span></p>
+        <p class="disclaimer"><span class="zh">本解籤服務僅供娛樂與心靈參考，並非對未來的真實預測。</span><span class="en">This service is for entertainment and spiritual reflection only. It does not predict the future.</span></p>
         <div class="entries entries-grid">
           <button type="button" class="entry" data-go="draw">
             <span class="entry-mark" aria-hidden="true">壹</span>
-            <span class="entry-body">
-              <strong><span class="zh">線上求籤小遊戲</span><span class="en">Try drawing a lot online</span></strong>
-              <span class="zh">體驗默念、擲筊請示、搖籤與確認的趣味流程。</span>
-              <span class="en">Try the interactive moon-block and bamboo-tube drawing flow.</span>
-            </span>
+            <span class="entry-body"><strong><span class="zh">線上求籤小遊戲</span><span class="en">Try drawing a lot online</span></strong></span>
             <span class="entry-arrow" aria-hidden="true">→</span>
           </button>
           <button type="button" class="entry" id="entry-interpret">
             <span class="entry-mark" aria-hidden="true">貳</span>
-            <span class="entry-body">
-              <strong><span class="zh">我已有籤詩</span><span class="en">Interpret my fortune poem</span></strong>
-              <span class="zh">手上有龍山寺籤紙？輸入籤號讀白話、典故與英文。</span>
-              <span class="en">Holding a Lungshan slip? Find its number for meaning &amp; English.</span>
-            </span>
+            <span class="entry-body"><strong><span class="zh">已有籤詩</span><span class="en">I already have a poem</span></strong></span>
             <span class="entry-arrow" aria-hidden="true">→</span>
           </button>
           <button type="button" class="entry" id="entry-explore">
             <span class="entry-mark" aria-hidden="true">參</span>
-            <span class="entry-body">
-              <strong><span class="zh">探索籤詩文化</span><span class="en">Explore temple culture</span></strong>
-              <span class="zh">看龍山寺求籤六步驟圖解、試擲筊杯與知識小測驗。</span>
-              <span class="en">6-step temple infographic, moon-block demo &amp; poem quiz.</span>
-            </span>
+            <span class="entry-body"><strong><span class="zh">關於籤詩文化</span><span class="en">About fortune poem culture</span></strong></span>
             <span class="entry-arrow" aria-hidden="true">→</span>
           </button>
           <button type="button" class="entry" data-go="about">
             <span class="entry-mark" aria-hidden="true">肆</span>
-            <span class="entry-body">
-              <strong><span class="zh">關於我們與來源</span><span class="en">About us &amp; sources</span></strong>
-              <span class="zh">了解課堂專題理念、隱私保護與百首籤詩查核資料。</span>
-              <span class="en">Project overview, privacy commitment &amp; 100-poem source audits.</span>
-            </span>
+            <span class="entry-body"><strong><span class="zh">關於我們</span><span class="en">About us</span></strong></span>
             <span class="entry-arrow" aria-hidden="true">→</span>
           </button>
         </div>
       </div>
       <figure class="landing-art">
         <img src="/art/temple.webp" alt="" width="1260" height="840" fetchpriority="high">
-        <figcaption><span class="zh">艋舺 · 臺北｜插畫</span><span class="en">Bangka, Taipei · Illustration</span></figcaption>
       </figure>
-    </div>
-    <div class="wrap quick-guide" aria-labelledby="quick-guide-title">
-      <div class="quick-guide-head">
-        <p class="eyebrow"><span class="zh">30 秒快速上手</span><span class="en">Quick-start guide</span></p>
-        <h2 id="quick-guide-title"><span class="zh">四步驟讀懂你的籤詩</span><span class="en">Four steps from slip to reflection</span></h2>
-      </div>
-      <ol class="guide-steps">
-        <li>
-          <span class="guide-num" aria-hidden="true">01</span>
-          <svg class="guide-icon" viewBox="0 0 36 36" fill="none" aria-hidden="true"><rect x="11" y="13" width="14" height="19" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M15 13V6M18 13V4M21 13V7" stroke="#8F442D" stroke-width="1.8" stroke-linecap="round"/><path d="M11 21h14" stroke="#B89B62" stroke-width="1.4"/></svg>
-          <div>
-            <strong><span class="zh">對照籤號</span><span class="en">Match your lot</span></strong>
-            <p class="zh">輸入 1–100 籤號、關鍵字，或隨機探索一首。</p>
-            <p class="en">Search lots 1–100 by number or verse, or explore one at random.</p>
-          </div>
-        </li>
-        <li>
-          <span class="guide-num" aria-hidden="true">02</span>
-          <svg class="guide-icon" viewBox="0 0 36 36" fill="none" aria-hidden="true"><rect x="7" y="5" width="22" height="26" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M12 12h12M12 17h12M12 22h8" stroke="#8F442D" stroke-width="1.8" stroke-linecap="round"/></svg>
-          <div>
-            <strong><span class="zh">讀白話與典故</span><span class="en">Read meaning &amp; story</span></strong>
-            <p class="zh">點詩句看白話、典故與英文，全程免 AI 免費。</p>
-            <p class="en">Tap any line for plain language, story, and English—database only.</p>
-          </div>
-        </li>
-        <li>
-          <span class="guide-num" aria-hidden="true">03</span>
-          <svg class="guide-icon" viewBox="0 0 36 36" fill="none" aria-hidden="true"><path d="M6 15a9 9 0 0 1 9-9h6a9 9 0 0 1 0 18h-4l-6 5v-5.5A9 9 0 0 1 6 15Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="14" cy="15" r="1.4" fill="#8F442D"/><circle cx="18" cy="15" r="1.4" fill="#8F442D"/><circle cx="22" cy="15" r="1.4" fill="#8F442D"/></svg>
-          <div>
-            <strong><span class="zh">AI 反思（選用）</span><span class="en">Reflect with AI (optional)</span></strong>
-            <p class="zh">帶著自己的問題與處境，獲得有依據的反思。</p>
-            <p class="en">Bring your own question for a grounded, private reflection.</p>
-          </div>
-        </li>
-        <li>
-          <span class="guide-num" aria-hidden="true">04</span>
-          <svg class="guide-icon" viewBox="0 0 36 36" fill="none" aria-hidden="true"><rect x="8" y="4" width="20" height="28" rx="2" stroke="currentColor" stroke-width="1.8"/><rect x="11" y="8" width="14" height="9" rx="1" stroke="#B89B62" stroke-width="1.5"/><path d="M12 22h12M14 26h8" stroke="#8F442D" stroke-width="1.8" stroke-linecap="round"/></svg>
-          <div>
-            <strong><span class="zh">存個人籤詩卡</span><span class="en">Save a poem card</span></strong>
-            <p class="zh">瀏覽器免費合成三款風格 PNG，可選含 AI 摘要。</p>
-            <p class="en">Download a free PNG keepsake—with or without your AI summary.</p>
-          </div>
-        </li>
-      </ol>
-    </div>
-    <div class="wrap facts">
-      <p><b>100</b><span class="zh">首龍山寺觀音籤，每首附來源與審核狀態</span><span class="en">Lungshan Guanyin poems, each with sources and review status</span></p>
-      <p><b>0</b><span><span class="zh">次自動 AI 呼叫：閱讀籤詩只讀取資料庫</span><span class="en">automatic AI calls: reading a poem uses the database only</span></span></p>
-      <p><b>1</b><span><span class="zh">次確認：只有你按下送出，問題才會傳給 AI</span><span class="en">confirmation: your question reaches AI only when you send it</span></span></p>
     </div>
   </section>
 

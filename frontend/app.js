@@ -163,6 +163,9 @@ function renderStage() {
   ({ draw: renderDraw, culture: renderCulture, select: renderSelect, poem: renderPoem, reflect: renderReflect, result: renderResult, card: renderCard })[state.stage]?.();
 }
 function updateSteps() {
+  const nav = el('steps').closest('nav');
+  const inFlow = ['select', 'poem', 'reflect', 'result'].includes(state.stage);
+  if (nav) nav.hidden = !inFlow;
   const reachable = {
     select: state.catalog.length > 0,
     poem: !!state.current,
