@@ -28,3 +28,5 @@
 - https://help.openai.com/en/articles/5112595-best-practices-for-api-key-safety
 - https://help.openai.com/en/articles/9039756-managing-billing-for-chatgpt-and-the-api-platform
 - https://platform.openai.com/docs/guides/your-data
+
+2026-12 更新：公開介面已停用付費 AI 插畫籤卡，改為瀏覽器 Canvas 合成，不呼叫 OpenAI。/api/card-art 保留在程式中，但除非部署環境設定 CARD_ART_ENABLED=true，否則回傳 410。/api/interpret 另加每位使用者的重複請求與頻率限制（記憶體內、不寫入 D1），額度管理機制與既有 ai_budget 資料列不變。

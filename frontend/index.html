@@ -3,200 +3,426 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#234639">
+<meta name="theme-color" content="#244D3F">
+<meta name="description" content="艋舺龍山寺觀音一百籤的白話、典故與英文轉譯導覽。A bilingual cultural guide to Bangka Lungshan Temple's Guanyin 100 fortune poems.">
 <title>籤詩白話解讀 · Fortune Poem Interpreter</title>
 <!-- STYLES -->
 </head>
 <body>
-<header class="top wrap">
-  <a class="brand" href="#top"><span class="seal" aria-hidden="true">籤</span><span>籤詩白話解讀<small>FORTUNE POEM INTERPRETER</small></span></a>
-  <nav aria-label="Site navigation">
-    <a class="nav-link" href="#culture"><span class="zh">廟宇文化</span><span class="en">Temple culture</span></a>
-    <div class="toggle"><button id="zhBtn" type="button" aria-pressed="true">中文</button><button id="enBtn" type="button" aria-pressed="false">EN</button></div>
-  </nav>
+<a class="skip-link" href="#main"><span class="zh">跳到主要內容</span><span class="en">Skip to main content</span></a>
+
+<header class="top">
+  <div class="wrap top-inner">
+    <button class="brand" id="home-link" type="button">
+      <span class="seal" aria-hidden="true">籤</span>
+      <span class="brand-text"><span class="brand-name">籤詩白話解讀</span><small>FORTUNE POEM INTERPRETER</small></span>
+    </button>
+    <nav class="steps" aria-label="進度 Progress">
+      <ol id="steps">
+        <li><button type="button" data-step="select"><b>1</b><span class="step-label"><span class="zh">選籤</span><span class="en">Select</span></span></button></li>
+        <li><button type="button" data-step="poem"><b>2</b><span class="step-label"><span class="zh">讀籤</span><span class="en">Read</span></span></button></li>
+        <li><button type="button" data-step="reflect"><b>3</b><span class="step-label"><span class="zh">反思</span><span class="en">Reflect</span></span></button></li>
+        <li><button type="button" data-step="result"><b>4</b><span class="step-label"><span class="zh">解讀</span><span class="en">Result</span></span></button></li>
+      </ol>
+    </nav>
+    <div class="toggle lang-toggle" role="group" aria-label="語言 Language">
+      <button id="zhBtn" type="button" aria-pressed="true" lang="zh-Hant">中文</button>
+      <button id="enBtn" type="button" aria-pressed="false" lang="en">EN</button>
+    </div>
+  </div>
 </header>
-<main id="top" class="wrap">
-  <section class="hero">
-    <div class="hero-copy">
-      <p class="eyebrow zh">艋舺龍山寺 · 觀世音靈籤</p><p class="eyebrow en">Bangka Lungshan Temple · Guanyin lots</p>
-      <h1 class="zh">一支籤，<br>一段故事。</h1><h1 class="en">One poem.<br>A story to carry.</h1>
-      <p class="zh">讀懂手上的籤詩，認識它背後的典故，再把一張專屬插畫籤卡帶回家。</p>
-      <p class="en">Read the meaning behind your fortune poem, discover its cultural story, and take home a card illustrated just for you.</p>
-      <a class="primary" href="#reading"><span class="zh">開始解讀</span><span class="en">Read my poem</span><span aria-hidden="true">↓</span></a>
-    </div>
-    <figure class="hero-art">
-      <img src="/art/temple.webp" alt="" width="1260" height="840" fetchpriority="high">
-      <figcaption><span class="zh">艋舺 · 臺北｜插畫</span><span class="en">Bangka, Taipei · Illustration</span></figcaption>
-    </figure>
-  </section>
-  <section id="reading" class="reading" aria-labelledby="reading-title">
-    <div class="section-title">
-      <h2 id="reading-title"><span class="zh">讀你的籤詩</span><span class="en">Read your fortune poem</span></h2>
-      <p class="zh">完整收錄龍山寺版本 100 首：籤文、逐句白話、傳統籤解與典故。選一首即可閱讀，再帶著自己的問題反思。</p>
-      <p class="en">Explore all 100 lots in the Lungshan tradition: verses, plain-language meanings, traditional commentary and story notes. Choose a poem to begin.</p>
-    </div>
-    <div class="reading-grid">
-      <form id="reading-form" class="panel">
-        <div class="toggle modes" aria-label="Reading mode">
-          <button type="button" id="localMode" aria-pressed="true"><span class="zh">本地訪客</span><span class="en">Local visitor</span></button>
-          <button type="button" id="touristMode" aria-pressed="false"><span class="zh">旅人導覽</span><span class="en">Culture guide</span></button>
+
+<main id="main">
+  <p id="app-status" class="app-status" role="status" aria-live="polite"></p>
+
+  <!-- Page 01 · Landing -->
+  <section id="stage-landing" class="stage" data-stage="landing" aria-labelledby="landing-title">
+    <div class="wrap landing">
+      <div class="landing-copy">
+        <p class="eyebrow"><span class="zh">艋舺龍山寺 · 觀音一百籤</span><span class="en">Bangka Lungshan Temple · Guanyin 100 Fortune Poems</span></p>
+        <h1 id="landing-title" tabindex="-1"><span class="zh">讀懂一首籤詩，<br>也讀懂它背後的文化。</span><span class="en">Understand a fortune poem, and the culture behind it.</span></h1>
+        <p class="lede zh">把籤紙上的文言詩句，轉成白話、典故與英文語境。AI 在這裡是文化導覽與反思夥伴：不預測未來，也不代表神明指示。</p>
+        <p class="lede en">Turn the classical verse on a temple slip into plain language, its cultural story and English context. AI acts as a cultural guide and reflection partner here. It does not predict the future or speak for the deity.</p>
+        <div class="entries">
+          <button type="button" class="entry" id="entry-interpret">
+            <span class="entry-mark" aria-hidden="true">壹</span>
+            <span class="entry-body">
+              <strong><span class="zh">我已有籤詩</span><span class="en">Interpret my fortune poem</span></strong>
+              <span class="zh">手上有龍山寺的籤紙？找到相同籤號，閱讀白話含義、典故與英文轉譯。</span>
+              <span class="en">Holding a slip from Lungshan Temple? Find its number and read the meaning, story and English translation.</span>
+            </span>
+            <span class="entry-arrow" aria-hidden="true">→</span>
+          </button>
+          <button type="button" class="entry" id="entry-explore">
+            <span class="entry-mark" aria-hidden="true">貳</span>
+            <span class="entry-body">
+              <strong><span class="zh">探索籤詩文化</span><span class="en">Explore Taiwanese temple culture</span></strong>
+              <span class="zh">沒有籤紙也可以。認識籤筒、筊杯與籤詩裡的典故。</span>
+              <span class="en">No slip needed. Learn about bamboo lots, moon blocks and the stories inside the poems.</span>
+            </span>
+            <span class="entry-arrow" aria-hidden="true">→</span>
+          </button>
         </div>
-        <fieldset>
-          <legend><span class="zh">選擇籤號</span><span class="en">Choose a lot</span></legend>
-          <label class="field" for="lot-search"><span class="zh">搜尋籤號、籤題或詩句</span><span class="en">Search by number, title or verse</span></label>
-          <input id="lot-search" type="search" autocomplete="off" placeholder="1–100 · 詩句 / verse">
-          <label class="field" for="lot-range"><span class="zh">依籤號瀏覽</span><span class="en">Browse by number</span></label>
-          <select id="lot-range" aria-controls="lots"></select>
-          <div id="lots" class="lots"></div>
-          <p id="lot-count" class="hint" role="status"></p>
-        </fieldset>
-        <button type="button" class="draw" id="draw" disabled><span aria-hidden="true">⟳</span><span class="zh">隨機探索一首</span><span class="en">Explore a random poem</span></button>
-        <p class="hint zh">已有廟裡的籤紙時，請選相同籤系與籤號。隨機探索供認識籤詩文化。</p>
-        <p class="hint en">Have a temple slip? Match its poem set and number. Random exploration introduces the poems as a cultural activity.</p>
-        <label class="field" for="topic"><span class="zh">反思主題</span><span class="en">Reflection topic</span></label>
-        <select id="topic">
-          <option value="general">一般 / General</option><option value="wealth">求財 / Money</option><option value="relationship">婚姻與關係 / Relationships</option><option value="career">功名與工作 / Career</option><option value="study">學習 / Study</option><option value="health">健康 / Health</option>
-        </select>
-        <label class="field" for="question"><span class="zh">想帶著什麼問題來讀？（選填）</span><span class="en">What would you like to reflect on? (optional)</span></label>
-        <textarea id="question" maxlength="500" rows="3"></textarea>
-        <p class="hint zh">本站不保存你的問題。解讀時會將問題傳送至 OpenAI API，適用其資料保留政策。請避免輸入可辨識身分的資料。</p>
-        <p class="hint en">This site does not save your question. It sends it to the OpenAI API for the reading, subject to OpenAI’s data retention policy. Avoid identifying details.</p>
-        <button id="interpret" class="primary full" type="submit" disabled><span class="zh">依資料延伸 AI 反思</span><span class="en">Reflect with AI and sources</span><span aria-hidden="true">→</span></button>
-        <p class="status" id="status" role="status"></p>
-      </form>
-      <aside id="poem" class="poem-card" aria-live="polite">
-        <div class="poem-top"><span id="lot-label" class="lot-label">01</span><div><p class="eyebrow"><span class="zh">籤詩原文</span><span class="en">Original poem</span></p><h3 id="poem-title"></h3><p id="grade" class="hint"></p></div></div>
-        <blockquote id="poem-text"></blockquote>
-        <p class="eyebrow en">The poem in natural English</p>
-        <p id="translation" class="translation en"></p>
-        <p id="poem-uncertainty" class="hint" role="note" hidden></p>
-        <p class="hint en">Context-informed editorial translation · Bilingual review pending</p>
-        <h4 class="en">What the imagery suggests</h4>
-        <p id="meaning-preview" class="en"></p>
-        <details class="reference en">
-          <summary>Compare the closer wording</summary>
-          <p id="close-translation" class="translation"></p>
-          <p class="hint">A close-reading draft for comparing words and images. Read alongside the whole poem and its cultural context.</p>
-        </details>
-        <p id="evidence-label" class="evidence-label"></p>
-        <details id="poem-reference" class="reference">
-          <summary><span class="zh">查看來源與原文出處</span><span class="en">View source details</span></summary>
-          <p id="source-citation"></p>
-          <ul id="source-links" class="source-links"></ul>
-          <p id="text-notes" class="hint"></p>
-          <p class="hint zh">外部連結若無法開啟，可長按或右鍵複製連結至瀏覽器。官方季刊 PDF 較大，也可從<a href="https://www.lungshan.org.tw/lungshan/eBooks.php" target="_blank" rel="noopener noreferrer">季刊目錄</a>選擇期數。</p>
-          <p class="hint en">If a link does not open, copy it into your browser. Large official PDFs can also be found by issue in the <a href="https://www.lungshan.org.tw/lungshan/eBooks.php" target="_blank" rel="noopener noreferrer">journal archive</a>.</p>
-        </details>
-        <img class="lot-decoration" src="/art/bamboo.webp" width="480" height="400" alt="" loading="lazy">
-      </aside>
+      </div>
+      <figure class="landing-art">
+        <img src="/art/temple.webp" alt="" width="1260" height="840" fetchpriority="high">
+        <figcaption><span class="zh">艋舺 · 臺北｜插畫</span><span class="en">Bangka, Taipei · Illustration</span></figcaption>
+      </figure>
     </div>
-    <section id="poem-guide" class="poem-guide" aria-labelledby="guide-title" hidden>
-      <div class="section-title">
-        <h2 id="guide-title"><span class="zh">讀懂這首籤</span><span class="en">Understand this poem</span></h2>
-        <p class="zh">本站依籤文與來源整理的白話初稿，可直接閱讀；不代表廟方解釋。典故是文化敘事，並非每段都可當作史實。</p>
-        <p class="en">An editorial reading based on the verse and cited sources, available without AI generation. These drafts are not temple-approved; traditional stories are not necessarily historical facts.</p>
+    <div class="wrap facts">
+      <p><b>100</b><span class="zh">首龍山寺觀音籤，每首附來源與審核狀態</span><span class="en">Lungshan Guanyin poems, each with sources and review status</span></p>
+      <p><b>0</b><span><span class="zh">次自動 AI 呼叫：閱讀籤詩只讀取資料庫</span><span class="en">automatic AI calls: reading a poem uses the database only</span></span></p>
+      <p><b>1</b><span><span class="zh">次確認：只有你按下送出，問題才會傳給 AI</span><span class="en">confirmation: your question reaches AI only when you send it</span></span></p>
+    </div>
+  </section>
+
+  <!-- Explore path · culture primer -->
+  <section id="stage-culture" class="stage" data-stage="culture" aria-labelledby="culture-title" hidden>
+    <div class="wrap">
+      <div class="stage-head">
+        <button type="button" class="back" data-go="landing">← <span class="zh">返回首頁</span><span class="en">Home</span></button>
+        <p class="eyebrow"><span class="zh">探索籤詩文化</span><span class="en">Explore temple culture</span></p>
+        <h2 id="culture-title" tabindex="-1"><span class="zh">籤詩背後的文化</span><span class="en">Behind the fortune poem</span></h2>
+        <p class="stage-intro zh">點開每張卡片認識一個元素。接著可以瀏覽 100 首籤詩，或用竹籤隨機看一首。隨機探索只是文化學習，不等於在廟裡正式求籤。</p>
+        <p class="stage-intro en">Open a card to learn about one element. Then browse the 100 poems or pick one at random. Random exploration is for cultural learning; it is not a formal temple draw.</p>
       </div>
-      <div class="guide-grid">
-        <article class="panel"><h3><span class="zh">白話含義</span><span class="en">Meaning at a glance</span></h3><p id="plain-meaning"></p><h4><span class="zh">想一想</span><span class="en">Reflect</span></h4><ul id="guide-reflections"></ul></article>
-        <article class="panel"><h3><span class="zh">逐句讀懂</span><span class="en">Images in context</span></h3><dl id="line-meanings" class="line-meanings"></dl></article>
-        <article class="panel"><h3><span class="zh">籤題與典故</span><span class="en">Title and story</span></h3><p id="guide-allusion"></p><p id="official-commentary" class="hint"></p></article>
-        <article class="panel"><h3><span class="zh">傳統「解」與閱讀線索</span><span class="en">Traditional commentary &amp; reading notes</span></h3><blockquote id="traditional-explanation"></blockquote><p id="traditional-context" class="en"></p><p class="hint zh">傳統「解」來自所列民間轉錄來源。下方白話為本站整理，目前尚未加入廟方人員訪談。吉凶措辭屬傳統文化脈絡。</p><p class="hint en">The Chinese commentary is reproduced from the cited independent transcription. English reading notes are editorial. Practitioner interviews and bilingual review are still pending.</p></article>
+      <div class="culture-grid">
+        <details class="culture-card">
+          <summary><img src="/art/bamboo.webp" width="480" height="400" alt="" loading="lazy"><span class="culture-label"><span class="zh">籤筒與籤號</span><span class="en">The bamboo lot</span></span></summary>
+          <p class="zh">籤號用來對照同一間廟、同一套籤詩的原文。不同廟宇的同一號籤可能是不同的詩。</p>
+          <p class="en">The number on a bamboo lot matches a poem in that temple's own set. The same number can refer to a different verse at another temple.</p>
+        </details>
+        <details class="culture-card">
+          <summary><img src="/art/mirror.webp" width="480" height="400" alt="" loading="lazy"><span class="culture-label"><span class="zh">破鏡重圓</span><span class="en">The mended mirror</span></span></summary>
+          <p class="zh">第四首以破鏡重圓寫重聚。龍山寺季刊也引述《荊釵記》中王十朋與錢玉蓮的故事。</p>
+          <p class="en">Lot 4 uses a mended mirror as an image of reunion. The temple journal also discusses Wang Shipeng and Qian Yulian from <i>The Thorn Hairpin</i>.</p>
+          <button class="text-button" id="mirror-lot" type="button"><span class="zh">讀第四首</span><span class="en">Read lot 4</span> →</button>
+        </details>
+        <details class="culture-card">
+          <summary><img src="/art/mooncups.webp" width="480" height="400" alt="" loading="lazy"><span class="culture-label"><span class="zh">認識筊杯</span><span class="en">The moon blocks</span></span></summary>
+          <p class="zh">筊杯是兩片月牙形的器具，在廟裡用於擲筊。可參考廟方的求籤說明，了解現場流程。</p>
+          <p class="en">Jiaobei are a pair of crescent-shaped blocks used in temple rituals. The temple guide explains how they are used when drawing a lot.</p>
+          <a href="https://www.lungshan.org.tw/Tour_Guide/search" target="_blank" rel="noopener noreferrer"><span class="zh">廟方求籤說明</span><span class="en">Temple guide</span> ↗</a>
+        </details>
       </div>
-    </section>
-    <section id="grounded-section" class="panel practitioner-section" aria-labelledby="grounded-title">
-      <p class="eyebrow"><span class="zh">以本籤中文為錨點</span><span class="en">Grounded in this Chinese edition</span></p>
-      <h2 id="grounded-title"><span class="zh">英文轉譯與來源邊界</span><span class="en">English translation &amp; source boundaries</span></h2>
-      <p id="grounded-status"></p><p id="translation-uncertainty" role="note" hidden></p><p id="grounded-source-note" lang="en"></p>
-      <details class="reference"><summary><span class="zh">主題對照與逐句依據</span><span class="en">Topic labels &amp; line-by-line basis</span></summary><div id="grounded-basis"></div></details>
-      <p><a href="/api/grounded-translations.csv"><span class="zh">下載 100 首英文轉譯表（UTF-8 CSV）</span><span class="en">Download the 100-poem English table (UTF-8 CSV)</span></a></p>
-      <form id="translation-feedback-form">
-        <label for="translation-feedback-category"><span class="zh">回報這首的翻譯問題（只記錄籤號、版本與分類）</span><span class="en">Report unclear translation (lot, version and category only)</span></label>
-        <select id="translation-feedback-category"><option value="unclear">不易理解 / Unclear</option><option value="meaning">寓意 / Meaning</option><option value="allusion">典故 / Allusion</option><option value="tone">語氣 / Tone</option><option value="terminology">用詞 / Terminology</option></select>
-        <button id="translation-feedback-submit" type="submit" class="secondary" disabled><span class="zh">送出翻譯回報</span><span class="en">Report unclear translation</span></button>
-        <p id="translation-feedback-status" role="status"></p>
-      </form>
-    </section>
-    <section id="translation-section" class="panel practitioner-section" aria-labelledby="translation-title">
-      <p class="eyebrow"><span class="zh">逐首核對版本</span><span class="en">References checked poem by poem</span></p>
-      <h2 id="translation-title"><span class="zh">英文參考與核對紀錄</span><span class="en">English references &amp; text checks</span></h2>
-      <p class="zh">以下僅為標示句子的英文短摘錄。四句原文相符不等於英文已經專業審定，也不代表廟方授權。本站完整英文仍是待審初稿。</p>
-      <p class="en">These are short excerpts for the stated lines or images. Matching the Chinese does not certify translation accuracy or temple approval. This site’s full English version remains a draft.</p>
-      <p id="translation-coverage" class="hint"></p>
-      <p id="translation-status" role="status"></p>
-      <div id="translation-references"></div>
-      <details class="reference"><summary><span class="zh">查看本籤的版本差異</span><span class="en">Compare this lot’s editions</span></summary><div id="translation-audit"></div></details>
-      <p><a href="/api/translation-audit" target="_blank" rel="noopener"><span class="zh">完整 100 首核對紀錄（JSON）</span><span class="en">Full 100-poem audit (JSON)</span></a></p>
-    </section>
-    <section id="practitioner-section" class="panel practitioner-section" aria-labelledby="practitioner-title">
-      <p class="eyebrow"><span class="zh">有出處的人類解讀</span><span class="en">A documented human perspective</span></p>
-      <h2 id="practitioner-title"><span class="zh">解籤者原話與出處</span><span class="en">Practitioner words &amp; sources</span></h2>
-      <p class="zh">原文短引述直接取自署名出版物，保留作者與頁碼，可回到原頁核對。公開著作摘錄與親自訪談逐字稿分開標示；英文為本站初譯。</p>
-      <p class="en">Short quotations preserve the exact Chinese wording, named author and page reference. Published writing is distinguished from interview transcripts. English translations are editorial drafts.</p>
-      <p id="quote-coverage" class="hint" role="status"></p>
-      <div class="quote-examples"><button type="button" id="quote-lot-29" class="secondary"><span class="zh">看第 29 首原話</span><span class="en">View lot 29 quotation</span></button><button type="button" id="quote-lot-44" class="secondary"><span class="zh">看第 44 首原話</span><span class="en">View lot 44 quotation</span></button></div>
-      <p id="quote-status" role="status"></p>
-      <div id="practitioner-quotes"></div>
-    </section>
-    <section id="result" class="results" aria-labelledby="result-title" hidden>
-      <div class="section-title"><h2 id="result-title" tabindex="-1"><span class="zh">你的籤詩解讀</span><span class="en">Your interpretation</span></h2><p id="result-meta"></p></div>
+      <div class="stage-actions">
+        <button type="button" class="primary" data-go="select"><span class="zh">瀏覽 100 首籤詩</span><span class="en">Browse the 100 poems</span> <span aria-hidden="true">→</span></button>
+        <button type="button" class="secondary" id="culture-random"><span class="zh">用竹籤隨機探索</span><span class="en">Explore one at random</span></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Page 02 · Poem selection -->
+  <section id="stage-select" class="stage" data-stage="select" aria-labelledby="select-title" hidden>
+    <div class="wrap">
+      <div class="stage-head">
+        <button type="button" class="back" id="select-back">← <span class="zh">返回</span><span class="en">Back</span></button>
+        <p class="eyebrow"><span class="zh">步驟 1 / 4 · 選擇籤號</span><span class="en">Step 1 of 4 · Choose a lot</span></p>
+        <h2 id="select-title" tabindex="-1"><span class="zh">找到你的籤詩</span><span class="en">Find your poem</span></h2>
+        <p class="stage-intro zh">艋舺龍山寺觀音一百籤。手上有籤紙時，請對照相同籤系與籤號。</p>
+        <p class="stage-intro en">Bangka Lungshan Temple's Guanyin 100 set. If you have a slip, match the same poem set and number.</p>
+      </div>
+      <div class="select-grid">
+        <div class="panel">
+          <label class="field" for="lot-search"><span class="zh">搜尋籤號、籤題或詩句</span><span class="en">Search by number, title or verse</span></label>
+          <input id="lot-search" type="search" inputmode="search" autocomplete="off" placeholder="1–100 · 詩句 / verse">
+          <label class="field" for="lot-range"><span class="zh">依籤號區間瀏覽</span><span class="en">Browse by number range</span></label>
+          <select id="lot-range" aria-controls="lots"></select>
+          <div id="lots" class="lots" role="group" aria-label="籤號 Lot numbers"></div>
+          <p id="lot-count" class="hint" role="status"></p>
+        </div>
+        <aside class="panel select-side" aria-label="已選籤號 Selected lot">
+          <div id="pick-preview" class="pick-preview" aria-live="polite"></div>
+          <button type="button" class="primary full" id="confirm-lot" disabled></button>
+          <div class="explore-box">
+            <div class="tube" id="tube" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><i></i></div>
+            <div>
+              <button type="button" class="secondary" id="draw" disabled><span class="zh">隨機探索一首</span><span class="en">Explore a random poem</span></button>
+              <p class="hint zh">隨機探索僅供文化學習，不具宗教抽籤效力；抽出的籤號仍需你確認。</p>
+              <p class="hint en">Random exploration is for cultural learning and has no religious validity as a draw. You still confirm the number.</p>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Page 03 · Cultural interpretation (database only) -->
+  <section id="stage-poem" class="stage" data-stage="poem" aria-labelledby="poem-heading" hidden>
+    <div class="wrap">
+      <div class="stage-head">
+        <button type="button" class="back" data-go="select">← <span class="zh">重新選籤</span><span class="en">Choose another lot</span></button>
+        <p class="eyebrow"><span class="zh">步驟 2 / 4 · 文化解讀</span><span class="en">Step 2 of 4 · Cultural reading</span></p>
+        <h2 id="poem-heading" tabindex="-1"></h2>
+        <p class="source-badge db-badge"><span class="zh">資料庫內容 · 未使用 AI</span><span class="en">From the database · no AI used</span></p>
+      </div>
+      <div class="poem-layout">
+        <article class="slip" aria-labelledby="poem-heading">
+          <div class="slip-top">
+            <span id="slip-number" class="slip-number"></span>
+            <div>
+              <button type="button" class="title-term" id="slip-title" aria-controls="term-panel" aria-expanded="false"></button>
+              <p id="slip-grade" class="hint"></p>
+            </div>
+          </div>
+          <p class="hint verse-hint"><span class="zh">點選任一句，看這一句的白話說明。</span><span class="en">Select a line to see what it means.</span></p>
+          <ol id="verse" class="verse"></ol>
+          <div id="term-chips" class="term-chips"></div>
+          <div id="term-panel" class="term-panel" role="region" aria-live="polite" hidden></div>
+          <p id="evidence-label" class="evidence-label"></p>
+          <p id="poem-uncertainty" class="notice" role="note" hidden></p>
+          <img class="slip-decoration" src="/art/bamboo.webp" width="480" height="400" alt="" loading="lazy">
+        </article>
+        <div class="tabs">
+          <div class="tablist" role="tablist" aria-label="解讀內容 Reading sections" id="poem-tabs">
+            <button role="tab" type="button" id="tab-meaning" aria-controls="panel-meaning" data-tab="meaning"><span class="zh">白話含義</span><span class="en">Meaning</span></button>
+            <button role="tab" type="button" id="tab-lines" aria-controls="panel-lines" data-tab="lines"><span class="zh">逐句解釋</span><span class="en">Line by line</span></button>
+            <button role="tab" type="button" id="tab-allusion" aria-controls="panel-allusion" data-tab="allusion"><span class="zh">典故意象</span><span class="en">Story &amp; imagery</span></button>
+            <button role="tab" type="button" id="tab-english" aria-controls="panel-english" data-tab="english"><span class="zh">英文轉譯</span><span class="en">English</span></button>
+            <button role="tab" type="button" id="tab-traditional" aria-controls="panel-traditional" data-tab="traditional"><span class="zh">傳統籤解</span><span class="en">Traditional</span></button>
+            <button role="tab" type="button" id="tab-sources" aria-controls="panel-sources" data-tab="sources"><span class="zh">來源審核</span><span class="en">Sources</span></button>
+          </div>
+
+          <div role="tabpanel" id="panel-meaning" aria-labelledby="tab-meaning" class="tabpanel" tabindex="0">
+            <h3><span class="zh">白話含義</span><span class="en">Meaning at a glance</span></h3>
+            <p id="plain-meaning" class="reading-text"></p>
+            <h4><span class="zh">想一想</span><span class="en">Reflect</span></h4>
+            <ul id="guide-reflections" class="plain-list"></ul>
+            <p class="hint zh">以上為本站依籤文與來源整理的白話初稿與反思問題，非 AI 即時生成，也不代表廟方解釋。</p>
+            <p class="hint en">An editorial reading and reflection prompts prepared from the verse and cited sources. Not generated live by AI and not the temple's own interpretation.</p>
+          </div>
+
+          <div role="tabpanel" id="panel-lines" aria-labelledby="tab-lines" class="tabpanel" tabindex="0" hidden>
+            <h3><span class="zh">逐句解釋</span><span class="en">Line by line</span></h3>
+            <dl id="line-meanings" class="line-meanings"></dl>
+          </div>
+
+          <div role="tabpanel" id="panel-allusion" aria-labelledby="tab-allusion" class="tabpanel" tabindex="0" hidden>
+            <h3><span class="zh">籤題、典故與意象</span><span class="en">Title, story and imagery</span></h3>
+            <p id="guide-allusion" class="reading-text"></p>
+            <p id="guide-allusion-alt" class="hint"></p>
+            <p id="official-commentary" class="hint"></p>
+            <p class="hint zh">典故是文化敘事，並非每段都可當作史實，也不代表個人的未來。</p>
+            <p class="hint en">Traditional stories are cultural narratives. They are not all historical fact, and they do not describe your future.</p>
+          </div>
+
+          <div role="tabpanel" id="panel-english" aria-labelledby="tab-english" class="tabpanel" tabindex="0" hidden>
+            <h3><span class="zh">英文轉譯</span><span class="en">English translation</span></h3>
+            <div class="translation-pair">
+              <section>
+                <h4><span class="zh">語境轉譯（主要版本）</span><span class="en">In context (primary)</span></h4>
+                <p id="translation" class="translation" lang="en"></p>
+              </section>
+              <section>
+                <h4><span class="zh">較接近原文的譯法（對照用初稿）</span><span class="en">Closer to the wording (comparison draft)</span></h4>
+                <p id="close-translation" class="translation" lang="en"></p>
+                <p id="close-note" class="hint"></p>
+              </section>
+            </div>
+            <p id="grounded-status" class="evidence-label"></p>
+            <p id="translation-uncertainty" class="notice" role="note" hidden></p>
+            <p id="grounded-source-note" class="hint" lang="en"></p>
+            <details class="reference"><summary><span class="zh">逐句依據與主題對照</span><span class="en">Line-by-line basis and topic labels</span></summary><div id="grounded-basis"></div></details>
+            <details class="reference" id="references-details"><summary><span class="zh">其他英文參考與版本核對</span><span class="en">Other English references and edition checks</span></summary>
+              <p class="hint zh">以下僅為標示句子的英文短摘錄。四句原文相符不等於英文已經專業審定，也不代表廟方授權。</p>
+              <p class="hint en">Short excerpts for the stated lines only. Matching the Chinese does not certify translation accuracy or temple approval.</p>
+              <p id="translation-coverage" class="hint"></p>
+              <p id="translation-status" role="status"></p>
+              <div id="translation-references"></div>
+              <div id="translation-audit"></div>
+              <p><a href="/api/translation-audit" target="_blank" rel="noopener"><span class="zh">完整 100 首核對紀錄（JSON）</span><span class="en">Full 100-poem audit (JSON)</span></a></p>
+            </details>
+            <form id="translation-feedback-form" class="feedback">
+              <label for="translation-feedback-category"><span class="zh">這首的英文哪裡不清楚？（只記錄籤號、版本與分類）</span><span class="en">Is the English unclear? (records lot, version and category only)</span></label>
+              <div class="inline-form">
+                <select id="translation-feedback-category"><option value="unclear">不易理解 / Unclear</option><option value="meaning">寓意 / Meaning</option><option value="allusion">典故 / Allusion</option><option value="tone">語氣 / Tone</option><option value="terminology">用詞 / Terminology</option></select>
+                <button id="translation-feedback-submit" type="submit" class="secondary" disabled><span class="zh">送出回報</span><span class="en">Report</span></button>
+              </div>
+              <p id="translation-feedback-status" class="hint" role="status"></p>
+            </form>
+            <p><a href="/api/grounded-translations.csv"><span class="zh">下載 100 首英文轉譯表（UTF-8 CSV）</span><span class="en">Download the 100-poem English table (UTF-8 CSV)</span></a></p>
+          </div>
+
+          <div role="tabpanel" id="panel-traditional" aria-labelledby="tab-traditional" class="tabpanel" tabindex="0" hidden>
+            <h3><span class="zh">傳統籤解</span><span class="en">Traditional commentary</span></h3>
+            <blockquote id="traditional-explanation" lang="zh-Hant"></blockquote>
+            <p id="traditional-provenance" class="hint"></p>
+            <p id="grade-note" class="hint"></p>
+            <h4><span class="zh">解籤者原話與出處</span><span class="en">Practitioner words and sources</span></h4>
+            <p id="quote-coverage" class="hint"></p>
+            <p id="quote-status" role="status"></p>
+            <div id="practitioner-quotes"></div>
+          </div>
+
+          <div role="tabpanel" id="panel-sources" aria-labelledby="tab-sources" class="tabpanel" tabindex="0" hidden>
+            <h3><span class="zh">資料來源與審核狀態</span><span class="en">Sources and review status</span></h3>
+            <dl id="review-status" class="status-list"></dl>
+            <p id="source-citation"></p>
+            <ul id="source-links" class="source-links"></ul>
+            <p id="text-notes" class="hint"></p>
+            <p class="hint zh">外部連結若無法開啟，可複製連結至瀏覽器。官方季刊 PDF 較大，也可從<a href="https://www.lungshan.org.tw/lungshan/eBooks.php" target="_blank" rel="noopener noreferrer">季刊目錄</a>選擇期數。</p>
+            <p class="hint en">If a link does not open, copy it into your browser. Large official PDFs can also be found by issue in the <a href="https://www.lungshan.org.tw/lungshan/eBooks.php" target="_blank" rel="noopener noreferrer">journal archive</a>.</p>
+          </div>
+        </div>
+      </div>
+      <div class="stage-actions">
+        <button type="button" class="primary" data-go="reflect"><span class="zh">下一步：與 AI 反思（選用）</span><span class="en">Next: reflect with AI (optional)</span> <span aria-hidden="true">→</span></button>
+        <button type="button" class="secondary" data-go="card"><span class="zh">製作免費籤詩卡</span><span class="en">Make a free poem card</span></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Page 04 · AI reflection -->
+  <section id="stage-reflect" class="stage" data-stage="reflect" aria-labelledby="reflect-title" hidden>
+    <div class="wrap">
+      <div class="stage-head">
+        <button type="button" class="back" data-go="poem">← <span class="zh">回到籤詩</span><span class="en">Back to the poem</span></button>
+        <p class="eyebrow"><span class="zh">步驟 3 / 4 · AI 反思（選用）</span><span class="en">Step 3 of 4 · AI reflection (optional)</span></p>
+        <h2 id="reflect-title" tabindex="-1"><span class="zh">帶著自己的處境讀這首籤</span><span class="en">Read the poem with your situation in mind</span></h2>
+        <p class="stage-intro zh">AI 會先檢索本籤的資料庫內容，確認依據足夠後才產生白話反思；依據不足時會直接說明限制。它不會預測結果，也不提供醫療、法律或財務決定。</p>
+        <p class="stage-intro en">AI first retrieves this poem's database entries and writes a reflection only when the evidence is sufficient. Otherwise it explains the limits. It does not predict outcomes or give medical, legal or financial decisions.</p>
+      </div>
+      <div class="reflect-grid">
+        <form id="reflect-form" class="panel" novalidate>
+          <fieldset class="chip-field">
+            <legend><span class="zh">反思主題</span><span class="en">Reflection topic</span></legend>
+            <div class="chips" id="topic-chips">
+              <label class="chip"><input type="radio" name="topic" value="general" checked><span>一般 <i>General</i></span></label>
+              <label class="chip"><input type="radio" name="topic" value="relationship"><span>感情 <i>Relationships</i></span></label>
+              <label class="chip"><input type="radio" name="topic" value="career"><span>工作 <i>Career</i></span></label>
+              <label class="chip"><input type="radio" name="topic" value="study"><span>學業 <i>Study</i></span></label>
+              <label class="chip"><input type="radio" name="topic" value="wealth"><span>財務 <i>Money</i></span></label>
+              <label class="chip"><input type="radio" name="topic" value="health"><span>健康 <i>Health</i></span></label>
+            </div>
+            <p id="topic-note" class="hint"></p>
+          </fieldset>
+          <fieldset class="chip-field">
+            <legend><span class="zh">具體是哪一種情況？（選填）</span><span class="en">Which situation, more specifically? (optional)</span></legend>
+            <p class="hint zh">同樣問「工作」，求職、轉職與升遷是不同的問題。選一項能讓反思更貼近你的處境。</p>
+            <p class="hint en">"Career" can mean looking for a job, changing jobs or seeking promotion. These are different questions; choosing one helps the reflection fit.</p>
+            <div class="chips" id="situation-chips"></div>
+          </fieldset>
+          <fieldset class="chip-field">
+            <legend><span class="zh">此刻的心情（選填，不會被記錄）</span><span class="en">How you feel right now (optional, never stored)</span></legend>
+            <div class="chips" id="mood-chips"></div>
+          </fieldset>
+          <fieldset class="chip-field">
+            <legend><span class="zh">說明深度</span><span class="en">Level of detail</span></legend>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="depth" value="local" checked><span><span class="zh">簡潔白話</span><span class="en">Concise</span></span></label>
+              <label class="chip"><input type="radio" name="depth" value="tourist"><span><span class="zh">多一點文化背景</span><span class="en">More cultural background</span></span></label>
+            </div>
+          </fieldset>
+          <label class="field" for="question"><span class="zh">想帶著什麼問題來讀？（選填）</span><span class="en">What would you like to reflect on? (optional)</span></label>
+          <textarea id="question" maxlength="500" rows="4" aria-describedby="question-count privacy-note"></textarea>
+          <div class="question-tools">
+            <span id="question-count" class="hint" aria-live="polite"></span>
+            <button type="button" class="text-button" id="clear-question"><span class="zh">清除個人問題</span><span class="en">Clear my question</span></button>
+          </div>
+          <div id="privacy-note" class="privacy">
+            <p class="zh"><b>送出前請注意：</b>按下送出後，籤號、主題、上方選項與你的問題會傳送至 OpenAI API 以產生回應。本站不把問題寫入資料庫，問題與結果只存在這個分頁的記憶體中，關閉或重新整理即消失。OpenAI 依其 API 資料政策處理請求，本站無法保證第三方零保留。請勿輸入姓名、病歷、帳號等可辨識資料。</p>
+            <p class="en"><b>Before you send:</b> the lot number, topic, the options above and your question are sent to the OpenAI API to generate a response. This site does not write your question to its database; the question and result stay only in this tab's memory and disappear when you close or reload it. OpenAI handles requests under its API data policy; this site cannot promise zero retention by a third party. Avoid names, medical records, account numbers or other identifying details.</p>
+            <label class="consent"><input type="checkbox" id="consent"> <span class="zh">我了解以上內容，同意送出</span><span class="en">I understand and agree to send</span></label>
+          </div>
+          <p id="ai-availability" class="notice" role="status" hidden></p>
+          <button id="interpret" class="primary full" type="submit"><span id="interpret-label"></span><span aria-hidden="true">→</span></button>
+          <div id="reflect-status" class="status-box" role="status" aria-live="polite" hidden></div>
+        </form>
+        <aside class="panel recap" aria-label="本籤摘要 Poem recap">
+          <p class="eyebrow" id="recap-label"></p>
+          <p id="recap-title" class="recap-title"></p>
+          <p id="recap-verse" class="recap-verse" lang="zh-Hant"></p>
+          <p id="recap-english" class="recap-english" lang="en"></p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Page 05 · Interpretation result -->
+  <section id="stage-result" class="stage" data-stage="result" aria-labelledby="result-title" hidden>
+    <div class="wrap">
+      <div class="stage-head">
+        <button type="button" class="back" data-go="reflect">← <span class="zh">修改問題</span><span class="en">Edit my question</span></button>
+        <p class="eyebrow"><span class="zh">步驟 4 / 4 · 解讀結果</span><span class="en">Step 4 of 4 · Your reading</span></p>
+        <h2 id="result-title" tabindex="-1"></h2>
+        <p id="result-origin" class="source-badge"></p>
+        <p id="result-lang-note" class="hint" hidden></p>
+      </div>
+      <p id="limit-notice" class="notice" role="note" hidden></p>
       <div class="result-grid">
-        <article class="panel"><h3><span class="zh">白話主旨</span><span class="en">Plain-language reading</span></h3><p id="summary"></p></article>
-        <article class="panel"><h3><span class="zh">留給自己的問題</span><span class="en">Questions to reflect on</span></h3><ol id="prompts"></ol></article>
+        <article class="panel result-main">
+          <h3><span class="zh">白話主旨</span><span class="en">The poem, in plain language</span></h3>
+          <p id="summary" class="reading-text lead-text"></p>
+        </article>
+        <article class="panel">
+          <h3><span class="zh">反思問題</span><span class="en">Questions to reflect on</span></h3>
+          <ol id="prompts" class="plain-list numbered"></ol>
+        </article>
+        <article class="panel">
+          <h3><span class="zh">文化典故與情境</span><span class="en">Cultural story and context</span></h3>
+          <p id="allusion" class="reading-text"></p>
+          <p id="story" class="reading-text"></p>
+        </article>
+        <article class="panel">
+          <h3><span class="zh">資料來源</span><span class="en">Sources</span></h3>
+          <ul id="sources" class="source-links"></ul>
+        </article>
       </div>
-      <details class="panel story" id="story-details">
-        <summary><span class="zh">展開典故與文化脈絡</span><span class="en">Explore the story and cultural context</span></summary>
-        <div><p id="allusion"></p><p id="story"></p></div>
-      </details>
-      <div id="sources" class="sources"></div>
-      <p id="evidence-status" class="status" role="status" hidden></p>
+      <p class="hint boundary zh">籤詩是文化與反思的材料，不是確定的未來預測。涉及健康、法律、財務或人身安全的決定，請諮詢合適的專業人士，並由你自己做決定。</p>
+      <p class="hint boundary en">Fortune poems are material for cultural learning and reflection, not certain predictions. For decisions about health, law, money or personal safety, consult a qualified professional and make the decision yourself.</p>
       <details class="panel story" id="retrieval-details">
-        <summary><span class="zh">資料檢查過程</span><span class="en">How sources were checked</span></summary>
+        <summary><span class="zh">資料檢查過程（Agentic RAG 檢索紀錄）</span><span class="en">How sources were checked (Agentic RAG log)</span></summary>
         <p id="retrieval-overview"></p>
         <ol id="retrieval-rounds"></ol>
       </details>
-      <div class="keepsake">
-        <div>
-          <p class="eyebrow"><span class="zh">文化紀念</span><span class="en">A cultural keepsake</span></p>
-          <h3><span class="zh">製作我的籤詩卡</span><span class="en">Make my poem card</span></h3>
-          <p class="zh">選一種畫風，為這首籤詩生成一張新插畫。可下載包含原文與英文初譯的 PNG。</p>
-          <p class="en">Choose an art style and generate a fresh illustration for this poem. Download a PNG with the Chinese verse and context-informed English rendering.</p>
-          <label class="field" for="art-style"><span class="zh">插畫風格</span><span class="en">Illustration style</span></label>
-          <select id="art-style"><option value="ink">水墨 / Ink wash</option><option value="print">木刻 / Woodcut</option><option value="watercolor">水彩 / Watercolor</option></select>
-          <p class="hint zh">生成只使用公開籤詩資料與畫風，通常需等待數十秒。</p>
-          <p class="hint en">Image generation uses the public poem and your selected style. It can take a minute or more.</p>
-          <div class="card-actions">
-            <button id="make-card" class="primary" type="button"><span class="zh">生成專屬插畫</span><span class="en">Generate my illustration</span><span aria-hidden="true">↗</span></button>
-            <a id="download-card" class="secondary" hidden><span class="zh">下載 PNG</span><span class="en">Download PNG</span><span aria-hidden="true">↓</span></a>
-          </div>
-          <p id="art-status" class="status" role="status"></p>
-        </div>
-        <figure class="card-preview"><img id="card-preview" src="/art/mirror.webp" width="480" height="400" alt="" loading="lazy"><figcaption id="card-caption"><span class="zh">插畫示意</span><span class="en">Sample illustration</span></figcaption><p id="save-hint" class="hint" hidden><span class="zh">手機也可長按籤卡圖片儲存。</span><span class="en">On mobile, you can also touch and hold the card image to save it.</span></p></figure>
+      <div class="stage-actions">
+        <button type="button" class="primary" data-go="card"><span class="zh">製作免費籤詩卡</span><span class="en">Make a free poem card</span></button>
+        <button type="button" class="secondary" data-go="poem"><span class="zh">回到資料庫解讀</span><span class="en">Back to the database reading</span></button>
+        <button type="button" class="text-button" id="clear-session"><span class="zh">清除本次問題與結果</span><span class="en">Clear this question and result</span></button>
       </div>
-    </section>
+    </div>
   </section>
-  <section id="culture" aria-labelledby="culture-title">
-    <div class="section-title"><h2 id="culture-title"><span class="zh">籤詩背後的文化</span><span class="en">Behind the fortune poem</span></h2></div>
-    <div class="culture-grid">
-      <details class="culture-card">
-        <summary><img src="/art/bamboo.webp" width="480" height="400" alt="" loading="lazy"><span class="culture-label"><span class="zh">籤筒與籤號</span><span class="en">The bamboo lot</span></span></summary>
-        <p class="zh">籤號用來對照同一間廟、同一套籤詩的原文。不同廟宇的同一號籤可能是不同的詩。</p><p class="en">The number on a bamboo lot matches a poem in that temple’s own set. The same number can refer to a different verse at another temple.</p>
-      </details>
-      <details class="culture-card">
-        <summary><img src="/art/mirror.webp" width="480" height="400" alt="" loading="lazy"><span class="culture-label"><span class="zh">破鏡重圓</span><span class="en">The mended mirror</span></span></summary>
-        <p class="zh">第四首以破鏡重圓寫重聚。龍山寺季刊也引述《荊釵記》中王十朋與錢玉蓮的故事。</p><p class="en">Lot 4 uses a mended mirror as an image of reunion. The temple journal also discusses Wang Shipeng and Qian Yulian from <i>The Thorn Hairpin</i>.</p>
-        <button class="text-button" id="mirror-lot" type="button"><span class="zh">讀第四首</span><span class="en">Read lot 4</span> →</button>
-      </details>
-      <details class="culture-card">
-        <summary><img src="/art/mooncups.webp" width="480" height="400" alt="" loading="lazy"><span class="culture-label"><span class="zh">認識筊杯</span><span class="en">The moon blocks</span></span></summary>
-        <p class="zh">筊杯是兩片月牙形的器具，在廟裡用於擲筊。可參考廟方的求籤說明，了解現場流程。</p><p class="en">Jiaobei are a pair of crescent-shaped blocks used in temple rituals. The temple guide explains how they are used when drawing a lot.</p>
-        <a href="https://www.lungshan.org.tw/Tour_Guide/search" target="_blank" rel="noopener"><span class="zh">廟方求籤說明</span><span class="en">Temple guide</span> ↗</a>
-      </details>
+
+  <!-- Free digital poem card -->
+  <section id="stage-card" class="stage" data-stage="card" aria-labelledby="card-title" hidden>
+    <div class="wrap">
+      <div class="stage-head">
+        <button type="button" class="back" id="card-back">← <span class="zh">返回</span><span class="en">Back</span></button>
+        <p class="eyebrow"><span class="zh">文化紀念 · 免費</span><span class="en">Cultural keepsake · free</span></p>
+        <h2 id="card-title" tabindex="-1"><span class="zh">數位籤詩卡</span><span class="en">Digital poem card</span></h2>
+        <p class="stage-intro zh">在你的瀏覽器內以固定版型合成，不呼叫 AI 圖片生成，也不包含你的個人問題或 AI 結果。</p>
+        <p class="stage-intro en">Composed in your browser from a fixed layout. No AI image generation, and it never includes your question or AI result.</p>
+      </div>
+      <div class="card-layout">
+        <form class="panel" id="card-form">
+          <fieldset class="chip-field">
+            <legend><span class="zh">版型風格</span><span class="en">Style</span></legend>
+            <div class="chips stacked">
+              <label class="chip"><input type="radio" name="card-style" value="ink" checked><span>水墨 <i>Ink wash</i></span></label>
+              <label class="chip"><input type="radio" name="card-style" value="woodcut"><span>木刻 <i>Woodcut</i></span></label>
+              <label class="chip"><input type="radio" name="card-style" value="vintage"><span>復古籤紙 <i>Vintage slip</i></span></label>
+            </div>
+          </fieldset>
+          <p class="hint zh">卡片包含：廟宇名稱、籤號、籤題、原始籤文、英文語境轉譯與文化摘要（依目前介面語言）。</p>
+          <p class="hint en">The card shows the temple, lot number, title, original verse, English translation and a cultural summary in the current interface language.</p>
+          <div class="card-actions">
+            <a id="download-card" class="primary" hidden><span class="zh">下載 PNG</span><span class="en">Download PNG</span> <span aria-hidden="true">↓</span></a>
+          </div>
+          <p id="card-status" class="hint" role="status"></p>
+          <p class="hint zh">手機也可長按右側籤卡圖片儲存。</p>
+          <p class="hint en">On mobile you can also touch and hold the card image to save it.</p>
+        </form>
+        <figure class="card-preview">
+          <img id="card-preview" alt="" width="1080" height="1620">
+        </figure>
+      </div>
     </div>
   </section>
 </main>
+
 <footer class="wrap footer">
-  <p class="zh">收錄觀世音靈籤 100 首。第 1–10、16、35、37、46、47 首籤文已對照龍山寺官方季刊圖版；其餘依民間轉錄比對，另列補充查證與異文。傳統「解」轉錄自知籤意，尚未逐首核對廟方原件。英文已逐首編輯審查，未解疑義標為暫譯；全部仍待真人雙語與解籤文化覆核，非廟方官方英譯。籤詩供文化學習與反思，不能預測未來；重大決定請尋求專業意見。</p>
-  <p class="en">All 100 Guanyin lots are included. Verses 1–10, 16, 35, 37, 46 and 47 were checked against official temple journal facsimiles; other records retain compared transcriptions, scoped checks and variant notes. Traditional commentary is transcribed via Pdways and has not all been checked against temple originals. English has received an AI editorial review, with unresolved points marked provisional. Every translation still awaits human bilingual and cultural review; none is an official temple translation. Poems support cultural reflection, not predictions.</p>
+  <p class="zh">收錄觀世音靈籤 100 首。第 1–10、16、35、37、46、47 首籤文已對照龍山寺官方季刊圖版；其餘依民間轉錄比對，另列補充查證與異文。傳統「解」轉錄自知籤意，尚未逐首核對廟方原件。英文已逐首編輯審查，未解疑義標為暫譯；全部仍待真人雙語與解籤文化覆核，非廟方官方英譯。本站為課堂專題，籤詩供文化學習與反思，不能預測未來，也不代表神明或廟方。</p>
+  <p class="en">All 100 Guanyin lots are included. Verses 1–10, 16, 35, 37, 46 and 47 were checked against official temple journal facsimiles; other records retain compared transcriptions, scoped checks and variant notes. Traditional commentary is transcribed via Pdways and has not all been checked against temple originals. English has received an AI editorial review, with unresolved points marked provisional. Every translation still awaits human bilingual and cultural review; none is an official temple translation. This is a student project: the poems support cultural learning and reflection, not predictions, and nothing here speaks for the deity or the temple.</p>
 </footer>
 <!-- SCRIPT -->
 </body>
