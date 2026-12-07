@@ -43,22 +43,40 @@
         <h1 id="landing-title" tabindex="-1"><span class="zh">讀懂一首籤詩，<br>也讀懂它背後的文化。</span><span class="en">Understand a fortune poem, and the culture behind it.</span></h1>
         <p class="lede zh">把籤紙上的文言詩句，轉成白話、典故與英文語境。AI 在這裡是文化導覽與反思夥伴：不預測未來，也不代表神明指示。</p>
         <p class="lede en">Turn the classical verse on a temple slip into plain language, its cultural story and English context. AI acts as a cultural guide and reflection partner here. It does not predict the future or speak for the deity.</p>
-        <div class="entries">
-          <button type="button" class="entry" id="entry-interpret">
+        <div class="entries entries-grid">
+          <button type="button" class="entry" data-go="draw">
             <span class="entry-mark" aria-hidden="true">壹</span>
             <span class="entry-body">
+              <strong><span class="zh">線上求籤小遊戲</span><span class="en">Try drawing a lot online</span></strong>
+              <span class="zh">體驗默念、擲筊請示、搖籤與確認的趣味流程。</span>
+              <span class="en">Try the interactive moon-block and bamboo-tube drawing flow.</span>
+            </span>
+            <span class="entry-arrow" aria-hidden="true">→</span>
+          </button>
+          <button type="button" class="entry" id="entry-interpret">
+            <span class="entry-mark" aria-hidden="true">貳</span>
+            <span class="entry-body">
               <strong><span class="zh">我已有籤詩</span><span class="en">Interpret my fortune poem</span></strong>
-              <span class="zh">手上有龍山寺的籤紙？找到相同籤號，閱讀白話含義、典故與英文轉譯。</span>
-              <span class="en">Holding a slip from Lungshan Temple? Find its number and read the meaning, story and English translation.</span>
+              <span class="zh">手上有龍山寺籤紙？輸入籤號讀白話、典故與英文。</span>
+              <span class="en">Holding a Lungshan slip? Find its number for meaning &amp; English.</span>
             </span>
             <span class="entry-arrow" aria-hidden="true">→</span>
           </button>
           <button type="button" class="entry" id="entry-explore">
-            <span class="entry-mark" aria-hidden="true">貳</span>
+            <span class="entry-mark" aria-hidden="true">參</span>
             <span class="entry-body">
-              <strong><span class="zh">探索籤詩文化</span><span class="en">Explore Taiwanese temple culture</span></strong>
-              <span class="zh">沒有籤紙也可以。認識籤筒、筊杯與籤詩裡的典故。</span>
-              <span class="en">No slip needed. Learn about bamboo lots, moon blocks and the stories inside the poems.</span>
+              <strong><span class="zh">探索籤詩文化</span><span class="en">Explore temple culture</span></strong>
+              <span class="zh">看龍山寺求籤六步驟圖解、試擲筊杯與知識小測驗。</span>
+              <span class="en">6-step temple infographic, moon-block demo &amp; poem quiz.</span>
+            </span>
+            <span class="entry-arrow" aria-hidden="true">→</span>
+          </button>
+          <button type="button" class="entry" data-go="about">
+            <span class="entry-mark" aria-hidden="true">肆</span>
+            <span class="entry-body">
+              <strong><span class="zh">關於我們與來源</span><span class="en">About us &amp; sources</span></strong>
+              <span class="zh">了解課堂專題理念、隱私保護與百首籤詩查核資料。</span>
+              <span class="en">Project overview, privacy commitment &amp; 100-poem source audits.</span>
             </span>
             <span class="entry-arrow" aria-hidden="true">→</span>
           </button>
@@ -117,6 +135,41 @@
       <p><b>100</b><span class="zh">首龍山寺觀音籤，每首附來源與審核狀態</span><span class="en">Lungshan Guanyin poems, each with sources and review status</span></p>
       <p><b>0</b><span><span class="zh">次自動 AI 呼叫：閱讀籤詩只讀取資料庫</span><span class="en">automatic AI calls: reading a poem uses the database only</span></span></p>
       <p><b>1</b><span><span class="zh">次確認：只有你按下送出，問題才會傳給 AI</span><span class="en">confirmation: your question reaches AI only when you send it</span></span></p>
+    </div>
+  </section>
+
+  <!-- 壹 · Online drawing game -->
+  <section id="stage-draw" class="stage" data-stage="draw" aria-labelledby="draw-title" hidden>
+    <div class="wrap">
+      <div class="stage-head">
+        <button type="button" class="back" data-go="landing">← <span class="zh">返回首頁</span><span class="en">Home</span></button>
+        <p class="eyebrow"><span class="zh">互動文化體驗 · 免費免 AI</span><span class="en">Interactive cultural demo · no AI</span></p>
+        <h2 id="draw-title" tabindex="-1"><span class="zh">線上求籤小遊戲</span><span class="en">Draw a lot online</span></h2>
+        <p class="hint"><span class="zh">小遊戲僅供文化體驗，不具宗教效力；各廟實際做法略有不同。</span><span class="en">A cultural simulation for learning only; it has no religious validity and temple practices vary.</span></p>
+      </div>
+      <div class="draw-layout">
+        <ol class="draw-steps" id="draw-steps" aria-label="求籤步驟 Drawing steps">
+          <li data-draw-step="0"><span class="zh">默念問題</span><span class="en">Think of a question</span></li>
+          <li data-draw-step="1"><span class="zh">擲筊請示</span><span class="en">Ask with moon blocks</span></li>
+          <li data-draw-step="2"><span class="zh">搖籤抽籤</span><span class="en">Shake out a lot</span></li>
+          <li data-draw-step="3"><span class="zh">擲筊確認</span><span class="en">Confirm the lot</span></li>
+        </ol>
+        <div class="panel draw-stage">
+          <div class="draw-visual" aria-hidden="true">
+            <div class="tube" id="draw-tube"><span></span><span></span><span></span><span></span><span></span><span></span><i></i></div>
+            <div class="blocks" id="draw-blocks"><span class="draw-block"></span><span class="draw-block"></span></div>
+          </div>
+          <div class="draw-text" aria-live="polite">
+            <h3 id="draw-step-title"></h3>
+            <p id="draw-step-text"></p>
+            <p id="draw-result" class="draw-result"></p>
+          </div>
+          <div class="draw-actions">
+            <button type="button" class="primary" id="draw-action"></button>
+            <button type="button" class="text-button" id="draw-restart" hidden><span class="zh">重新開始</span><span class="en">Start over</span></button>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -250,9 +303,62 @@
         </div>
       </section>
 
+      <!-- Interactive fortune poem quiz -->
+      <section class="panel quiz" aria-labelledby="quiz-title">
+        <div class="quiz-head">
+          <h3 id="quiz-title"><span class="zh">籤詩知識小遊戲</span><span class="en">Fortune poem quiz</span></h3>
+          <p id="quiz-score" class="hint" aria-live="polite"></p>
+        </div>
+        <p id="quiz-question" class="quiz-question"></p>
+        <div id="quiz-prompt" class="quiz-prompt"></div>
+        <div id="quiz-options" class="quiz-options" role="group"></div>
+        <div id="quiz-feedback" class="quiz-feedback" aria-live="polite" hidden></div>
+        <div class="stage-actions">
+          <button type="button" class="secondary" id="quiz-next"><span class="zh">換一題</span><span class="en">Next question</span></button>
+          <button type="button" class="text-button" id="quiz-read" hidden><span class="zh">閱讀這首籤</span><span class="en">Read this poem</span> →</button>
+        </div>
+      </section>
+
       <div class="stage-actions">
         <button type="button" class="primary" data-go="select"><span class="zh">瀏覽 100 首籤詩</span><span class="en">Browse the 100 poems</span> <span aria-hidden="true">→</span></button>
+        <button type="button" class="secondary" data-go="draw"><span class="zh">玩線上求籤小遊戲</span><span class="en">Try drawing a lot online</span></button>
         <button type="button" class="secondary" id="culture-random"><span class="zh">用竹籤隨機探索</span><span class="en">Explore one at random</span></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 肆 · About us & sources -->
+  <section id="stage-about" class="stage" data-stage="about" aria-labelledby="about-title" hidden>
+    <div class="wrap about">
+      <div class="stage-head">
+        <button type="button" class="back" data-go="landing">← <span class="zh">返回首頁</span><span class="en">Home</span></button>
+        <p class="eyebrow"><span class="zh">專案說明與資料溯源</span><span class="en">Project overview &amp; provenance</span></p>
+        <h2 id="about-title" tabindex="-1"><span class="zh">關於我們與資料來源</span><span class="en">About us &amp; sources</span></h2>
+      </div>
+      <div class="about-grid">
+        <article class="panel">
+          <h3><span class="zh">這是什麼</span><span class="en">What this is</span></h3>
+          <p class="zh">「籤詩白話解讀」是一個結合 AI、人機互動與臺灣廟宇文化的專題，幫助本地使用者與外國旅客理解艋舺龍山寺觀音一百籤的白話意思、典故與生活情境。</p>
+          <p class="en">Fortune Poem Interpreter is a student project combining AI, human–computer interaction, and Taiwanese temple culture to help locals and travelers understand Bangka Lungshan Temple's Guanyin 100 fortune poems.</p>
+          <p class="zh">AI 在這裡是文化導覽與反思夥伴，不預測未來，也不代表神明或廟方。</p>
+          <p class="en">AI acts as a cultural guide and reflection partner here. It does not predict the future or speak for the deity or the temple.</p>
+        </article>
+        <article class="panel">
+          <h3><span class="zh">你的問題與隱私</span><span class="en">Your question &amp; privacy</span></h3>
+          <p class="zh">閱讀籤詩、瀏覽典故與製作數位籤詩卡都不會使用 AI。只有在「AI 反思」頁勾選同意並按下送出時，問題才會傳給 OpenAI 產生回應。本站不儲存問題與結果，關閉分頁即消失。</p>
+          <p class="en">Reading poems, exploring stories, and making poem cards never use AI. Only when you consent and submit on the reflection page is your question sent to OpenAI. Nothing is stored in our database; closing the tab clears it.</p>
+        </article>
+        <article class="panel about-wide">
+          <h3><span class="zh">資料來源與審核狀態</span><span class="en">Sources &amp; review status</span></h3>
+          <p class="zh">收錄觀世音靈籤 100 首。第 1–10、16、35、37、46、47 首籤文已對照龍山寺官方季刊圖版；其餘依民間轉錄比對，另列補充查證與異文。傳統「解」轉錄自知籤意，尚未逐首核對廟方原件。英文已逐首編輯審查並以中文雜湊值錨定，未解疑義標為暫譯；全部仍待真人雙語與解籤文化覆核，非廟方官方英譯。</p>
+          <p class="en">All 100 Guanyin lots are included. Verses 1–10, 16, 35, 37, 46, and 47 were checked against official temple journal facsimiles; others retain compared transcriptions and variant notes. Traditional commentary is transcribed via Pdways. English has received AI editorial review anchored to the Chinese source hash, with unresolved points marked provisional; human bilingual review remains pending.</p>
+          <ul class="source-links">
+            <li><a href="https://www.lungshan.org.tw/lungshan/eBooks.php" target="_blank" rel="noopener noreferrer"><span class="zh">龍山寺季刊目錄</span><span class="en">Lungshan Temple journal archive</span> ↗</a></li>
+            <li><a href="https://www.lungshan.org.tw/Tour_Guide/search" target="_blank" rel="noopener noreferrer"><span class="zh">龍山寺求籤說明</span><span class="en">Lungshan Temple guide to drawing lots</span> ↗</a></li>
+            <li><a href="/api/translation-audit" target="_blank" rel="noopener"><span class="zh">100 首英文核對紀錄（JSON）</span><span class="en">100-poem English audit (JSON)</span></a></li>
+            <li><a href="/api/grounded-translations.csv"><span class="zh">100 首英文轉譯表（CSV）</span><span class="en">100-poem English table (CSV)</span></a></li>
+          </ul>
+        </article>
       </div>
     </div>
   </section>

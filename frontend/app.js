@@ -26,7 +26,10 @@ function make(tag, props = {}, ...children) {
 const link = (href, text) => make('a', { href, target: '_blank', rel: 'noopener noreferrer', text });
 
 const POEM_STAGES = ['poem', 'reflect', 'result', 'card'];
-const STAGES = ['landing', 'culture', 'select', ...POEM_STAGES];
+const STAGES = ['landing', 'draw', 'culture', 'about', 'select', ...POEM_STAGES];
+const uiLang = () => isEn() ? 'en' : 'zh-Hant';
+const wait = ms => new Promise(resolve => setTimeout(resolve, ms));
+const shuffle = list => { const copy = [...list]; for (let i = copy.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [copy[i], copy[j]] = [copy[j], copy[i]]; } return copy; };
 const state = {
   catalog: [],
   current: null,          // confirmed poem
@@ -45,6 +48,9 @@ const state = {
   healthAt: 0,
   cardToken: 0,
   cardUrl: null,
+  draw: { step: 0, outcome: null, lot: null, busy: false },
+  quiz: null,
+  score: { right: 0, total: 0 },
 };
 const quoteRequests = new Map();        // public quotations only
 const translationRequests = new Map();  // public translation references only
@@ -91,7 +97,7 @@ let routeToken = 0, firstRoute = true;
 async function route() {
   const token = ++routeToken;
   const { name, number } = parseHash();
-  if (name !== 'landing' && name !== 'culture') {
+  if (!['landing', 'about'].includes(name)) {
     const loaded = await catalogReady;
     if (token !== routeToken) return;
     if (!loaded) return showStage('landing');
@@ -141,7 +147,9 @@ function showStage(name) {
 function renderStage() {
   const titles = {
     landing: bilingual('籤詩白話解讀', 'Fortune Poem Interpreter'),
+    draw: bilingual('線上求籤小遊戲', 'Draw a lot online'),
     culture: bilingual('探索籤詩文化', 'Explore temple culture'),
+    about: bilingual('關於我們與來源', 'About & sources'),
     select: bilingual('選擇籤號', 'Choose a lot'),
     poem: bilingual('文化解讀', 'Cultural reading'),
     reflect: bilingual('AI 反思', 'AI reflection'),
@@ -152,7 +160,7 @@ function renderStage() {
   document.title = state.stage === 'landing'
     ? '籤詩白話解讀 · Fortune Poem Interpreter'
     : titles[state.stage] + ' · ' + siteName;
-  ({ culture: renderTossResult, select: renderSelect, poem: renderPoem, reflect: renderReflect, result: renderResult, card: renderCard })[state.stage]?.();
+  ({ draw: renderDraw, culture: renderCulture, select: renderSelect, poem: renderPoem, reflect: renderReflect, result: renderResult, card: renderCard })[state.stage]?.();
 }
 function updateSteps() {
   const reachable = {
@@ -183,6 +191,152 @@ el('culture-random').addEventListener('click', async () => {
   go('select');
   if (await catalogReady) drawRandom();
 });
+
+/* ---------- 壹 · Online drawing game (simulation, no religious validity) ---------- */
+const DRAW_BLOCK_RESULTS = {
+  sheng: { faces: ['flat', 'round'], zh: '聖筊（一平一凸）', en: 'Divine sign (one flat, one round)' },
+  xiao: { faces: ['flat', 'flat'], zh: '笑筊（兩面皆平）', en: 'Smile sign (both flat)' },
+  yin: { faces: ['round', 'round'], zh: '陰筊（兩面皆凸）', en: 'Negative sign (both round)' },
+};
+function throwDrawBlocks() {
+  const roll = Math.random();
+  return roll < 0.5 ? 'sheng' : roll < 0.75 ? 'xiao' : 'yin';
+}
+function renderDraw() {
+  const { step, outcome, lot } = state.draw;
+  for (const item of el('draw-steps').children) {
+    const position = Number(item.dataset.drawStep);
+    item.classList.toggle('done', position < step);
+    if (position === step) item.setAttribute('aria-current', 'step'); else item.removeAttribute('aria-current');
+  }
+  el('draw-restart').hidden = step === 0 && !outcome;
+  const visual = document.querySelector('.draw-visual');
+  visual.dataset.focus = step === 2 ? 'tube' : 'blocks';
+  const titles = [['默念問題', 'Think of your question'], ['擲筊請示', 'Ask with the moon blocks'], ['搖籤抽籤', 'Shake out a lot'], ['擲筊確認', 'Confirm the lot']];
+  setText('draw-step-title', bilingual(titles[step][0], titles[step][1]));
+  const texts = [
+    ['在心裡想好想請教的事，例如目前的困擾，或正在考慮的決定。不需要打字。', 'Hold in mind what you would like to reflect on. No need to type it here.'],
+    ['擲出筊杯，請示是否可以求籤。一平一凸是「聖筊」，代表同意。', 'Toss the moon blocks to ask whether you may draw. One flat and one round side up means yes.'],
+    ['搖動籤筒，直到一支籤掉出來。', 'Shake the bamboo tube until one lot pops out.'],
+    ['擲筊確認這支籤。聖筊代表就是這一支；不是聖筊就重新抽一支。', 'Toss the blocks to confirm this lot. A Divine sign confirms it; otherwise draw again.'],
+  ];
+  setText('draw-step-text', bilingual(texts[step][0], texts[step][1]));
+  let result = '', action = '';
+  if (step === 0) action = bilingual('我想好了', 'I’m ready');
+  else if (step === 1) {
+    if (!outcome) action = bilingual('擲筊', 'Throw the blocks');
+    else if (outcome === 'sheng') { result = bilingual('聖筊！可以開始抽籤。', 'Divine sign! You may draw a lot.'); action = bilingual('下一步：抽籤', 'Next: draw a lot'); }
+    else { result = bilingual(DRAW_BLOCK_RESULTS[outcome].zh + '：請再默念一次，重新擲筊。', DRAW_BLOCK_RESULTS[outcome].en + ': think of your question again and toss once more.'); action = bilingual('再擲一次', 'Throw again'); }
+  } else if (step === 2) {
+    if (!lot) action = bilingual('搖籤筒', 'Shake the tube');
+    else { result = bilingual('抽到第 ' + lot.number + ' 首。', 'You drew lot ' + lot.number + '.'); action = bilingual('下一步：擲筊確認', 'Next: confirm it'); }
+  } else {
+    if (!outcome) { result = bilingual('抽到第 ' + lot.number + ' 首。', 'You drew lot ' + lot.number + '.'); action = bilingual('擲筊', 'Throw the blocks'); }
+    else if (outcome === 'sheng') { result = bilingual('聖筊！第 ' + lot.number + ' 首就是你的籤。', 'Divine sign! Lot ' + lot.number + ' is your poem.'); action = bilingual('看我的籤詩', 'Read my poem') + ' →'; }
+    else { result = bilingual(DRAW_BLOCK_RESULTS[outcome].zh + '：不是這一支，請重新抽籤。', DRAW_BLOCK_RESULTS[outcome].en + ': not this one. Draw again.'); action = bilingual('重新抽籤', 'Draw again'); }
+  }
+  setText('draw-result', result);
+  const button = el('draw-action');
+  button.textContent = action;
+  button.disabled = state.draw.busy;
+  const faces = outcome ? DRAW_BLOCK_RESULTS[outcome].faces : ['flat', 'round'];
+  [...el('draw-blocks').children].forEach((block, index) => { block.dataset.face = faces[index]; });
+}
+async function animateNode(node, className, ms) {
+  if (reduceMotion()) return;
+  node.classList.remove(className);
+  void node.offsetWidth;
+  node.classList.add(className);
+  await wait(ms);
+  node.classList.remove(className);
+}
+el('draw-action')?.addEventListener('click', async () => {
+  const draw = state.draw;
+  if (draw.busy) return;
+  if (draw.step === 0) { draw.step = 1; draw.outcome = null; return renderDraw(); }
+  if ((draw.step === 1 || draw.step === 3) && !draw.outcome) {
+    draw.busy = true; renderDraw();
+    await animateNode(el('draw-blocks'), 'throwing', 650);
+    draw.outcome = throwDrawBlocks(); draw.busy = false;
+    return renderDraw();
+  }
+  if (draw.step === 1) {
+    if (draw.outcome === 'sheng') { draw.step = 2; draw.lot = null; }
+    draw.outcome = null;
+    return renderDraw();
+  }
+  if (draw.step === 2 && !draw.lot) {
+    if (!(await catalogReady)) return;
+    draw.busy = true; renderDraw();
+    await animateNode(el('draw-tube'), 'shaking', 720);
+    draw.lot = state.catalog[Math.floor(Math.random() * state.catalog.length)];
+    el('draw-tube').classList.add('drawn');
+    draw.busy = false;
+    return renderDraw();
+  }
+  if (draw.step === 2) { draw.step = 3; draw.outcome = null; return renderDraw(); }
+  if (draw.step === 3) {
+    if (draw.outcome === 'sheng') { setCurrent(draw.lot); return go('poem', draw.lot.number); }
+    draw.step = 2; draw.lot = null; draw.outcome = null; el('draw-tube').classList.remove('drawn');
+    return renderDraw();
+  }
+});
+el('draw-restart')?.addEventListener('click', () => {
+  state.draw = { step: 0, outcome: null, lot: null, busy: false };
+  el('draw-tube').classList.remove('drawn');
+  renderDraw();
+  el('draw-action').focus();
+});
+
+/* ---------- 參 · Culture (moon-block demo + fortune poem quiz) ---------- */
+const firstSentence = text => (text.match(/^.*?[.!?](\s|$)/) || [text])[0].trim();
+function newQuiz() {
+  if (!state.catalog.length) return;
+  const picks = shuffle(state.catalog).slice(0, 4);
+  state.quiz = { answer: picks[0], options: shuffle(picks), chosen: null };
+}
+function renderQuiz() {
+  if (!state.catalog.length) return;
+  if (!state.quiz) newQuiz();
+  const { answer, options, chosen } = state.quiz;
+  setText('quiz-score', state.score.total ? bilingual('答對 ' + state.score.right + ' / ' + state.score.total + ' 題', state.score.right + ' of ' + state.score.total + ' correct') : '');
+  setText('quiz-question', bilingual('這首籤詩的籤題是哪一個？', 'Which verse goes with this story?'));
+  el('quiz-prompt').lang = uiLang();
+  el('quiz-prompt').className = 'quiz-prompt' + (isEn() ? ' quiz-story' : '');
+  el('quiz-prompt').textContent = isEn() ? firstSentence(answer.cultural_note_en) : answer.original_zh.join('\n');
+  el('quiz-options').setAttribute('aria-label', bilingual('選項', 'Answers'));
+  el('quiz-options').replaceChildren(...options.map(option => {
+    const correct = option === answer;
+    const cls = chosen ? (correct ? 'correct' : option === chosen ? 'wrong' : '') : '';
+    return make('button', {
+      type: 'button', class: 'quiz-option ' + cls, lang: uiLang(), disabled: !!chosen,
+      text: isEn() ? option.translation_en[0] : option.title_zh,
+      onclick: () => {
+        state.quiz.chosen = option;
+        state.score.total++;
+        if (correct) state.score.right++;
+        renderQuiz();
+      },
+    });
+  }));
+  const feedback = el('quiz-feedback');
+  feedback.hidden = !chosen;
+  el('quiz-read').hidden = !chosen;
+  if (chosen) {
+    const right = chosen === answer;
+    feedback.className = 'quiz-feedback ' + (right ? 'correct' : 'wrong');
+    feedback.replaceChildren(
+      make('p', { class: 'quiz-verdict', text: right ? bilingual('答對了！', 'Correct!') : bilingual('答案是「' + answer.title_zh + '」', 'The answer is lot ' + answer.number + '.') }),
+      make('p', { lang: uiLang(), text: isEn() ? answer.plain_meaning_en : answer.allusion_summary_zh }),
+    );
+  }
+}
+el('quiz-next')?.addEventListener('click', () => { newQuiz(); renderQuiz(); el('quiz-options').querySelector('button')?.focus(); });
+el('quiz-read')?.addEventListener('click', () => { const poem = state.quiz?.answer; if (!poem) return; setCurrent(poem); go('poem', poem.number); });
+function renderCulture() {
+  renderTossResult();
+  renderQuiz();
+}
 
 /* ---------- Culture · Interactive moon-block demo (no AI, educational only) ---------- */
 let lastToss = null;

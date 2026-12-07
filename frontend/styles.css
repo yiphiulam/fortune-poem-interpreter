@@ -326,6 +326,7 @@ html[lang="en"] .landing h1 { font-size: clamp(1.85rem, 3.6vw, 3rem); }
 @media (min-width: 560px) {
   .brand-text { display: block; }
   .step-label { display: inline; }
+  .entries.entries-grid { grid-template-columns: 1fr 1fr; }
   .guide-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .facts { grid-template-columns: repeat(3, 1fr); }
   .culture-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -366,4 +367,61 @@ html[lang="en"] .landing h1 { font-size: clamp(1.85rem, 3.6vw, 3rem); }
 }
 @media print {
   .top, .stage-actions, .footer, .back { display: none !important; }
+}
+
+/* Online drawing game (壹) */
+.draw-layout { display: grid; gap: 16px; align-items: start; }
+.draw-steps { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; list-style: none; margin: 0; padding: 0; counter-reset: draw; }
+.draw-steps li { counter-increment: draw; padding: 8px 10px; border-bottom: 2px solid var(--line); color: var(--muted); font-size: .85rem; }
+.draw-steps li::before { content: counter(draw) '. '; }
+.draw-steps li.done { color: var(--green); border-color: var(--green); }
+.draw-steps li[aria-current="step"] { color: var(--rust); border-color: var(--rust); font-weight: 700; }
+.draw-stage { display: grid; gap: 18px; }
+.draw-visual { display: flex; justify-content: center; align-items: flex-end; gap: 44px; min-height: 140px; padding: 16px; background: #F1E6CF; border-radius: var(--radius); }
+.draw-visual .tube { margin: 0; transform: scale(1.22); transform-origin: 50% 100%; transition: opacity .2s; }
+.draw-visual .blocks { transition: opacity .2s; }
+.draw-visual[data-focus="tube"] .blocks, .draw-visual[data-focus="blocks"] .tube { opacity: .35; }
+.blocks { display: flex; gap: 14px; padding-bottom: 6px; }
+.draw-block { width: 54px; height: 28px; border-radius: 54px 54px 8px 8px; transition: transform .3s; }
+.draw-block[data-face="round"] { background: radial-gradient(ellipse at 40% 30%, #C45A3B, #8F442D 65%, #6E3322); box-shadow: inset 0 -3px 0 #5E2A1B; }
+.draw-block[data-face="flat"] { background: #D9A07F; border: 2px solid #8F442D; border-radius: 8px 8px 54px 54px; }
+.blocks.throwing .draw-block { animation: draw-block-flip .65s ease-in-out; }
+.blocks.throwing .draw-block + .draw-block { animation-delay: .06s; }
+@keyframes draw-block-flip { 0% { transform: translateY(0) rotate(0); } 40% { transform: translateY(-44px) rotate(200deg); } 70% { transform: translateY(-10px) rotate(320deg); } 100% { transform: translateY(0) rotate(360deg); } }
+.draw-text h3 { font-size: 1.35rem; margin-bottom: 6px; }
+.draw-result { margin-top: 10px; font: 600 1.12rem var(--serif); color: var(--rust); min-height: 1.6em; }
+.draw-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+
+/* Fortune poem quiz (參) */
+.quiz { margin-top: 20px; }
+.quiz-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.quiz-head h3 { font-size: 1.3rem; }
+.quiz-question { margin-top: 10px; font-weight: 700; }
+.quiz-prompt { white-space: pre-line; margin: 12px 0; padding: 14px 16px; background: #F1E6CF; border-radius: var(--radius); font: 600 1.2rem/1.8 'Noto Serif TC', serif; letter-spacing: .05em; }
+.quiz-prompt.quiz-story { font: 500 1rem/1.7 var(--latin-serif); letter-spacing: 0; }
+.quiz-options { display: grid; gap: 8px; }
+.quiz-option { text-align: left; min-height: 48px; padding: 10px 14px; border: 1px solid var(--line-strong); border-radius: var(--radius); background: #FFFDF8; font-size: .96rem; transition: border-color .15s, background-color .15s; }
+html[lang="zh-Hant"] .quiz-option { font-family: 'Noto Serif TC', serif; font-weight: 600; }
+.quiz-option:hover:not(:disabled) { border-color: var(--green); }
+.quiz-option:disabled { opacity: 1; cursor: default; }
+.quiz-option.correct { background: #E4EEE6; border-color: var(--green); color: var(--green); }
+.quiz-option.wrong { background: #F8EBE4; border-color: var(--rust); color: var(--rust); }
+.quiz-feedback { margin-top: 12px; padding: 12px 14px; border-left: 3px solid var(--green); background: var(--paper); }
+.quiz-feedback.wrong { border-color: var(--rust); }
+.quiz-verdict { font-weight: 700; margin-bottom: 4px; }
+
+/* About us (肆) */
+.about-grid { display: grid; gap: 14px; }
+.about-grid h3 { font-size: 1.22rem; margin-bottom: 8px; }
+.about-grid p + p { margin-top: 8px; }
+
+@media (min-width: 760px) {
+  .draw-layout { grid-template-columns: 200px minmax(0, 1fr); }
+  .draw-steps { display: flex; flex-direction: column; }
+  .draw-steps li { border-bottom: 0; border-left: 2px solid var(--line); }
+  .draw-steps li.done { border-color: var(--green); }
+  .draw-steps li[aria-current="step"] { border-color: var(--rust); }
+  .quiz-options { grid-template-columns: 1fr 1fr; }
+  .about-grid { grid-template-columns: 1fr 1fr; }
+  .about-wide { grid-column: 1 / -1; }
 }
