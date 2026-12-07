@@ -215,13 +215,12 @@ function renderDraw() {
   el('draw-restart').hidden = step === 0 && !outcome;
   const visual = document.querySelector('.draw-visual');
   visual.dataset.focus = step === 2 ? 'tube' : 'blocks';
-  const titles = [['默念問題', 'Think of your question'], ['擲筊請示', 'Ask with the moon blocks'], ['搖籤抽籤', 'Shake out a lot'], ['擲筊確認', 'Confirm the lot']];
+  const titles = [['默念問題', 'Think of your question'], ['擲筊請示', 'Ask with the moon blocks'], ['搖籤抽籤', 'Shake out a lot']];
   setText('draw-step-title', bilingual(titles[step][0], titles[step][1]));
   const texts = [
     ['在心裡想好想請教的事，例如目前的困擾，或正在考慮的決定。不需要打字。', 'Hold in mind what you would like to reflect on. No need to type it here.'],
     ['擲出筊杯，請示是否可以求籤。一平一凸是「聖筊」，代表同意。', 'Toss the moon blocks to ask whether you may draw. One flat and one round side up means yes.'],
-    ['搖動籤筒，直到一支籤掉出來。', 'Shake the bamboo tube until one lot pops out.'],
-    ['擲筊確認這支籤。聖筊代表就是這一支；不是聖筊就重新抽一支。', 'Toss the blocks to confirm this lot. A Divine sign confirms it; otherwise draw again.'],
+    ['搖動籤筒，抽出一支籤後將直接帶你前往解籤頁。', 'Shake the bamboo tube to draw a lot and go straight to its reading page.'],
   ];
   setText('draw-step-text', bilingual(texts[step][0], texts[step][1]));
   let result = '', action = '';
@@ -230,13 +229,9 @@ function renderDraw() {
     if (!outcome) action = bilingual('擲筊', 'Throw the blocks');
     else if (outcome === 'sheng') { result = bilingual('聖筊！可以開始抽籤。', 'Divine sign! You may draw a lot.'); action = bilingual('下一步：抽籤', 'Next: draw a lot'); }
     else { result = bilingual(DRAW_BLOCK_RESULTS[outcome].zh + '：請再默念一次，重新擲筊。', DRAW_BLOCK_RESULTS[outcome].en + ': think of your question again and toss once more.'); action = bilingual('再擲一次', 'Throw again'); }
-  } else if (step === 2) {
-    if (!lot) action = bilingual('搖籤筒', 'Shake the tube');
-    else { result = bilingual('抽到第 ' + lot.number + ' 首。', 'You drew lot ' + lot.number + '.'); action = bilingual('下一步：擲筊確認', 'Next: confirm it'); }
   } else {
-    if (!outcome) { result = bilingual('抽到第 ' + lot.number + ' 首。', 'You drew lot ' + lot.number + '.'); action = bilingual('擲筊', 'Throw the blocks'); }
-    else if (outcome === 'sheng') { result = bilingual('聖筊！第 ' + lot.number + ' 首就是你的籤。', 'Divine sign! Lot ' + lot.number + ' is your poem.'); action = bilingual('看我的籤詩', 'Read my poem') + ' →'; }
-    else { result = bilingual(DRAW_BLOCK_RESULTS[outcome].zh + '：不是這一支，請重新抽籤。', DRAW_BLOCK_RESULTS[outcome].en + ': not this one. Draw again.'); action = bilingual('重新抽籤', 'Draw again'); }
+    if (!lot) action = bilingual('搖籤筒', 'Shake the tube');
+    else { result = bilingual('抽到第 ' + lot.number + ' 首，正在前往解籤頁…', 'You drew lot ' + lot.number + ' — opening your reading…'); action = bilingual('立即查看第 ' + lot.number + ' 首 →', 'Read lot ' + lot.number + ' now →'); }
   }
   setText('draw-result', result);
   const button = el('draw-action');
@@ -257,7 +252,7 @@ el('draw-action')?.addEventListener('click', async () => {
   const draw = state.draw;
   if (draw.busy) return;
   if (draw.step === 0) { draw.step = 1; draw.outcome = null; return renderDraw(); }
-  if ((draw.step === 1 || draw.step === 3) && !draw.outcome) {
+  if (draw.step === 1 && !draw.outcome) {
     draw.busy = true; renderDraw();
     await animateNode(el('draw-blocks'), 'throwing', 650);
     draw.outcome = throwDrawBlocks(); draw.busy = false;
@@ -272,16 +267,26 @@ el('draw-action')?.addEventListener('click', async () => {
     if (!(await catalogReady)) return;
     draw.busy = true; renderDraw();
     await animateNode(el('draw-tube'), 'shaking', 720);
-    draw.lot = state.catalog[Math.floor(Math.random() * state.catalog.length)];
+    const drawn = state.catalog[Math.floor(Math.random() * state.catalog.length)];
+    draw.lot = drawn;
     el('draw-tube').classList.add('drawn');
     draw.busy = false;
-    return renderDraw();
+    renderDraw();
+    await wait(reduceMotion() ? 250 : 850);
+    if (state.stage === 'draw' && state.draw.lot === drawn) {
+      state.draw = { step: 0, outcome: null, lot: null, busy: false };
+      el('draw-tube').classList.remove('drawn');
+      setCurrent(drawn);
+      go('poem', drawn.number);
+    }
+    return;
   }
-  if (draw.step === 2) { draw.step = 3; draw.outcome = null; return renderDraw(); }
-  if (draw.step === 3) {
-    if (draw.outcome === 'sheng') { setCurrent(draw.lot); return go('poem', draw.lot.number); }
-    draw.step = 2; draw.lot = null; draw.outcome = null; el('draw-tube').classList.remove('drawn');
-    return renderDraw();
+  if (draw.step === 2 && draw.lot) {
+    const drawn = draw.lot;
+    state.draw = { step: 0, outcome: null, lot: null, busy: false };
+    el('draw-tube').classList.remove('drawn');
+    setCurrent(drawn);
+    return go('poem', drawn.number);
   }
 });
 el('draw-restart')?.addEventListener('click', () => {
